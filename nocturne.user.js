@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         Margonem Nocturne — Dark Violet Clean Theme
-// @namespace    https://github.com/YOUR_GITHUB_USER/margonem-nocturne-theme
+// @namespace    https://github.com/ebitek/margonem-nocturne-theme
 // @version      1.0.0
 // @description  Lekki, czysty motyw Dark Violet (przygaszony fiolet) do Margonem.pl (NI + wszystkie pop-upy + Lootlog, Gargonem, Maddonz, Nerthus i inne dodatki).
 // @author       Nocturne Theme
@@ -8,9 +8,9 @@
 // @match        https://margonem.pl/*
 // @exclude      https://forum.margonem.pl/*
 // @icon         https://www.google.com/s2/favicons?sz=64&domain=margonem.pl
-// @resource     nocturneCSS https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USER/margonem-nocturne-theme@main/dist/nocturne.min.css
-// @updateURL    https://raw.githubusercontent.com/YOUR_GITHUB_USER/margonem-nocturne-theme/main/nocturne.user.js
-// @downloadURL  https://raw.githubusercontent.com/YOUR_GITHUB_USER/margonem-nocturne-theme/main/nocturne.user.js
+// @resource     nocturneCSS https://cdn.jsdelivr.net/gh/ebitek/margonem-nocturne-theme@main/dist/nocturne.min.css
+// @updateURL    https://raw.githubusercontent.com/ebitek/margonem-nocturne-theme/main/nocturne.user.js
+// @downloadURL  https://raw.githubusercontent.com/ebitek/margonem-nocturne-theme/main/nocturne.user.js
 // @grant        GM_addStyle
 // @grant        GM_getResourceText
 // @grant        GM_registerMenuCommand
@@ -23,7 +23,7 @@
   const VERSION = '1.0.0';
   const STORAGE_KEY = 'mn_nocturne_cfg_v1';
   const FALLBACK_CSS_URL =
-    'https://raw.githubusercontent.com/YOUR_GITHUB_USER/margonem-nocturne-theme/main/dist/nocturne.min.css';
+    'https://raw.githubusercontent.com/ebitek/margonem-nocturne-theme/main/dist/nocturne.min.css';
 
   const DEFAULT_CFG = {
     enabled: true,

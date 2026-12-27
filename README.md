@@ -27,7 +27,9 @@ Zaprojektowany od zera tak, aby był **szybki, czysty i nierażący** (zero cię
 ## Instalacja w Tampermonkey (2 kroki)
 
 1. Zainstaluj rozszerzenie **Tampermonkey** (Chrome / Edge / Firefox / Opera).
-2. Po wrzuceniu repo na swoje konto GitHub podmień w `nocturne.user.js` frazę `YOUR_GITHUB_USER` na swoją nazwę użytkownika GitHub, a następnie kliknij **Raw** przy pliku `nocturne.user.js` — Tampermonkey sam otworzy okno instalacji i będzie automatycznie pobierał aktualizacje!
+2. Kliknij bezpośredni link instalacyjny (**Raw**):
+   👉 **[Zainstaluj Margonem Nocturne (`nocturne.user.js`)](https://raw.githubusercontent.com/ebitek/margonem-nocturne-theme/main/nocturne.user.js)**
+   Tampermonkey sam wykryje skrypt i będzie automatycznie pobierał aktualizacje z tego repozytorium.
 
 ### Skróty i szybkie ustawienia w grze
 - **`Alt + Shift + N`** (lub mała ikona księżyca w prawym dolnym rogu) — otwiera panel ustawień na żywo bez przeładowania gry:
