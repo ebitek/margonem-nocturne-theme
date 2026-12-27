@@ -1,0 +1,321 @@
+/* ==========================================================================
+   MARGONEM NOCTURNE THEME — 01: BASE VIEWPORT, HUD, BARS & SCROLLBARS
+   ========================================================================== */
+
+/* --- Page & Game Canvas Backdrop --- */
+html,
+body {
+  background-color: var(--mn-bg-deep) !important;
+  color: var(--mn-text-primary);
+}
+
+.game-window-positioner {
+  background: var(--mn-bg-deep);
+}
+
+/* Window Mode / Game Border Frame */
+#game-border-wrapper,
+.game-window-positioner .window-mode-border {
+  border-image: none !important;
+  border: 1px solid var(--mn-border-default) !important;
+  border-radius: var(--mn-radius-md);
+  box-shadow: var(--mn-shadow-lg);
+}
+
+/* --- Main Interface Layer Panels (Top, Bottom, Left, Right) --- */
+.layer.interface-layer .positioner .hud-container,
+.layer.interface-layer .top-panel,
+.layer.interface-layer .bottom-panel,
+.layer.interface-layer .bottom-panel-of-bottom-positioner,
+.layer.interface-layer .main-column,
+.layer.interface-layer .left-column,
+.layer.interface-layer .right-column,
+.layer.interface-layer .panel-wrapper {
+  background: var(--mn-bg-glass) !important;
+  background-image: none !important;
+  border-color: var(--mn-border-subtle) !important;
+  color: var(--mn-text-primary);
+}
+
+.layer.interface-layer .positioner.top .hud-container {
+  border-bottom: 1px solid var(--mn-border-default) !important;
+  border-radius: 0 0 var(--mn-radius-md) var(--mn-radius-md);
+  box-shadow: var(--mn-shadow-sm);
+}
+
+.layer.interface-layer .positioner.bottom .hud-container,
+.layer.interface-layer .bottom-panel {
+  border-top: 1px solid var(--mn-border-default) !important;
+  border-radius: var(--mn-radius-md) var(--mn-radius-md) 0 0;
+  box-shadow: var(--mn-shadow-sm);
+}
+
+.layer.interface-layer .main-column.left-column {
+  border-right: 1px solid var(--mn-border-subtle) !important;
+}
+
+.layer.interface-layer .main-column.right-column {
+  border-left: 1px solid var(--mn-border-subtle) !important;
+}
+
+/* --- Hero Data, Avatar, Level, Gold, SŁ --- */
+.hud-container .hero-data,
+.interface-layer .hero-data {
+  background: var(--mn-bg-elevated) !important;
+  background-image: none !important;
+  border: 1px solid var(--mn-border-subtle);
+  border-radius: var(--mn-radius-sm);
+  padding: 4px 8px;
+}
+
+.hero-data .heroname,
+.hero-data .nick {
+  color: var(--mn-text-primary) !important;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.6);
+}
+
+.hero-data .herolvl,
+.hero-data .lvl {
+  color: var(--mn-accent-text) !important;
+  font-family: var(--mn-font-mono);
+  font-weight: 600;
+}
+
+.hero-data .herogold,
+.hud-container .gold,
+.gold-amount {
+  color: var(--mn-gold) !important;
+  font-weight: 600;
+}
+
+.hero-data .credits,
+.hud-container .credits,
+.draconite-amount {
+  color: var(--mn-sl) !important;
+  font-weight: 600;
+}
+
+/* --- HP, EXP, Mana, Energy, Stamina Bars --- */
+.hp-bar,
+.exp-bar,
+.mana-bar,
+.energy-bar,
+.stamina-bar,
+.hud-container .bar-wrapper {
+  background: var(--mn-bg-deep) !important;
+  background-image: none !important;
+  border: 1px solid var(--mn-border-default) !important;
+  border-radius: var(--mn-radius-pill) !important;
+  overflow: hidden;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.55);
+}
+
+.hp-bar .inner-bar,
+.hp-bar .bar-fill,
+.hp-bar .hp-fill {
+  background: linear-gradient(90deg, var(--mn-hp-start), var(--mn-hp-end)) !important;
+  background-image: linear-gradient(90deg, var(--mn-hp-start), var(--mn-hp-end)) !important;
+  border-radius: var(--mn-radius-pill);
+  transition: width 180ms ease-out;
+}
+
+.exp-bar .inner-bar,
+.exp-bar .bar-fill,
+.exp-bar .exp-fill {
+  background: linear-gradient(90deg, var(--mn-exp-start), var(--mn-exp-end)) !important;
+  background-image: linear-gradient(90deg, var(--mn-exp-start), var(--mn-exp-end)) !important;
+  border-radius: var(--mn-radius-pill);
+  transition: width 220ms ease-out;
+}
+
+.mana-bar .inner-bar,
+.mana-bar .bar-fill {
+  background: linear-gradient(90deg, var(--mn-mana-start), var(--mn-mana-end)) !important;
+}
+
+.energy-bar .inner-bar,
+.stamina-bar .inner-bar {
+  background: linear-gradient(90deg, var(--mn-energy-start), var(--mn-energy-end)) !important;
+}
+
+.hp-bar .label,
+.exp-bar .label,
+.hp-bar .text,
+.exp-bar .text {
+  color: #f6f3fc !important;
+  font-family: var(--mn-font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.85);
+}
+
+/* --- Main Widget Buttons & Hotbar Slots --- */
+.main-buttons-container {
+  gap: 4px;
+}
+
+.main-buttons-container .widget-button,
+.interface-layer .widget-button,
+.bottom-panel .widget-button {
+  background: var(--mn-bg-surface) !important;
+  background-image: none !important;
+  border: 1px solid var(--mn-border-default) !important;
+  border-radius: var(--mn-radius-sm) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  transition: background-color var(--mn-ease), border-color var(--mn-ease), transform var(--mn-ease);
+}
+
+.main-buttons-container .widget-button:hover,
+.interface-layer .widget-button:hover {
+  background: var(--mn-bg-hover) !important;
+  border-color: var(--mn-border-accent) !important;
+}
+
+.main-buttons-container .widget-button:active,
+.interface-layer .widget-button.active,
+.main-buttons-container .widget-button.green {
+  background: var(--mn-bg-active) !important;
+  border-color: var(--mn-accent) !important;
+  box-shadow: inset 0 0 0 1px rgba(139, 111, 192, 0.25);
+}
+
+/* Badge / Notification Pill on Widgets (e.g. unread mail, new quest, clan) */
+.widget-button .widget-badge,
+.widget-button .amount,
+.widget-button .notif-dot {
+  background: var(--mn-accent) !important;
+  color: #ffffff !important;
+  border: 1px solid var(--mn-bg-base);
+  border-radius: var(--mn-radius-pill);
+  font-family: var(--mn-font-mono);
+  font-size: 10px;
+  font-weight: 700;
+}
+
+/* --- Bag Switcher & Equipment Slots --- */
+.bags-navigation .bag-slot,
+.bag-wrapper .slot,
+.equipment-wrapper .equip-slot,
+.interface-layer .item-slot,
+.bottom-wrapper .slot {
+  background-color: var(--mn-bg-elevated) !important;
+  border: 1px solid var(--mn-border-subtle) !important;
+  border-radius: var(--mn-radius-xs);
+  transition: border-color var(--mn-ease), background-color var(--mn-ease);
+}
+
+.bags-navigation .bag-slot:hover,
+.bag-wrapper .slot:hover,
+.equipment-wrapper .equip-slot:hover {
+  background-color: var(--mn-bg-surface) !important;
+  border-color: var(--mn-border-strong) !important;
+}
+
+.bags-navigation .bag-slot.active {
+  background-color: var(--mn-accent-soft) !important;
+  border-color: var(--mn-accent) !important;
+}
+
+/* --- Mini-Map Container --- */
+.mini-map,
+.mini-map-wrapper,
+.minimap-container {
+  background: var(--mn-bg-base) !important;
+  border: 1px solid var(--mn-border-default) !important;
+  border-radius: var(--mn-radius-md);
+  box-shadow: var(--mn-shadow-sm);
+}
+
+.mini-map .map-name,
+.map-info .map-name,
+.hud-container .map-name {
+  color: var(--mn-text-primary) !important;
+  font-weight: 600;
+  font-size: 12px;
+}
+
+.mini-map .coords,
+.map-info .coords,
+.hud-container .coords {
+  color: var(--mn-text-muted) !important;
+  font-family: var(--mn-font-mono);
+  font-size: 11px;
+}
+
+/* --- Custom Slim Scrollbars (Native + Margonem .scrollbar-wrapper) --- */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(155, 130, 205, 0.34) transparent;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(155, 130, 205, 0.28);
+  border-radius: var(--mn-radius-pill);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(155, 130, 205, 0.52);
+}
+
+/* Margonem NI custom JS scrollbar component */
+.scroll-wrapper .scrollbar-wrapper,
+.scrollbar-wrapper {
+  background: rgba(14, 11, 20, 0.45) !important;
+  background-image: none !important;
+  border-radius: var(--mn-radius-pill);
+  width: 7px !important;
+}
+
+.scrollbar-wrapper .background,
+.scrollbar-wrapper .arrow-up,
+.scrollbar-wrapper .arrow-down {
+  background: transparent !important;
+  background-image: none !important;
+  border: none !important;
+}
+
+.scrollbar-wrapper .track .handle,
+.scrollbar-wrapper .handle {
+  background: rgba(155, 130, 205, 0.36) !important;
+  background-image: none !important;
+  border: none !important;
+  border-radius: var(--mn-radius-pill) !important;
+  transition: background-color var(--mn-ease);
+}
+
+.scrollbar-wrapper .track .handle:hover,
+.scrollbar-wrapper .handle:hover {
+  background: var(--mn-accent) !important;
+}
+
+/* --- Loading / Reconnect Screen --- */
+.game-loading,
+.loading-layer,
+#loading {
+  background: radial-gradient(circle at 50% 42%, #1d172c 0%, var(--mn-bg-deep) 72%) !important;
+  color: var(--mn-text-primary);
+}
+
+.game-loading .progress-bar,
+.loading-layer .progress-bar {
+  background: var(--mn-bg-surface) !important;
+  border: 1px solid var(--mn-border-default) !important;
+  border-radius: var(--mn-radius-pill);
+  overflow: hidden;
+}
+
+.game-loading .progress-bar .fill,
+.loading-layer .progress-bar .inner {
+  background: linear-gradient(90deg, var(--mn-accent-pressed), var(--mn-accent-hover)) !important;
+}

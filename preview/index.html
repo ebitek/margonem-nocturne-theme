@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Margonem Nocturne — Podgląd motywu Dark Violet</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../dist/nocturne.min.css" />
+  <style>
+    /* Demo stage layout only — all component styling comes from dist/nocturne.min.css */
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      padding: 18px 20px 80px;
+      background: radial-gradient(circle at 18% 12%, #191426 0%, #0d0b13 55%, #09070e 100%) !important;
+    }
+    .demo-shell {
+      max-width: 1320px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .demo-topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding: 10px 14px;
+    }
+    .demo-bars {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .demo-bar {
+      width: 165px;
+      height: 18px;
+      position: relative;
+    }
+    .demo-bar .inner-bar {
+      height: 100%;
+    }
+    .demo-bar .label {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .demo-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 16px;
+      align-items: start;
+    }
+    .demo-col {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .border-window {
+      position: relative;
+      width: 100%;
+    }
+    .demo-slot-row {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-top: 8px;
+    }
+    .demo-slot {
+      width: 38px;
+      height: 38px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      position: relative;
+    }
+    .demo-slot .amount {
+      position: absolute;
+      right: 2px;
+      bottom: 1px;
+    }
+    .demo-widget-row {
+      display: flex;
+      gap: 6px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .demo-widget {
+      width: 34px;
+      height: 34px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      position: relative;
+      cursor: pointer;
+    }
+    .demo-widget .widget-badge {
+      position: absolute;
+      top: -4px;
+      right: -4px;
+      padding: 1px 5px;
+    }
+    .demo-toast-row {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .demo-loot-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .demo-loot-actions {
+      display: flex;
+      gap: 4px;
+    }
+    .demo-loot-actions .button {
+      padding: 4px 8px;
+      font-size: 11px;
+    }
+    .demo-btn-row {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 10px;
+    }
+    .demo-btn-row .button {
+      padding: 6px 12px;
+    }
+    .swatch-strip {
+      display: flex;
+      gap: 6px;
+      align-items: center;
+      font-size: 11px;
+      color: var(--mn-text-muted);
+    }
+    .swatch {
+      width: 14px;
+      height: 14px;
+      border-radius: 4px;
+      border: 1px solid var(--mn-border-default);
+    }
+  </style>
+</head>
+<body class="mn-enabled">
+  <div class="demo-shell">
+
+    <!-- 1. TOP HUD BAR -->
+    <div class="layer interface-layer">
+      <div class="positioner top">
+        <div class="hud-container demo-topbar">
+          <div style="display:flex;align-items:center;gap:10px;">
+            <div class="hero-data" style="display:flex;align-items:center;gap:10px;">
+              <span class="heroname">Aetherion</span>
+              <span class="herolvl">215t</span>
+              <span class="herogold">14.8m zł</span>
+              <span class="credits">320 SŁ</span>
+            </div>
+            <div class="demo-bars">
+              <div class="hp-bar demo-bar">
+                <div class="inner-bar" style="width:84%;"></div>
+                <span class="label">28 450 / 33 800 HP</span>
+              </div>
+              <div class="exp-bar demo-bar">
+                <div class="inner-bar" style="width:62%;"></div>
+                <span class="label">62.4% EXP</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="main-buttons-container demo-widget-row">
+            <div class="widget-button demo-widget active" title="Ekwipunek">🎒</div>
+            <div class="widget-button demo-widget" title="Umiejętności">⚡</div>
+            <div class="widget-button demo-widget" title="Klan">🛡️<span class="widget-badge">3</span></div>
+            <div class="widget-button demo-widget" title="Poczta">✉️<span class="widget-badge">1</span></div>
+            <div class="widget-button demo-widget" title="Aukcje">⚖️</div>
+            <div class="widget-button demo-widget" title="Ustawienia">⚙️</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2. FLOATING ALERTS & PALETTE INFO -->
+    <div class="alerts-layer demo-toast-row">
+      <div class="message">Nocturne Theme v1.0 — Przygaszony Dark Violet • Plus Jakarta Sans + JetBrains Mono</div>
+      <div class="message warning">Uwaga: Heros pojawił się na pobliskiej mapie!</div>
+      <div class="swatch-strip" style="margin-left:auto;">
+        <span class="swatch" style="background:#0d0b13" title="Deep"></span>
+        <span class="swatch" style="background:#14111d" title="Base"></span>
+        <span class="swatch" style="background:#1b1726" title="Elevated"></span>
+        <span class="swatch" style="background:#8b6fc0" title="Muted Amethyst"></span>
+        <span class="swatch" style="background:#cbb9ec" title="Soft Lavender"></span>
+      </div>
+    </div>
+
+    <!-- 3. MAIN POP-UPS & WINDOWS SHOWCASE GRID -->
+    <div class="demo-grid">
+
+      <!-- Column 1: Loot Pop-up + mAlert Modal -->
+      <div class="demo-col">
+        <div class="border-window loot-window active">
+          <div class="header-label-positioner">
+            <span class="header-label">Podział łupów (0:42)</span>
+            <div class="close-decor"></div>
+          </div>
+          <div class="content">
+            <div class="time-left-bar" style="height:5px;margin-bottom:8px;">
+              <div class="inner" style="width:72%;height:100%;"></div>
+            </div>
+            <div class="loot-item-wrapper demo-loot-row">
+              <div style="display:flex;align-items:center;gap:8px;">
+                <div class="item demo-slot" data-item-type="legendary" style="background:var(--mn-bg-deep);">🗡️</div>
+                <div>
+                  <div style="font-weight:600;color:var(--mn-rarity-legendary);">Ostrze Mrocznego Zmierzchu</div>
+                  <div style="font-size:11px;color:var(--mn-text-muted);">Legendarny • 210 lvl</div>
+                </div>
+              </div>
+              <div class="demo-loot-actions">
+                <button class="button btn-need want-btn active">Chcę</button>
+                <button class="button btn-not-want">Pas</button>
+              </div>
+            </div>
+            <div class="loot-item-wrapper demo-loot-row">
+              <div style="display:flex;align-items:center;gap:8px;">
+                <div class="item demo-slot" data-item-type="heroic" style="background:var(--mn-bg-deep);">💍</div>
+                <div>
+                  <div style="font-weight:600;color:var(--mn-rarity-heroic);">Sygnet Ametystowej Straży</div>
+                  <div style="font-size:11px;color:var(--mn-text-muted);">Heroiczny • 210 lvl</div>
+                </div>
+              </div>
+              <div class="demo-loot-actions">
+                <button class="button">Chcę</button>
+                <button class="button btn-not-want">Pas</button>
+              </div>
+            </div>
+            <div class="demo-btn-row">
+              <button class="button green">Akceptuj łup</button>
+              <button class="button red">Odrzuć wszystko</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="mAlert">
+          <div class="mAlert-header" style="padding:8px 14px;">Potwierdzenie ulepszenia (mAlert)</div>
+          <div class="mAlert-content">
+            Czy na pewno chcesz poświęcić <strong>4 przedmioty heroiczne</strong>, aby ulepszyć <em>Pierścień Zmierzchu</em> na poziom +3?
+          </div>
+          <div class="mAlert-buttons">
+            <button class="button green" style="padding:5px 16px;">Potwierdź</button>
+            <button class="button" style="padding:5px 16px;">Anuluj</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Column 2: NPC Dialogue + Tooltips + Context Menu -->
+      <div class="demo-col">
+        <div class="border-window dialogue-window">
+          <div class="header-label-positioner">
+            <span class="header-label">Rozmowa — Arcymag Vaelor</span>
+            <div class="close-decor"></div>
+          </div>
+          <div class="content">
+            <div class="npc-message">
+              Witaj, wędrowcze. Wyczuwam w tobie echo dawnych run z Doliny Cieni. Czego szukasz w mojej wieży o tej porze?
+            </div>
+            <div class="answers">
+              <div class="answer">1. Przyniosłem kryształy zmierzchu do ulepszenia ekwipunku.</div>
+              <div class="answer">2. Pokaż mi swoje towary oraz zwoje teleportacji.</div>
+              <div class="answer line_exit">3. Nic ważnego, ruszam dalej. (Zakończ)</div>
+            </div>
+          </div>
+        </div>
+
+        <div style="display:flex;gap:12px;align-items:flex-start;flex-wrap:wrap;">
+          <div class="tip-wrapper" data-item-type="legendary" style="flex:1;min-width:190px;">
+            <div class="item-head" style="color:var(--mn-rarity-legendary);">Ostrze Mrocznego Zmierzchu</div>
+            <div class="item-stats">
+              <div>Atak: <span style="color:var(--mn-text-primary);">1420–1680</span></div>
+              <div>Cios krytyczny: <span style="color:var(--mn-success);">+4%</span></div>
+              <div>SA: <span style="color:var(--mn-accent-text);">+0.85</span></div>
+              <div style="margin-top:4px;font-size:11px;color:var(--mn-text-muted);">Klątwa • Wymagany poziom: 210</div>
+            </div>
+          </div>
+
+          <div class="popup-menu" style="min-width:140px;">
+            <div class="one-option">Załóż przedmiot</div>
+            <div class="one-option">Pokaż na czacie</div>
+            <div class="one-option">Wystaw na aukcję</div>
+            <div class="one-option danger">Zniszcz przedmiot</div>
+          </div>
+        </div>
+
+        <div class="border-window">
+          <div class="header-label-positioner">
+            <span class="header-label">Torba — Rzadkości przedmiotów</span>
+            <div class="close-decor"></div>
+          </div>
+          <div class="content">
+            <div class="bag-wrapper demo-slot-row">
+              <div class="slot demo-slot item" data-item-type="common">🧪<span class="amount">20</span></div>
+              <div class="slot demo-slot item" data-item-type="unique">🛡️</div>
+              <div class="slot demo-slot item" data-item-type="heroic">💍</div>
+              <div class="slot demo-slot item" data-item-type="upgraded">🔮</div>
+              <div class="slot demo-slot item" data-item-type="legendary">🗡️</div>
+              <div class="slot demo-slot item" data-item-type="artefact">👑</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Column 3: Chat + Lootlog & Gargonem Addons Integration -->
+      <div class="demo-col">
+        <div class="new-chat-window">
+          <div class="chat-tabs" style="display:flex;">
+            <span class="chat-tab active">Ogólny</span>
+            <span class="chat-tab">Klan</span>
+            <span class="chat-tab">Grupa</span>
+            <span class="chat-tab">Prywatny</span>
+          </div>
+          <div class="chat-messages">
+            <div class="one-message-wrapper"><span class="ts-section">[21:14]</span> <strong>Kaelen:</strong> Ktoś chętny na szybką e2 na 210?</div>
+            <div class="one-message-wrapper clan-section"><span class="ts-section">[21:15]</span> <strong>[Klan] Lyra:</strong> Tytan za 12 min, zbieramy się pod wejściem!</div>
+            <div class="one-message-wrapper group-section"><span class="ts-section">[21:16]</span> <strong>[Grupa] Orin:</strong> Lecę z potkami, dajcie chwilkę.</div>
+            <div class="one-message-wrapper private-section"><span class="ts-section">[21:17]</span> <strong>«Szept» Vex:</strong> Ale czysty ten motyw, nic nie razi w oczy.</div>
+          </div>
+          <div class="chat-input-wrapper">
+            <input type="text" class="magic-input" placeholder="Napisz wiadomość na czacie…" style="width:100%;" />
+          </div>
+        </div>
+
+        <!-- Lootlog Addon Preview -->
+        <div id="lootlog-root">
+          <div class="lootlog-window" style="padding:10px;">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+              <strong style="color:var(--mn-accent-text);font-size:12.5px;">Lootlog — Timery (Kompatybilność)</strong>
+              <span style="font-size:10.5px;color:var(--mn-success);">● Połączono</span>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:5px;">
+              <div class="lootlog-timer" style="display:flex;justify-content:space-between;padding:5px 8px;">
+                <span>Maddok Magua (Tytan)</span>
+                <span style="font-family:var(--mn-font-mono);color:var(--mn-warning);">00:11:42</span>
+              </div>
+              <div class="lootlog-timer" style="display:flex;justify-content:space-between;padding:5px 8px;">
+                <span>Karmazynowy Mściciel (Heros)</span>
+                <span style="font-family:var(--mn-font-mono);color:var(--mn-accent-text);">00:24:09</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Gargonem / Maddonz Addon Preview -->
+        <div class="gargonem-window" style="overflow:hidden;">
+          <div class="header" style="padding:7px 10px;display:flex;justify-content:space-between;">
+            <span>Gargonem / Maddonz — Zestaw dodatków</span>
+            <span style="font-size:11px;color:var(--mn-text-muted);">NI Sync</span>
+          </div>
+          <div style="padding:10px;display:flex;flex-direction:column;gap:6px;">
+            <div style="display:flex;justify-content:space-between;align-items:center;">
+              <span>AutoHeal (NI)</span>
+              <span style="color:var(--mn-success);font-size:11px;font-weight:600;">AKTYWNY</span>
+            </div>
+            <div style="display:flex;justify-content:space-between;align-items:center;">
+              <span>miniMap+ (Priw8)</span>
+              <span style="color:var(--mn-accent-text);font-size:11px;font-weight:600;">DOPASOWANY</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Live Quick-Settings Drawer Demo -->
+  <button id="mn-launcher-btn" type="button" title="Nocturne Theme — Ustawienia (Alt+Shift+N)">
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+  </button>
+  <div id="mn-settings-panel" class="open">
+    <div class="mn-sp-head">
+      <span class="mn-sp-title">Nocturne Theme</span>
+      <span class="mn-sp-ver">v1.0.0</span>
+    </div>
+    <div style="margin-bottom:8px;">
+      <span class="mn-sp-label">Odcień fioletu</span>
+      <div class="mn-sp-pills">
+        <button type="button" class="mn-pill active" data-accent="dusk">Dusk</button>
+        <button type="button" class="mn-pill" data-accent="deep">Amethyst</button>
+        <button type="button" class="mn-pill" data-accent="slate">Slate</button>
+      </div>
+    </div>
+    <label class="mn-sp-row">
+      <span><span class="mn-sp-label">Tryb kompaktowy</span><span class="mn-sp-sub">Mniejsze odstępy okien</span></span>
+      <input type="checkbox" class="mn-toggle" data-cls="mn-compact" />
+    </label>
+    <label class="mn-sp-row">
+      <span><span class="mn-sp-label">Tryb wydajnościowy</span><span class="mn-sp-sub">0 cieni i animacji</span></span>
+      <input type="checkbox" class="mn-toggle" data-cls="mn-perf" />
+    </label>
+    <label class="mn-sp-row">
+      <span><span class="mn-sp-label">Ramki rzadkości</span><span class="mn-sp-sub">Akcent Leg/Her/Uni</span></span>
+      <input type="checkbox" class="mn-toggle" data-inv-cls="mn-no-rarity" checked />
+    </label>
+    <label class="mn-sp-row">
+      <span><span class="mn-sp-label">Styl dodatków</span><span class="mn-sp-sub">Lootlog, Gargonem, Maddonz</span></span>
+      <input type="checkbox" class="mn-toggle" data-inv-cls="mn-no-addons" checked />
+    </label>
+    <div class="mn-sp-foot">
+      <span>Skrót w grze: Alt+Shift+N</span>
+      <span>Live Preview</span>
+    </div>
+  </div>
+
+  <script>
+    const btn = document.getElementById('mn-launcher-btn');
+    const panel = document.getElementById('mn-settings-panel');
+    btn.addEventListener('click', () => panel.classList.toggle('open'));
+    panel.querySelectorAll('.mn-pill').forEach((p) => {
+      p.addEventListener('click', () => {
+        panel.querySelectorAll('.mn-pill').forEach((x) => x.classList.remove('active'));
+        p.classList.add('active');
+        document.body.classList.remove('mn-accent-deep', 'mn-accent-slate');
+        if (p.dataset.accent === 'deep') document.body.classList.add('mn-accent-deep');
+        if (p.dataset.accent === 'slate') document.body.classList.add('mn-accent-slate');
+      });
+    });
+    panel.querySelectorAll('.mn-toggle').forEach((t) => {
+      t.addEventListener('change', () => {
+        if (t.dataset.cls) document.body.classList.toggle(t.dataset.cls, t.checked);
+        if (t.dataset.invCls) document.body.classList.toggle(t.dataset.invCls, !t.checked);
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,163 @@
+/* ==========================================================================
+   MARGONEM NOCTURNE THEME — 00: DESIGN TOKENS & TYPOGRAPHY
+   Muted Dark Violet • Clean • Lightweight • Eye-Friendly
+   ========================================================================== */
+
+:root,
+body.mn-enabled {
+  /* --- Surfaces (Deep Muted Plum-Slate — Zero Harsh Black, Zero Neon) --- */
+  --mn-bg-deep:        #0d0b13;
+  --mn-bg-base:        #14111d;
+  --mn-bg-elevated:    #1b1726;
+  --mn-bg-surface:     #231e31;
+  --mn-bg-hover:       #2c253e;
+  --mn-bg-active:      #352c4b;
+  --mn-bg-glass:       rgba(20, 17, 29, 0.93);
+  --mn-bg-glass-heavy: rgba(15, 12, 22, 0.96);
+  --mn-bg-scrim:       rgba(8, 6, 14, 0.68);
+
+  /* --- Borders & Dividers (Crisp 1px Soft Violet-Gray) --- */
+  --mn-border-subtle:  rgba(176, 156, 218, 0.11);
+  --mn-border-default: rgba(176, 156, 218, 0.21);
+  --mn-border-strong:  rgba(176, 156, 218, 0.34);
+  --mn-border-accent:  rgba(147, 118, 206, 0.52);
+
+  /* --- Primary Accent (Muted Dusk Amethyst — Calm & Clean) --- */
+  --mn-accent:         #8b6fc0;
+  --mn-accent-hover:   #9c80d1;
+  --mn-accent-pressed: #755aa9;
+  --mn-accent-soft:    rgba(139, 111, 192, 0.16);
+  --mn-accent-softer:  rgba(139, 111, 192, 0.08);
+  --mn-accent-text:    #cbb9ec;
+
+  /* --- Text Hierarchy (High Contrast, Warm-Cool Off-White) --- */
+  --mn-text-primary:   #ece8f4;
+  --mn-text-secondary: #b7afc9;
+  --mn-text-muted:     #827999;
+  --mn-text-disabled:  #59526c;
+
+  /* --- Semantic & Game Resource Colors (Harmonized, Non-Glaring) --- */
+  --mn-hp-start:       #963549;
+  --mn-hp-end:         #bf4d63;
+  --mn-exp-start:      #6752a3;
+  --mn-exp-end:        #9178d0;
+  --mn-mana-start:     #3b5e8f;
+  --mn-mana-end:       #5682bd;
+  --mn-energy-start:   #387478;
+  --mn-energy-end:     #509da3;
+  --mn-gold:           #d8b46a;
+  --mn-sl:             #b794e8;
+  --mn-success:        #59a97c;
+  --mn-success-bg:     rgba(89, 169, 124, 0.16);
+  --mn-warning:        #d6a354;
+  --mn-warning-bg:     rgba(214, 163, 84, 0.16);
+  --mn-danger:         #c95765;
+  --mn-danger-bg:      rgba(201, 87, 101, 0.18);
+  --mn-info:           #6c9fd4;
+
+  /* --- Margonem Item Rarities (Clear, Instant Recognition) --- */
+  --mn-rarity-common:    #9f97b3;
+  --mn-rarity-unique:    #e1c166;
+  --mn-rarity-heroic:    #6aa5e3;
+  --mn-rarity-upgraded:  #c07ede;
+  --mn-rarity-legendary: #e2824b;
+  --mn-rarity-artefact:  #d95564;
+  --mn-rarity-pursuit:   #66bf8e;
+
+  /* --- Typography --- */
+  --mn-font-sans: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --mn-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* --- Radii --- */
+  --mn-radius-xs:  4px;
+  --mn-radius-sm:  6px;
+  --mn-radius-md:  9px;
+  --mn-radius-lg:  12px;
+  --mn-radius-pill: 999px;
+
+  /* --- Elevation (Single-Layer, GPU-Friendly Shadows) --- */
+  --mn-shadow-sm:  0 2px 8px rgba(5, 3, 10, 0.35);
+  --mn-shadow-md:  0 8px 24px rgba(5, 3, 10, 0.52);
+  --mn-shadow-lg:  0 16px 40px rgba(4, 2, 9, 0.66);
+
+  /* --- Motion (Snappy & Lightweight) --- */
+  --mn-ease: 130ms cubic-bezier(0.2, 0.7, 0.3, 1);
+
+  /* --- Sizing --- */
+  --mn-win-pad: 10px;
+  --mn-header-h: 30px;
+}
+
+/* Accent Presets controlled via Tampermonkey quick-settings */
+body.mn-accent-deep {
+  --mn-accent:         #7e5eb8;
+  --mn-accent-hover:   #9372ce;
+  --mn-border-accent:  rgba(148, 114, 214, 0.62);
+  --mn-accent-text:    #d4c2f5;
+}
+
+body.mn-accent-slate {
+  --mn-bg-base:        #121218;
+  --mn-bg-elevated:    #181822;
+  --mn-bg-surface:     #20202d;
+  --mn-accent:         #7e74a8;
+  --mn-accent-hover:   #9489bf;
+  --mn-border-default: rgba(164, 158, 194, 0.18);
+  --mn-accent-text:    #c6c0de;
+}
+
+/* Compact Mode for smaller screens (1366x768 / laptops) */
+body.mn-compact {
+  --mn-win-pad: 6px;
+  --mn-header-h: 26px;
+  --mn-radius-md: 7px;
+  --mn-radius-lg: 9px;
+}
+
+/* Ultra-Light Performance Mode (0 shadows, 0 transitions) */
+body.mn-perf,
+body.mn-perf * {
+  --mn-shadow-sm: none !important;
+  --mn-shadow-md: none !important;
+  --mn-shadow-lg: none !important;
+  --mn-ease: 0ms linear !important;
+  transition: none !important;
+  animation: none !important;
+}
+
+/* Base Font & Rendering across Game Layers (Safe: never breaks icon sprites) */
+body,
+.game-window-positioner,
+.layer,
+.border-window,
+.tip-wrapper,
+.popup-menu,
+.mAlert,
+.new-chat-window {
+  font-family: var(--mn-font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color: var(--mn-text-primary);
+}
+
+/* Tabular numbers for stats, timers, gold, HP, EXP (zero horizontal jitter) */
+.hp-bar,
+.exp-bar,
+.hero-data,
+.gold,
+.credits,
+.timer,
+.cooldown,
+.battle-turn-timer,
+.auction-price,
+[class*="timer"],
+[class*="counter"],
+[class*="gold"] {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Text Selection */
+::selection {
+  background: var(--mn-accent-soft);
+  color: var(--mn-text-primary);
+}

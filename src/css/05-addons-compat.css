@@ -1,0 +1,181 @@
+/* ==========================================================================
+   MARGONEM NOCTURNE THEME — 05: POPULAR ADDONS & SUITES COMPATIBILITY
+   Seamless dark-violet integration for:
+   - Lootlog (lootlog.pl / lootlog/monorepo)
+   - Gargonem (Priw8 / Priweejt — Panel dodatków+, miniMap+, Fullscreen)
+   - Maddonz (Barlag)
+   - gswist0 / margoaddons (AutoHeal, AutoUpgrade, QuickSmelt, Barter)
+   - Wexurro / MargonemDodatki (AutoHeal, MiniQuestSolution)
+   - Nerthus Global Addon & Chat Plus Plus (KrisAphalon)
+   - Zestaw NI by Roko / Yuuki Pack / NI Essentials / Margometer
+   ========================================================================== */
+
+/* Respect user toggle: disabling addon skinning removes all rules cleanly */
+
+/* ==========================================================================
+   1. LOOTLOG (lootlog.pl — React / Tailwind / Radix UI bridge)
+   ========================================================================== */
+
+body:not(.mn-no-addons) #lootlog-root,
+body:not(.mn-no-addons) [id^="lootlog"],
+body:not(.mn-no-addons) [data-lootlog-root],
+body:not(.mn-no-addons) .lootlog-container {
+  --background: 258 26% 9%;
+  --foreground: 260 32% 93%;
+  --card: 258 24% 12%;
+  --card-foreground: 260 32% 93%;
+  --popover: 258 24% 14%;
+  --popover-foreground: 260 32% 93%;
+  --primary: 261 38% 59%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 258 24% 18%;
+  --secondary-foreground: 260 22% 84%;
+  --muted: 258 22% 16%;
+  --muted-foreground: 258 15% 58%;
+  --accent: 261 32% 24%;
+  --accent-foreground: 261 52% 84%;
+  --border: 260 26% 24%;
+  --input: 258 24% 16%;
+  --ring: 261 38% 59%;
+  font-family: var(--mn-font-sans) !important;
+}
+
+body:not(.mn-no-addons) [class*="lootlog-window"],
+body:not(.mn-no-addons) [class*="lootlog-panel"],
+body:not(.mn-no-addons) [class*="ll-window"],
+body:not(.mn-no-addons) [data-lootlog-window] {
+  background: var(--mn-bg-glass) !important;
+  border: 1px solid var(--mn-border-default) !important;
+  border-radius: var(--mn-radius-md) !important;
+  box-shadow: var(--mn-shadow-md) !important;
+  color: var(--mn-text-primary) !important;
+}
+
+body:not(.mn-no-addons) [class*="lootlog-timer"],
+body:not(.mn-no-addons) [data-lootlog-timer] {
+  background: var(--mn-bg-elevated) !important;
+  border: 1px solid var(--mn-border-subtle) !important;
+  border-radius: var(--mn-radius-xs) !important;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ==========================================================================
+   2. GARGONEM & PRIW8 ADDONS (Panel dodatków+, miniMap+, Item Overlays)
+   ========================================================================== */
+
+body:not(.mn-no-addons) [class*="gargonem-window"],
+body:not(.mn-no-addons) [id*="gargonem"],
+body:not(.mn-no-addons) .priw8-window,
+body:not(.mn-no-addons) .priw8-panel,
+body:not(.mn-no-addons) .priw8-minimap-window {
+  background: var(--mn-bg-base) !important;
+  background-image: none !important;
+  border: 1px solid var(--mn-border-default) !important;
+  border-radius: var(--mn-radius-md) !important;
+  box-shadow: var(--mn-shadow-md) !important;
+  color: var(--mn-text-primary) !important;
+  font-family: var(--mn-font-sans) !important;
+}
+
+body:not(.mn-no-addons) [class*="gargonem"] .header,
+body:not(.mn-no-addons) .priw8-window .header {
+  background: var(--mn-bg-elevated) !important;
+  border-bottom: 1px solid var(--mn-border-subtle) !important;
+  color: var(--mn-accent-text) !important;
+  font-weight: 600;
+}
+
+/* SAFETY GUARD: Never break Priw8 item overlay canvases or small icon layers */
+.priw8-item-overlay,
+.priw8-item-small-icon {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  pointer-events: none;
+}
+
+/* ==========================================================================
+   3. MADDONZ (Barlag)
+   ========================================================================== */
+
+body:not(.mn-no-addons) [id*="maddonz"],
+body:not(.mn-no-addons) [class*="maddonz-window"],
+body:not(.mn-no-addons) [class*="maddonz-panel"],
+body:not(.mn-no-addons) [class*="maddonz-modal"] {
+  background: var(--mn-bg-base) !important;
+  background-image: none !important;
+  border: 1px solid var(--mn-border-default) !important;
+  border-radius: var(--mn-radius-md) !important;
+  box-shadow: var(--mn-shadow-md) !important;
+  color: var(--mn-text-primary) !important;
+  font-family: var(--mn-font-sans) !important;
+}
+
+body:not(.mn-no-addons) [class*="maddonz"] button,
+body:not(.mn-no-addons) [id*="maddonz"] button {
+  background: var(--mn-bg-surface) !important;
+  border: 1px solid var(--mn-border-default) !important;
+  border-radius: var(--mn-radius-xs) !important;
+  color: var(--mn-text-primary) !important;
+}
+
+body:not(.mn-no-addons) [class*="maddonz"] button:hover,
+body:not(.mn-no-addons) [id*="maddonz"] button:hover {
+  background: var(--mn-bg-hover) !important;
+  border-color: var(--mn-border-accent) !important;
+}
+
+/* ==========================================================================
+   4. NERTHUS GLOBAL ADDON & CHAT PLUS PLUS (KrisAphalon)
+   ========================================================================== */
+
+body:not(.mn-no-addons) [id*="nerthus"],
+body:not(.mn-no-addons) [class*="nerthus-panel"],
+body:not(.mn-no-addons) [class*="nerthus-window"],
+body:not(.mn-no-addons) .chat-plus-plus-window,
+body:not(.mn-no-addons) [class*="cpp-window"] {
+  background: var(--mn-bg-glass) !important;
+  border: 1px solid var(--mn-border-default) !important;
+  border-radius: var(--mn-radius-md) !important;
+  color: var(--mn-text-primary) !important;
+  font-family: var(--mn-font-sans) !important;
+}
+
+/* Preserve Nerthus RP weather/time overlays untouched */
+.nerthus-weather,
+.nerthus-night,
+#nerthus-weather-layer {
+  background: inherit;
+  border: none !important;
+}
+
+/* ==========================================================================
+   5. GSWIST0 / WEXURRO / ROKO / YUUKI / MARGOMETER / GENERIC NI ADDONS
+   ========================================================================== */
+
+body:not(.mn-no-addons) [class*="margoaddon"],
+body:not(.mn-no-addons) [class*="autoheal"],
+body:not(.mn-no-addons) [class*="margometer"],
+body:not(.mn-no-addons) [class*="quest-solution"],
+body:not(.mn-no-addons) [class*="roko-"],
+body:not(.mn-no-addons) [class*="yuuki-"] {
+  background: var(--mn-bg-elevated) !important;
+  border: 1px solid var(--mn-border-default) !important;
+  border-radius: var(--mn-radius-md) !important;
+  box-shadow: var(--mn-shadow-sm);
+  color: var(--mn-text-primary) !important;
+  font-family: var(--mn-font-sans) !important;
+}
+
+/* Universal Clean Bridge for any Addon injected into Margonem NI layers */
+body:not(.mn-no-addons) .alerts-layer > div[id]:not(.big-messages):not(.message-wrapper),
+body:not(.mn-no-addons) .windows-layer > .border-window[data-addon],
+body:not(.mn-no-addons) .game-window-positioner > div[class*="addon-window"] {
+  border-radius: var(--mn-radius-md);
+  font-family: var(--mn-font-sans);
+}
+
+/* Safety: Never clip or obscure canvases, icons, or map tiles inside any addon */
+canvas {
+  image-rendering: pixelated;
+}

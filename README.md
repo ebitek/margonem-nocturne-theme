@@ -1,0 +1,75 @@
+# Margonem Nocturne — Czysty motyw Dark Violet (NI + Dodatki)
+
+Lekki, minimalistyczny i przyjazny dla oczu motyw w odcieniach **przygaszonego ciemnego fioletu** (*Muted Dark Violet*) dla gry **Margonem.pl** (Nowy Interfejs + fallback SI + lobby `www.margonem.pl`).
+
+Zaprojektowany od zera tak, aby był **szybki, czysty i nierażący** (zero ciężkich PNG-ów, zero neonowych poświat, zero ciężkich pętli JS), a jednocześnie pokrywał **wszystkie 40+ pop-upów gry** i naturalnie łączył się z najpopularniejszymi dodatkami oraz zestawami społeczności.
+
+---
+
+## Najważniejsze cechy
+
+- **Przygaszony Dark Violet bez neonu** — głęboki śliwkowy grafit (`#0d0b13` / `#14111d` / `#1b1726`) + spokojny ametyst (`#8b6fc0`) i lawendowy tekst (`#cbb9ec`). Do wyboru 3 warianty w locie: **Dusk** (domyślny), **Amethyst** i **Slate**.
+- **Czytelna, nowoczesna typografia** — **Plus Jakarta Sans** (pełne polskie znaki `ą ć ę ł ń ó ś ź ż`, świetna czytelność w 11–13 px) + **JetBrains Mono** z `tabular-nums` dla HP, EXP, złota i timerów (liczby nigdy nie „skaczą”).
+- **Ultra-lekki i zoptymalizowany** — cały zminifikowany CSS (`dist/nocturne.min.css`) waży poniżej **5 KB po kompresji gzip**, bez `backdrop-filter` spowalniającego canvas gry i bez ciężkich `MutationObserver`. Dodatkowo wbudowany **Tryb wydajnościowy (0 cieni / 0 animacji)** na wojny i słabszy sprzęt.
+- **Wszystkie pop-upy i warstwy NI** — kompletne ostylowanie wszystkich **40+ okien, modali, alertów, menu kontekstowych i dymków (tooltipów)** — zobacz pełną listę w [docs/POPUPS_CATALOG.md](docs/POPUPS_CATALOG.md).
+- **Kompatybilność z najpopularniejszymi dodatkami i zestawami**:
+  - **Lootlog** (`lootlog.pl` / `lootlog/monorepo`) — mostek zmiennych Tailwind/Radix + okna timerów
+  - **Gargonem / Priw8** (`Panel dodatków+`, `miniMap+`, bezpieczne nakładki `.priw8-item-overlay`)
+  - **Maddonz** (Barlag)
+  - **gswist0 / margoaddons** (AutoHeal, AutoUpgrade, QuickSmelt, Barter)
+  - **Wexurro / MargonemDodatki** (AutoHeal, MiniQuestSolution)
+  - **Nerthus Global Addon & Chat Plus Plus** (KrisAphalon)
+  - **Zestaw NI by Roko**, **Yuuki Pack**, **NI Essentials**, **Margometer**
+- **Minimalny loader w Tampermonkey** — w Tampermonkey trzymasz tylko lekki plik `nocturne.user.js`, który pobiera i buforuje skompilowany CSS bezpośrednio z GitHuba (`@resource` + jsDelivr CDN, ładowanie przy `document-start` = **zero migania oryginalnego stylu**).
+
+---
+
+## Instalacja w Tampermonkey (2 kroki)
+
+1. Zainstaluj rozszerzenie **Tampermonkey** (Chrome / Edge / Firefox / Opera).
+2. Po wrzuceniu repo na swoje konto GitHub podmień w `nocturne.user.js` frazę `YOUR_GITHUB_USER` na swoją nazwę użytkownika GitHub, a następnie kliknij **Raw** przy pliku `nocturne.user.js` — Tampermonkey sam otworzy okno instalacji i będzie automatycznie pobierał aktualizacje!
+
+### Skróty i szybkie ustawienia w grze
+- **`Alt + Shift + N`** (lub mała ikona księżyca w prawym dolnym rogu) — otwiera panel ustawień na żywo bez przeładowania gry:
+  - Zmiana odcienia: **Dusk** / **Amethyst** / **Slate**
+  - **Tryb kompaktowy** (mniejsze paddingi na laptopy / 1366×768)
+  - **Tryb wydajnościowy** (wyłącza wszystkie cienie i animacje)
+  - **Ramki rzadkości** (delikatne obramowanie dla Leg / Her / Uni / Art)
+  - **Styl dodatków** (włącz/wyłącz mostki dla Lootlog, Gargonem, Maddonz itd.)
+  - **Odśwież CSS** — natychmiastowe pobranie nowej wersji stylu z GitHuba
+
+---
+
+## Struktura repozytorium
+
+```text
+margonem-nocturne-theme/
+├── nocturne.user.js          # Minimalny skrypt do Tampermonkey (loader + quick drawer)
+├── dist/
+│   ├── nocturne.css          # Połączony czytelny arkusz CSS
+│   └── nocturne.min.css      # Zminifikowany bundel produkcyjny (ładowany przez Tampermonkey)
+├── src/css/
+│   ├── 00-tokens.css         # Paleta kolorów, zmienne CSS, warianty, typografia
+│   ├── 01-base-hud.css       # HUD, paski HP/EXP, widżety, torby, minimapa, scrollbary
+│   ├── 02-windows-core.css   # Uniwersalne okna (.border-window), przyciski, inputy, tabele
+│   ├── 03-all-popups.css     # Wszystkie pop-upy: mAlert, dymki, menu, dialogi, łupy, handel
+│   ├── 04-game-modules.css   # Czat, walka, aukcje, sklep, klan, poczta, crafting, ulepszanie
+│   ├── 05-addons-compat.css  # Kompatybilność: Lootlog, Gargonem, Maddonz, Nerthus, gswist0…
+│   ├── 06-layout-enhancements.css  # Delikatne poprawki układu, drawer ustawień, fallback SI
+│   └── 07-website-lobby.css  # Ciemnofioletowe lobby www.margonem.pl i wybór postaci
+├── scripts/build.js          # Walidator + bundler + minifikator CSS (0 zależności)
+├── preview/index.html        # Interaktywny podgląd motywu offline w przeglądarce
+└── docs/POPUPS_CATALOG.md    # Pełny katalog 40+ pop-upów i poradnik jak je stylować
+```
+
+---
+
+## Edycja i własne modyfikacje
+
+Chcesz zmienić np. odcień fioletu albo układ konkretnego okna?
+1. Edytuj odpowiedni moduł w `src/css/` (np. kolory w `src/css/00-tokens.css`).
+2. Uruchom komendę budowania:
+   ```bash
+   node scripts/build.js
+   ```
+3. Otwórz `preview/index.html` w przeglądarce, żeby zobaczyć zmiany natychmiast, a potem zrób `git push` — Tampermonkey pobierze świeży `dist/nocturne.min.css`.

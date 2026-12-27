@@ -1,0 +1,398 @@
+/* ==========================================================================
+   MARGONEM NOCTURNE THEME — 04: GAME MODULES (CHAT, BATTLE, ECONOMY, CLAN)
+   Refined dark-violet styling for every major window in Margonem NI
+   ========================================================================== */
+
+/* ==========================================================================
+   1. CHAT (.chat-layer / .new-chat-window)
+   ========================================================================== */
+
+.layer.chat-layer,
+.new-chat-window,
+.chat-window {
+  background: var(--mn-bg-glass) !important;
+  background-image: none !important;
+  border: 1px solid var(--mn-border-default) !important;
+  border-radius: var(--mn-radius-md) !important;
+  box-shadow: var(--mn-shadow-sm);
+}
+
+.new-chat-window .chat-tabs,
+.new-chat-window .chat-channel-card-wrapper {
+  background: var(--mn-bg-elevated) !important;
+  background-image: none !important;
+  border-bottom: 1px solid var(--mn-border-subtle) !important;
+  padding: 3px 4px;
+  gap: 3px;
+}
+
+.new-chat-window .chat-channel-card,
+.new-chat-window .chat-tab {
+  background: transparent !important;
+  background-image: none !important;
+  border: 1px solid transparent !important;
+  border-radius: var(--mn-radius-xs) !important;
+  color: var(--mn-text-secondary) !important;
+  font-size: 11.5px;
+  font-weight: 500;
+  padding: 3px 8px;
+  transition: background-color var(--mn-ease), color var(--mn-ease);
+}
+
+.new-chat-window .chat-channel-card:hover,
+.new-chat-window .chat-tab:hover {
+  background: var(--mn-bg-surface) !important;
+  color: var(--mn-text-primary) !important;
+}
+
+.new-chat-window .chat-channel-card.active,
+.new-chat-window .chat-tab.active {
+  background: var(--mn-accent-soft) !important;
+  border-color: var(--mn-border-accent) !important;
+  color: var(--mn-accent-text) !important;
+  font-weight: 600;
+}
+
+/* Chat Messages Stream */
+.new-chat-window .chat-message-wrapper,
+.new-chat-window .chat-messages {
+  background: transparent !important;
+  font-size: 12px;
+  line-height: 1.45;
+  padding: 4px 6px;
+}
+
+.new-chat-window .one-message-wrapper,
+.new-chat-window .chat-message {
+  padding: 2px 5px;
+  border-radius: var(--mn-radius-xs);
+  transition: background-color var(--mn-ease);
+}
+
+.new-chat-window .one-message-wrapper:hover {
+  background: rgba(176, 156, 218, 0.06);
+}
+
+/* Chat Timestamps & Channel Color Harmonies */
+.new-chat-window .ts-section,
+.new-chat-window .message-ts {
+  color: var(--mn-text-muted) !important;
+  font-family: var(--mn-font-mono);
+  font-size: 10.5px;
+}
+
+.new-chat-window .one-message-wrapper.private-section,
+.new-chat-window .chat-PRIV {
+  background: rgba(139, 111, 192, 0.12);
+  border-left: 2px solid var(--mn-accent);
+}
+
+.new-chat-window .one-message-wrapper.clan-section,
+.new-chat-window .chat-CLAN {
+  border-left: 2px solid #59a97c;
+}
+
+.new-chat-window .one-message-wrapper.group-section,
+.new-chat-window .chat-GROUP {
+  border-left: 2px solid #6c9fd4;
+}
+
+.new-chat-window .one-message-wrapper.system-section,
+.new-chat-window .chat-SYSTEM {
+  color: var(--mn-warning) !important;
+}
+
+/* Chat Input Bar */
+.new-chat-window .chat-input-wrapper,
+.new-chat-window .input-wrapper {
+  background: var(--mn-bg-deep) !important;
+  border-top: 1px solid var(--mn-border-subtle) !important;
+  padding: 4px 6px;
+}
+
+.new-chat-window .chat-input-wrapper input,
+.new-chat-window .magic-input {
+  background: var(--mn-bg-elevated) !important;
+  border: 1px solid var(--mn-border-default) !important;
+  border-radius: var(--mn-radius-xs) !important;
+  color: var(--mn-text-primary) !important;
+  font-size: 12px;
+  padding: 4px 8px;
+}
+
+.new-chat-window .chat-input-wrapper input:focus,
+.new-chat-window .magic-input:focus {
+  border-color: var(--mn-accent) !important;
+}
+
+/* ==========================================================================
+   2. BATTLE (.battle-controller / .battle-window / .battle-log-window)
+   ========================================================================== */
+
+.battle-controller,
+.battle-window,
+.battle-panel {
+  background: var(--mn-bg-glass-heavy) !important;
+  border: 1px solid var(--mn-border-default) !important;
+  border-radius: var(--mn-radius-lg) !important;
+  box-shadow: var(--mn-shadow-lg);
+}
+
+.battle-controller .battle-panel-bottom,
+.battle-controller .battle-skills-panel,
+.battle-controller .skills-list {
+  background: var(--mn-bg-elevated) !important;
+  background-image: none !important;
+  border-top: 1px solid var(--mn-border-subtle) !important;
+  padding: 6px;
+}
+
+.battle-controller .skill-slot,
+.battle-controller .battle-skill {
+  background: var(--mn-bg-surface) !important;
+  border: 1px solid var(--mn-border-default) !important;
+  border-radius: var(--mn-radius-xs);
+  transition: border-color var(--mn-ease), background-color var(--mn-ease);
+}
+
+.battle-controller .skill-slot:hover,
+.battle-controller .battle-skill:hover {
+  border-color: var(--mn-accent) !important;
+  background: var(--mn-bg-hover) !important;
+}
+
+.battle-controller .skill-slot.active,
+.battle-controller .battle-skill.selected {
+  border-color: var(--mn-accent-hover) !important;
+  box-shadow: 0 0 0 1px var(--mn-accent);
+}
+
+/* Turn Indicator & Battle Log */
+.battle-controller .turn-timer,
+.battle-controller .battle-turn-timer {
+  color: var(--mn-accent-text) !important;
+  font-family: var(--mn-font-mono);
+  font-weight: 700;
+}
+
+.battle-log-window,
+.battle-log {
+  background: var(--mn-bg-base) !important;
+  border: 1px solid var(--mn-border-default) !important;
+  border-radius: var(--mn-radius-md);
+  font-size: 11.5px;
+  line-height: 1.45;
+}
+
+/* ==========================================================================
+   3. INVENTORY, EQUIPMENT & RARITY HIGHLIGHTS
+   ========================================================================== */
+
+body:not(.mn-no-rarity) .item[data-item-type="unique"],
+body:not(.mn-no-rarity) .item.t-uniupg {
+  box-shadow: inset 0 0 0 1px rgba(225, 193, 102, 0.55);
+  border-radius: var(--mn-radius-xs);
+}
+
+body:not(.mn-no-rarity) .item[data-item-type="heroic"],
+body:not(.mn-no-rarity) .item.t-her {
+  box-shadow: inset 0 0 0 1px rgba(106, 165, 227, 0.65);
+  border-radius: var(--mn-radius-xs);
+}
+
+body:not(.mn-no-rarity) .item[data-item-type="upgraded"],
+body:not(.mn-no-rarity) .item.t-upg {
+  box-shadow: inset 0 0 0 1px rgba(192, 126, 222, 0.62);
+  border-radius: var(--mn-radius-xs);
+}
+
+body:not(.mn-no-rarity) .item[data-item-type="legendary"],
+body:not(.mn-no-rarity) .item.t-leg {
+  box-shadow: inset 0 0 0 1.5px rgba(226, 130, 75, 0.8), 0 0 8px rgba(226, 130, 75, 0.22);
+  border-radius: var(--mn-radius-xs);
+}
+
+body:not(.mn-no-rarity) .item[data-item-type="artefact"],
+body:not(.mn-no-rarity) .item.t-art {
+  box-shadow: inset 0 0 0 1.5px rgba(217, 85, 100, 0.82), 0 0 8px rgba(217, 85, 100, 0.22);
+  border-radius: var(--mn-radius-xs);
+}
+
+/* ==========================================================================
+   4. SHOP, AUCTIONS, BARTER & DEPO
+   ========================================================================== */
+
+.shop-wrapper .shop-content,
+.shop-window .shop-items,
+.shop-wrapper .basket-wrapper {
+  background: var(--mn-bg-elevated) !important;
+  border: 1px solid var(--mn-border-subtle);
+  border-radius: var(--mn-radius-sm);
+}
+
+/* Auction House */
+.auction-window .auction-filters,
+.auctions-window .filters-wrapper,
+.auction-window .search-panel {
+  background: var(--mn-bg-elevated) !important;
+  border: 1px solid var(--mn-border-subtle);
+  border-radius: var(--mn-radius-sm);
+  padding: 8px;
+  margin-bottom: 6px;
+}
+
+.auction-window .one-auction,
+.auctions-window .auction-row {
+  background: var(--mn-bg-elevated) !important;
+  border-bottom: 1px solid var(--mn-border-subtle) !important;
+  transition: background-color var(--mn-ease);
+}
+
+.auction-window .one-auction:hover,
+.auctions-window .auction-row:hover {
+  background: var(--mn-bg-surface) !important;
+}
+
+.auction-window .price,
+.auctions-window .buyout-price {
+  color: var(--mn-gold) !important;
+  font-family: var(--mn-font-mono);
+  font-weight: 600;
+}
+
+/* Barter & Vaults (Depo / Clan Depo) */
+.barter-window .barter-item,
+.barter .barter-offer,
+.depo .depo-tabs,
+.clan-depo .depo-tabs {
+  background: var(--mn-bg-elevated) !important;
+  border: 1px solid var(--mn-border-subtle);
+  border-radius: var(--mn-radius-sm);
+}
+
+/* ==========================================================================
+   5. CRAFTING, ENHANCEMENT, SALVAGER, EXTRACTOR, BONUS RESELECT & SOCKETS
+   ========================================================================== */
+
+.crafting .recipe-item,
+.crafting-window .recipe-row,
+.enhancement .enhancement-panel,
+.salvager .salvage-panel,
+.extractor .extract-panel,
+.bonus-reselect .bonus-option,
+.item-socket .socket-slot {
+  background: var(--mn-bg-elevated) !important;
+  border: 1px solid var(--mn-border-subtle) !important;
+  border-radius: var(--mn-radius-sm);
+  transition: background-color var(--mn-ease), border-color var(--mn-ease);
+}
+
+.crafting .recipe-item:hover,
+.bonus-reselect .bonus-option:hover {
+  background: var(--mn-bg-surface) !important;
+  border-color: var(--mn-border-accent) !important;
+}
+
+.enhancement .progress-bar,
+.crafting .progress-bar {
+  background: var(--mn-bg-deep) !important;
+  border: 1px solid var(--mn-border-default);
+  border-radius: var(--mn-radius-pill);
+  overflow: hidden;
+}
+
+.enhancement .progress-bar .fill,
+.crafting .progress-bar .fill {
+  background: linear-gradient(90deg, var(--mn-accent-pressed), var(--mn-accent-hover)) !important;
+}
+
+/* ==========================================================================
+   6. CLAN, MAIL, QUESTS, SKILLS, BUILDS, WORLD MAP & MATCHMAKING
+   ========================================================================== */
+
+/* Clan */
+.clan .clan-info-panel,
+.clan-window .clan-section,
+.clan .clan-members-table {
+  background: var(--mn-bg-elevated) !important;
+  border: 1px solid var(--mn-border-subtle);
+  border-radius: var(--mn-radius-sm);
+}
+
+.clan .online-dot,
+.friends-window .online-status.online {
+  background: var(--mn-success) !important;
+  box-shadow: 0 0 6px rgba(89, 169, 124, 0.5);
+}
+
+/* Mail */
+.mails-window .one-mail-wraper,
+.mails-window .mail-row {
+  background: var(--mn-bg-elevated) !important;
+  border: 1px solid var(--mn-border-subtle) !important;
+  border-radius: var(--mn-radius-sm);
+  margin-bottom: 4px;
+  padding: 6px 8px;
+}
+
+.mails-window .one-mail-wraper.unread {
+  border-left: 3px solid var(--mn-accent) !important;
+  background: var(--mn-bg-surface) !important;
+}
+
+/* Quests & Quest Tracker */
+.quests-window .quest-item,
+.quest-log-window .quest-entry,
+.quest-track {
+  background: var(--mn-bg-elevated) !important;
+  border: 1px solid var(--mn-border-subtle) !important;
+  border-radius: var(--mn-radius-sm);
+}
+
+.quest-track {
+  background: var(--mn-bg-glass) !important;
+  padding: 6px 8px;
+}
+
+/* Skills & Builds */
+.skills-window .skill-row,
+.builds-window .build-card,
+.eq-sets-window .set-item {
+  background: var(--mn-bg-elevated) !important;
+  border: 1px solid var(--mn-border-subtle) !important;
+  border-radius: var(--mn-radius-sm);
+  padding: 6px 8px;
+}
+
+.builds-window .build-card.active,
+.eq-sets-window .set-item.active {
+  border-color: var(--mn-accent) !important;
+  background: var(--mn-accent-soft) !important;
+}
+
+/* Matchmaking, Calendar, Draconite Shop, Settings, Addons, News, Outfit */
+.matchmaking .rank-card,
+.rewards-calendar .day-box,
+.draconite-shop .offer-card,
+.gold-shop .offer-card,
+.settings-window .setting-row,
+.addons-panel .addon-row,
+.news-panel .news-item,
+.change-outfit .outfit-card {
+  background: var(--mn-bg-elevated) !important;
+  border: 1px solid var(--mn-border-subtle) !important;
+  border-radius: var(--mn-radius-sm);
+}
+
+.rewards-calendar .day-box.today,
+.rewards-calendar .day-box.claimable {
+  border-color: var(--mn-accent) !important;
+  background: var(--mn-accent-soft) !important;
+}
+
+.world-window .world-map-panel,
+.server-parameters .param-row {
+  background: var(--mn-bg-elevated) !important;
+  border: 1px solid var(--mn-border-subtle);
+  border-radius: var(--mn-radius-sm);
+}

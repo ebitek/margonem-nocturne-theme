@@ -1,0 +1,396 @@
+/* ==========================================================================
+   MARGONEM NOCTURNE THEME — 02: CORE WINDOWS, CONTROLS, BUTTONS & TABLES
+   Universal primitives that theme EVERY native & addon .border-window cleanly
+   ========================================================================== */
+
+/* --- Universal Margonem NI Window Frame (.border-window) --- */
+.border-window,
+.window-content-wrapper {
+  background: var(--mn-bg-base) !important;
+  background-image: none !important;
+  border: 1px solid var(--mn-border-default) !important;
+  border-image: none !important;
+  border-radius: var(--mn-radius-lg) !important;
+  box-shadow: var(--mn-shadow-md) !important;
+  color: var(--mn-text-primary);
+  overflow: visible;
+}
+
+/* Active / Focused Window subtle elevation highlight */
+.border-window.active,
+.border-window.focused,
+.border-window:focus-within {
+  border-color: var(--mn-border-accent) !important;
+  box-shadow: var(--mn-shadow-lg), 0 0 0 1px rgba(139, 111, 192, 0.16) !important;
+}
+
+/* Hide legacy heavy ornamental PNG corners / borders cleanly */
+.border-window .border-image,
+.border-window .window-decor,
+.border-window .left-decor,
+.border-window .right-decor,
+.border-window .top-decor,
+.border-window .bottom-decor,
+.border-window .corner-decor {
+  background-image: none !important;
+  border-image: none !important;
+}
+
+/* --- Window Title Bar / Header --- */
+.border-window .header-label-positioner,
+.border-window .window-header {
+  background: var(--mn-bg-elevated) !important;
+  background-image: none !important;
+  border-bottom: 1px solid var(--mn-border-subtle) !important;
+  border-radius: var(--mn-radius-lg) var(--mn-radius-lg) 0 0;
+  min-height: var(--mn-header-h);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 34px 0 14px;
+}
+
+.border-window .header-label,
+.border-window .header-label .text,
+.border-window .window-title {
+  background: transparent !important;
+  background-image: none !important;
+  color: var(--mn-accent-text) !important;
+  font-size: 12.5px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.015em;
+  text-shadow: none !important;
+  border: none !important;
+}
+
+/* --- Window Close Button (.close-decor / .close-but) --- */
+.border-window .close-decor,
+.border-window .close-but,
+.border-window .close-button {
+  background: var(--mn-bg-surface) !important;
+  background-image: none !important;
+  border: 1px solid var(--mn-border-subtle) !important;
+  border-radius: var(--mn-radius-xs) !important;
+  width: 22px !important;
+  height: 22px !important;
+  top: 4px !important;
+  right: 6px !important;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color var(--mn-ease), border-color var(--mn-ease), color var(--mn-ease);
+}
+
+.border-window .close-decor::before,
+.border-window .close-but::before {
+  content: "×";
+  color: var(--mn-text-secondary);
+  font-size: 16px;
+  line-height: 1;
+  font-weight: 500;
+}
+
+.border-window .close-decor:hover,
+.border-window .close-but:hover,
+.border-window .close-button:hover {
+  background: var(--mn-danger-bg) !important;
+  border-color: rgba(201, 87, 101, 0.5) !important;
+}
+
+.border-window .close-decor:hover::before,
+.border-window .close-but:hover::before {
+  color: #f4b4bc;
+}
+
+/* --- Window Content Container --- */
+.border-window .content,
+.border-window .inner-content,
+.border-window .window-body {
+  background: var(--mn-bg-base) !important;
+  background-image: none !important;
+  color: var(--mn-text-primary);
+  padding: var(--mn-win-pad);
+  border-radius: 0 0 var(--mn-radius-lg) var(--mn-radius-lg);
+}
+
+/* --- Tabs / Cards Header --- */
+.border-window .cards-header-wrapper,
+.border-window .cards-header,
+.border-window .tabs-header,
+.border-window .tab-bar {
+  background: var(--mn-bg-elevated) !important;
+  background-image: none !important;
+  border-bottom: 1px solid var(--mn-border-subtle) !important;
+  display: flex;
+  gap: 4px;
+  padding: 4px 6px 0;
+}
+
+.border-window .cards-header .card,
+.border-window .tabs-header .tab,
+.border-window .tab-item {
+  background: transparent !important;
+  background-image: none !important;
+  border: 1px solid transparent !important;
+  border-bottom: 2px solid transparent !important;
+  border-radius: var(--mn-radius-xs) var(--mn-radius-xs) 0 0 !important;
+  color: var(--mn-text-secondary) !important;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 5px 10px;
+  text-shadow: none !important;
+  transition: color var(--mn-ease), background-color var(--mn-ease), border-color var(--mn-ease);
+}
+
+.border-window .cards-header .card:hover,
+.border-window .tabs-header .tab:hover,
+.border-window .tab-item:hover {
+  background: var(--mn-bg-surface) !important;
+  color: var(--mn-text-primary) !important;
+}
+
+.border-window .cards-header .card.active,
+.border-window .tabs-header .tab.active,
+.border-window .tab-item.active {
+  background: var(--mn-accent-soft) !important;
+  color: var(--mn-accent-text) !important;
+  border-bottom-color: var(--mn-accent) !important;
+  font-weight: 600;
+}
+
+/* --- Buttons (All Margonem Variants: Default, Green, Violet, Blue, Red, Black, Small) --- */
+.button,
+button.margo-btn,
+.border-window button,
+.mAlert .button {
+  background: var(--mn-bg-surface) !important;
+  background-image: none !important;
+  border: 1px solid var(--mn-border-default) !important;
+  border-radius: var(--mn-radius-sm) !important;
+  color: var(--mn-text-primary) !important;
+  font-family: var(--mn-font-sans) !important;
+  font-size: 12px;
+  font-weight: 500;
+  text-shadow: none !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04) !important;
+  cursor: pointer;
+  transition: background-color var(--mn-ease), border-color var(--mn-ease), color var(--mn-ease);
+}
+
+.button:hover,
+.border-window button:hover {
+  background: var(--mn-bg-hover) !important;
+  border-color: var(--mn-border-strong) !important;
+}
+
+.button:active,
+.border-window button:active {
+  background: var(--mn-bg-active) !important;
+}
+
+.button.disabled,
+.button.black,
+.border-window button:disabled {
+  background: rgba(27, 23, 38, 0.65) !important;
+  border-color: var(--mn-border-subtle) !important;
+  color: var(--mn-text-disabled) !important;
+  cursor: not-allowed;
+  opacity: 0.72;
+}
+
+/* Primary / Confirm (Green in NI -> Muted Amethyst or Soft Sage Accent) */
+.button.green,
+.button.primary,
+.button.small.green {
+  background: var(--mn-accent) !important;
+  border-color: rgba(196, 174, 240, 0.35) !important;
+  color: #ffffff !important;
+  font-weight: 600;
+}
+
+.button.green:hover,
+.button.primary:hover {
+  background: var(--mn-accent-hover) !important;
+  border-color: rgba(212, 194, 248, 0.5) !important;
+}
+
+.button.green:active {
+  background: var(--mn-accent-pressed) !important;
+}
+
+/* Violet / Special Action */
+.button.violet,
+.button.purple {
+  background: rgba(139, 111, 192, 0.24) !important;
+  border-color: var(--mn-border-accent) !important;
+  color: var(--mn-accent-text) !important;
+}
+
+.button.violet:hover,
+.button.purple:hover {
+  background: rgba(139, 111, 192, 0.36) !important;
+}
+
+/* Danger / Red Action (Delete, Flee, Decline, Cancel) */
+.button.red,
+.button.danger {
+  background: var(--mn-danger-bg) !important;
+  border-color: rgba(201, 87, 101, 0.44) !important;
+  color: #f2bcc3 !important;
+}
+
+.button.red:hover,
+.button.danger:hover {
+  background: rgba(201, 87, 101, 0.32) !important;
+  border-color: rgba(220, 108, 122, 0.65) !important;
+}
+
+/* Info / Blue Action */
+.button.blue {
+  background: rgba(108, 159, 212, 0.18) !important;
+  border-color: rgba(108, 159, 212, 0.42) !important;
+  color: #c2dcf5 !important;
+}
+
+.button.blue:hover {
+  background: rgba(108, 159, 212, 0.28) !important;
+}
+
+/* Button inner overlay fix in NI */
+.button .background,
+.button .label-wrapper {
+  background: transparent !important;
+  background-image: none !important;
+}
+
+.button .label {
+  color: inherit !important;
+  text-shadow: none !important;
+}
+
+/* --- Inputs, Textareas, Selects & Checkboxes --- */
+.border-window input[type="text"],
+.border-window input[type="number"],
+.border-window input[type="password"],
+.border-window input[type="search"],
+.border-window textarea,
+.border-window select,
+.input-wrapper input,
+.mAlert input {
+  background: var(--mn-bg-deep) !important;
+  background-image: none !important;
+  border: 1px solid var(--mn-border-default) !important;
+  border-radius: var(--mn-radius-xs) !important;
+  color: var(--mn-text-primary) !important;
+  font-family: var(--mn-font-sans) !important;
+  font-size: 12px;
+  padding: 4px 8px;
+  outline: none !important;
+  transition: border-color var(--mn-ease), box-shadow var(--mn-ease);
+}
+
+.border-window input:focus,
+.border-window textarea:focus,
+.border-window select:focus,
+.mAlert input:focus {
+  border-color: var(--mn-accent) !important;
+  box-shadow: 0 0 0 2px var(--mn-accent-soft) !important;
+}
+
+.border-window input::placeholder,
+.border-window textarea::placeholder {
+  color: var(--mn-text-muted) !important;
+}
+
+/* Custom Margonem Checkbox (.margo-checkbox / .one-checkbox) */
+.one-checkbox .checkbox,
+.margo-checkbox .checkbox,
+.checkbox-custom {
+  background: var(--mn-bg-deep) !important;
+  background-image: none !important;
+  border: 1px solid var(--mn-border-strong) !important;
+  border-radius: 4px !important;
+  transition: background-color var(--mn-ease), border-color var(--mn-ease);
+}
+
+.one-checkbox .checkbox.active,
+.margo-checkbox .checkbox.active,
+.checkbox-custom.active,
+.one-checkbox input:checked + .checkbox {
+  background: var(--mn-accent) !important;
+  border-color: var(--mn-accent-hover) !important;
+}
+
+.one-checkbox .checkbox.active::after,
+.margo-checkbox .checkbox.active::after {
+  content: "✓";
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+/* --- Tables & Lists inside Windows (Auctions, Clan, Mail, Friends, WhoIsHere) --- */
+.border-window table {
+  border-collapse: separate;
+  border-spacing: 0;
+  width: 100%;
+}
+
+.border-window table th,
+.border-window .table-header,
+.border-window .list-header {
+  background: var(--mn-bg-elevated) !important;
+  background-image: none !important;
+  color: var(--mn-text-secondary) !important;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  border-bottom: 1px solid var(--mn-border-default) !important;
+  padding: 6px 8px;
+}
+
+.border-window table td,
+.border-window .table-row,
+.border-window .list-row {
+  border-bottom: 1px solid var(--mn-border-subtle) !important;
+  color: var(--mn-text-primary);
+  padding: 5px 8px;
+}
+
+.border-window table tr:hover td,
+.border-window .table-row:hover,
+.border-window .list-row:hover {
+  background: var(--mn-accent-softer) !important;
+}
+
+.border-window table tr.selected td,
+.border-window .list-row.active,
+.border-window .list-row.selected {
+  background: var(--mn-accent-soft) !important;
+}
+
+/* --- Horizontal Dividers & Section Headers --- */
+.border-window hr,
+.border-window .divider,
+.border-window .separator {
+  border: none !important;
+  border-top: 1px solid var(--mn-border-subtle) !important;
+  background: transparent !important;
+}
+
+.border-window .section-header,
+.border-window .sub-header {
+  color: var(--mn-accent-text) !important;
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  border-bottom: 1px solid var(--mn-border-subtle);
+  padding-bottom: 4px;
+  margin-bottom: 6px;
+}

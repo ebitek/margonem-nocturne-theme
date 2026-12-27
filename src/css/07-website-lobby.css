@@ -1,0 +1,57 @@
+/* ==========================================================================
+   MARGONEM NOCTURNE THEME — 07: MARGONEM.PL LOBBY & CHARACTER SELECT
+   Clean dark-violet polish for www.margonem.pl character entry & world list
+   ========================================================================== */
+
+body.mn-lobby,
+body.mn-lobby .body-container,
+body.mn-lobby .main-content,
+body.mn-lobby .c-container {
+  background-color: var(--mn-bg-deep) !important;
+  color: var(--mn-text-primary) !important;
+  font-family: var(--mn-font-sans) !important;
+}
+
+body.mn-lobby .c-panel,
+body.mn-lobby .character-box,
+body.mn-lobby .world-box,
+body.mn-lobby .charc,
+body.mn-lobby .card,
+body.mn-lobby .modal-content,
+body.mn-lobby .news-box {
+  background: var(--mn-bg-base) !important;
+  background-image: none !important;
+  border: 1px solid var(--mn-border-default) !important;
+  border-radius: var(--mn-radius-md) !important;
+  color: var(--mn-text-primary) !important;
+  box-shadow: var(--mn-shadow-sm);
+}
+
+body.mn-lobby .character-box:hover,
+body.mn-lobby .charc:hover {
+  background: var(--mn-bg-elevated) !important;
+  border-color: var(--mn-border-accent) !important;
+}
+
+body.mn-lobby .c-btn,
+body.mn-lobby .enter-game,
+body.mn-lobby button.btn-primary {
+  background: var(--mn-accent) !important;
+  border: 1px solid rgba(196, 174, 240, 0.35) !important;
+  border-radius: var(--mn-radius-sm) !important;
+  color: #ffffff !important;
+  font-weight: 600;
+}
+
+body.mn-lobby .c-btn:hover,
+body.mn-lobby .enter-game:hover {
+  background: var(--mn-accent-hover) !important;
+}
+
+body.mn-lobby a {
+  color: var(--mn-accent-text);
+}
+
+body.mn-lobby a:hover {
+  color: #e4d8fa;
+}

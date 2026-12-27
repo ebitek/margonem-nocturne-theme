@@ -1,0 +1,237 @@
+/* ==========================================================================
+   MARGONEM NOCTURNE THEME — 06: LAYOUT ENHANCEMENTS & SI GRACEFUL FALLBACK
+   Tasteful polish: clearer hierarchy, subtle active focus, cleaner spacing,
+   and quick-settings drawer styles for the lean Tampermonkey loader
+   ========================================================================== */
+
+/* --- Elevated Focus Ring on Active Windows & Modals --- */
+.border-window {
+  transition: border-color var(--mn-ease), box-shadow var(--mn-ease);
+}
+
+/* Subtle top accent hairline on high-priority interactive pop-ups */
+.mAlert::before,
+.loot-window::before,
+.dialogue-window::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 16px;
+  right: 16px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--mn-accent), transparent);
+  pointer-events: none;
+}
+
+/* --- Tasteful HUD Highlight: Hero Bar & Map Info Alignment --- */
+.layer.interface-layer .positioner.top .hud-container {
+  padding: 4px 10px;
+  gap: 8px;
+}
+
+.layer.interface-layer .bottom-panel {
+  padding: 4px 8px;
+}
+
+/* Better readability for numbers on dark canvas overlays */
+.interface-layer .amount,
+.item .amount {
+  font-family: var(--mn-font-mono);
+  font-size: 10.5px;
+  font-weight: 700;
+  color: #f4f1fb !important;
+  text-shadow: 0 1px 2px #000, 0 0 3px #000;
+}
+
+/* --- Nocturne Theme Quick-Settings Drawer (Injected by Tampermonkey) --- */
+#mn-launcher-btn {
+  position: fixed;
+  right: 12px;
+  bottom: 12px;
+  z-index: 99998;
+  width: 32px;
+  height: 32px;
+  border-radius: var(--mn-radius-sm);
+  background: var(--mn-bg-elevated);
+  border: 1px solid var(--mn-border-accent);
+  color: var(--mn-accent-text);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: var(--mn-shadow-md);
+  opacity: 0.72;
+  transition: opacity var(--mn-ease), background-color var(--mn-ease), transform var(--mn-ease);
+}
+
+#mn-launcher-btn:hover {
+  opacity: 1;
+  background: var(--mn-bg-hover);
+  transform: translateY(-1px);
+}
+
+#mn-settings-panel {
+  position: fixed;
+  right: 12px;
+  bottom: 52px;
+  z-index: 99999;
+  width: 280px;
+  background: var(--mn-bg-elevated);
+  border: 1px solid var(--mn-border-accent);
+  border-radius: var(--mn-radius-lg);
+  box-shadow: var(--mn-shadow-lg);
+  color: var(--mn-text-primary);
+  font-family: var(--mn-font-sans);
+  font-size: 12px;
+  padding: 12px;
+  display: none;
+}
+
+#mn-settings-panel.open {
+  display: block;
+}
+
+#mn-settings-panel .mn-sp-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 8px;
+  margin-bottom: 10px;
+  border-bottom: 1px solid var(--mn-border-subtle);
+}
+
+#mn-settings-panel .mn-sp-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--mn-accent-text);
+  letter-spacing: 0.01em;
+}
+
+#mn-settings-panel .mn-sp-ver {
+  font-family: var(--mn-font-mono);
+  font-size: 10px;
+  color: var(--mn-text-muted);
+  background: var(--mn-bg-surface);
+  padding: 2px 6px;
+  border-radius: var(--mn-radius-pill);
+}
+
+#mn-settings-panel .mn-sp-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--mn-border-subtle);
+}
+
+#mn-settings-panel .mn-sp-row:last-of-type {
+  border-bottom: none;
+}
+
+#mn-settings-panel .mn-sp-label {
+  color: var(--mn-text-primary);
+  font-weight: 500;
+}
+
+#mn-settings-panel .mn-sp-sub {
+  display: block;
+  font-size: 10.5px;
+  color: var(--mn-text-muted);
+}
+
+#mn-settings-panel .mn-sp-pills {
+  display: flex;
+  gap: 4px;
+  margin-top: 6px;
+}
+
+#mn-settings-panel .mn-pill {
+  flex: 1;
+  background: var(--mn-bg-surface);
+  border: 1px solid var(--mn-border-default);
+  border-radius: var(--mn-radius-xs);
+  color: var(--mn-text-secondary);
+  font-size: 11px;
+  font-weight: 500;
+  padding: 4px 6px;
+  cursor: pointer;
+  text-align: center;
+}
+
+#mn-settings-panel .mn-pill.active {
+  background: var(--mn-accent-soft);
+  border-color: var(--mn-accent);
+  color: var(--mn-accent-text);
+  font-weight: 600;
+}
+
+#mn-settings-panel .mn-toggle {
+  appearance: none;
+  width: 32px;
+  height: 18px;
+  border-radius: var(--mn-radius-pill);
+  background: var(--mn-bg-deep);
+  border: 1px solid var(--mn-border-strong);
+  position: relative;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+#mn-settings-panel .mn-toggle::after {
+  content: "";
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--mn-text-muted);
+  transition: transform var(--mn-ease), background-color var(--mn-ease);
+}
+
+#mn-settings-panel .mn-toggle:checked {
+  background: var(--mn-accent-soft);
+  border-color: var(--mn-accent);
+}
+
+#mn-settings-panel .mn-toggle:checked::after {
+  transform: translateX(14px);
+  background: var(--mn-accent-text);
+}
+
+#mn-settings-panel .mn-sp-foot {
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px solid var(--mn-border-subtle);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 10.5px;
+  color: var(--mn-text-muted);
+}
+
+/* ==========================================================================
+   GRACEFUL SI (STARY INTERFEJS) FALLBACK
+   Keeps classic SI windows cohesive if the user ever logs in on SI
+   ========================================================================== */
+
+#panel,
+#chat,
+#dlgwin,
+#shop,
+#mails,
+#clanbox,
+#battle,
+#skills,
+#addons,
+#config,
+#depo,
+#auctions,
+#quest-log-window,
+#lootbox {
+  background-color: var(--mn-bg-base) !important;
+  border: 1px solid var(--mn-border-default) !important;
+  border-radius: var(--mn-radius-md);
+  color: var(--mn-text-primary) !important;
+  font-family: var(--mn-font-sans) !important;
+}
