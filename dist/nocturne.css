@@ -1,4 +1,4 @@
-/*! Margonem Nocturne Theme v4.3.0 | Muted Dark Violet | MIT License */
+/*! Margonem Nocturne Theme v4.3.1 | Muted Dark Violet | MIT License */
 
 /* ==========================================================================
    MARGONEM NOCTURNE v4.0 "COZY TWILIGHT" — 00: DESIGN TOKENS & TYPOGRAPHY
@@ -313,29 +313,47 @@ html.mn-enabled .bottom-panel-of-bottom-positioner {
   filter: none !important;
 }
 
-/* Sculpted Winged Deck SVG aligned exactly to 664x96 at bottom:0 */
+/* Sculpted Winged Deck SVG (664x106, unclipped smooth arch at bottom:0!) */
 html.mn-enabled .bottom-panel-of-bottom-positioner::before {
   content: "";
   position: absolute;
   left: 0;
   right: 0;
   bottom: 0;
-  height: 96px;
+  height: 106px;
   background-color: transparent;
-  background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22664%22%20height%3D%2296%22%20viewBox%3D%220%200%20664%2096%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22deck%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%232c2044%22%2F%3E%3Cstop%20offset%3D%2236%25%22%20stop-color%3D%22%231d1531%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23110c1e%22%2F%3E%3C%2FlinearGradient%3E%3ClinearGradient%20id%3D%22goldEdge%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%220%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23c9a568%22%20stop-opacity%3D%220.24%22%2F%3E%3Cstop%20offset%3D%2216%25%22%20stop-color%3D%22%23e0be7c%22%20stop-opacity%3D%220.60%22%2F%3E%3Cstop%20offset%3D%2244%25%22%20stop-color%3D%22%23f2dab0%22%20stop-opacity%3D%220.88%22%2F%3E%3Cstop%20offset%3D%2250%25%22%20stop-color%3D%22%23fff2d4%22%20stop-opacity%3D%220.96%22%2F%3E%3Cstop%20offset%3D%2256%25%22%20stop-color%3D%22%23f2dab0%22%20stop-opacity%3D%220.88%22%2F%3E%3Cstop%20offset%3D%2284%25%22%20stop-color%3D%22%23e0be7c%22%20stop-opacity%3D%220.60%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23c9a568%22%20stop-opacity%3D%220.24%22%2F%3E%3C%2FlinearGradient%3E%3CradialGradient%20id%3D%22topSheen%22%20cx%3D%2250%25%22%20cy%3D%2218%25%22%20r%3D%2248%25%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23c494f5%22%20stop-opacity%3D%220.20%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23c494f5%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Cpath%20d%3D%22M%2010%2096%20L%2024%2032%20Q%2028%2022%2040%2022%20L%20284%2022%20A%2044%2044%200%200%201%20380%2022%20L%20624%2022%20Q%20636%2022%20640%2032%20L%20654%2096%20Z%22%20fill%3D%22url(%23deck)%22%2F%3E%3Cpath%20d%3D%22M%2010%2096%20L%2024%2032%20Q%2028%2022%2040%2022%20L%20284%2022%20A%2044%2044%200%200%201%20380%2022%20L%20624%2022%20Q%20636%2022%20640%2032%20L%20654%2096%20Z%22%20fill%3D%22url(%23topSheen)%22%2F%3E%3Crect%20x%3D%2246%22%20y%3D%2248%22%20width%3D%22198%22%20height%3D%2242%22%20rx%3D%227%22%20fill%3D%22%230d0917%22%20fill-opacity%3D%220.68%22%20stroke%3D%22%23bfa4eb%22%20stroke-opacity%3D%220.16%22%20stroke-width%3D%221%22%2F%3E%3Crect%20x%3D%22420%22%20y%3D%2248%22%20width%3D%22198%22%20height%3D%2242%22%20rx%3D%227%22%20fill%3D%22%230d0917%22%20fill-opacity%3D%220.68%22%20stroke%3D%22%23bfa4eb%22%20stroke-opacity%3D%220.16%22%20stroke-width%3D%221%22%2F%3E%3Ccircle%20cx%3D%22332%22%20cy%3D%2245.4%22%20r%3D%2241%22%20fill%3D%22%230c0816%22%20stroke%3D%22url(%23goldEdge)%22%20stroke-width%3D%221.35%22%2F%3E%3Ccircle%20cx%3D%22332%22%20cy%3D%2245.4%22%20r%3D%2238%22%20fill%3D%22none%22%20stroke%3D%22%23c8b0f0%22%20stroke-opacity%3D%220.18%22%20stroke-width%3D%221%22%2F%3E%3Cpath%20d%3D%22M%2027%2036%20Q%2030%2026%2042%2026%20L%20282%2026%22%20fill%3D%22none%22%20stroke%3D%22%23cdb6f2%22%20stroke-opacity%3D%220.16%22%20stroke-width%3D%221%22%2F%3E%3Cpath%20d%3D%22M%20382%2026%20L%20622%2026%20Q%20634%2026%20637%2036%22%20fill%3D%22none%22%20stroke%3D%22%23cdb6f2%22%20stroke-opacity%3D%220.16%22%20stroke-width%3D%221%22%2F%3E%3Cpath%20d%3D%22M%2010%2096%20L%2024%2032%20Q%2028%2022%2040%2022%20L%20284%2022%20A%2044%2044%200%200%201%20380%2022%20L%20624%2022%20Q%20636%2022%20640%2032%20L%20654%2096%22%20fill%3D%22none%22%20stroke%3D%22url(%23goldEdge)%22%20stroke-width%3D%221.35%22%2F%3E%3Cpolygon%20points%3D%2232%2C36%2035.5%2C32.5%2039%2C36%2035.5%2C39.5%22%20fill%3D%22%23e8ca8e%22%20fill-opacity%3D%220.65%22%2F%3E%3Cpolygon%20points%3D%22625%2C36%20628.5%2C32.5%20632%2C36%20628.5%2C39.5%22%20fill%3D%22%23e8ca8e%22%20fill-opacity%3D%220.65%22%2F%3E%3Cpolygon%20points%3D%22332%2C1%20335%2C4.2%20332%2C7.4%20329%2C4.2%22%20fill%3D%22%23f7e2b8%22%20fill-opacity%3D%220.88%22%2F%3E%3C%2Fsvg%3E");
+  background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22664%22%20height%3D%22106%22%20viewBox%3D%220%200%20664%20106%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22deck%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%232c2044%22%2F%3E%3Cstop%20offset%3D%2238%25%22%20stop-color%3D%22%231d1531%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23110c1e%22%2F%3E%3C%2FlinearGradient%3E%3ClinearGradient%20id%3D%22goldEdge%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%220%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23c9a568%22%20stop-opacity%3D%220.24%22%2F%3E%3Cstop%20offset%3D%2216%25%22%20stop-color%3D%22%23e0be7c%22%20stop-opacity%3D%220.60%22%2F%3E%3Cstop%20offset%3D%2244%25%22%20stop-color%3D%22%23f2dab0%22%20stop-opacity%3D%220.88%22%2F%3E%3Cstop%20offset%3D%2250%25%22%20stop-color%3D%22%23fff2d4%22%20stop-opacity%3D%220.96%22%2F%3E%3Cstop%20offset%3D%2256%25%22%20stop-color%3D%22%23f2dab0%22%20stop-opacity%3D%220.88%22%2F%3E%3Cstop%20offset%3D%2284%25%22%20stop-color%3D%22%23e0be7c%22%20stop-opacity%3D%220.60%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23c9a568%22%20stop-opacity%3D%220.24%22%2F%3E%3C%2FlinearGradient%3E%3CradialGradient%20id%3D%22topSheen%22%20cx%3D%2250%25%22%20cy%3D%2222%25%22%20r%3D%2248%25%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23c494f5%22%20stop-opacity%3D%220.20%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23c494f5%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Cpath%20d%3D%22M%2010%20106%20L%2024%2042%20Q%2028%2032%2040%2032%20L%20288%2032%20A%2045%2045%200%200%201%20376%2032%20L%20624%2032%20Q%20636%2032%20640%2042%20L%20654%20106%20Z%22%20fill%3D%22url(%23deck)%22%2F%3E%3Cpath%20d%3D%22M%2010%20106%20L%2024%2042%20Q%2028%2032%2040%2032%20L%20288%2032%20A%2045%2045%200%200%201%20376%2032%20L%20624%2032%20Q%20636%2032%20640%2042%20L%20654%20106%20Z%22%20fill%3D%22url(%23topSheen)%22%2F%3E%3Crect%20x%3D%2246%22%20y%3D%2257%22%20width%3D%22198%22%20height%3D%2242%22%20rx%3D%227%22%20fill%3D%22%230d0917%22%20fill-opacity%3D%220.68%22%20stroke%3D%22%23bfa4eb%22%20stroke-opacity%3D%220.16%22%20stroke-width%3D%221%22%2F%3E%3Crect%20x%3D%22420%22%20y%3D%2257%22%20width%3D%22198%22%20height%3D%2242%22%20rx%3D%227%22%20fill%3D%22%230d0917%22%20fill-opacity%3D%220.68%22%20stroke%3D%22%23bfa4eb%22%20stroke-opacity%3D%220.16%22%20stroke-width%3D%221%22%2F%3E%3Ccircle%20cx%3D%22332%22%20cy%3D%2254%22%20r%3D%2240%22%20fill%3D%22%230c0816%22%20stroke%3D%22url(%23goldEdge)%22%20stroke-width%3D%221.35%22%2F%3E%3Ccircle%20cx%3D%22332%22%20cy%3D%2254%22%20r%3D%2237.5%22%20fill%3D%22none%22%20stroke%3D%22%23c8b0f0%22%20stroke-opacity%3D%220.18%22%20stroke-width%3D%221%22%2F%3E%3Cpath%20d%3D%22M%2027%2046%20Q%2030%2036%2042%2036%20L%20286%2036%22%20fill%3D%22none%22%20stroke%3D%22%23cdb6f2%22%20stroke-opacity%3D%220.16%22%20stroke-width%3D%221%22%2F%3E%3Cpath%20d%3D%22M%20378%2036%20L%20622%2036%20Q%20634%2036%20637%2046%22%20fill%3D%22none%22%20stroke%3D%22%23cdb6f2%22%20stroke-opacity%3D%220.16%22%20stroke-width%3D%221%22%2F%3E%3Cpath%20d%3D%22M%2010%20106%20L%2024%2042%20Q%2028%2032%2040%2032%20L%20288%2032%20A%2045%2045%200%200%201%20376%2032%20L%20624%2032%20Q%20636%2032%20640%2042%20L%20654%20106%22%20fill%3D%22none%22%20stroke%3D%22url(%23goldEdge)%22%20stroke-width%3D%221.35%22%2F%3E%3Cpolygon%20points%3D%2232%2C46%2035.5%2C42.5%2039%2C46%2035.5%2C49.5%22%20fill%3D%22%23e8ca8e%22%20fill-opacity%3D%220.65%22%2F%3E%3Cpolygon%20points%3D%22625%2C46%20628.5%2C42.5%20632%2C46%20628.5%2C49.5%22%20fill%3D%22%23e8ca8e%22%20fill-opacity%3D%220.65%22%2F%3E%3Cpolygon%20points%3D%22332%2C6%20335%2C9.2%20332%2C12.4%20329%2C9.2%22%20fill%3D%22%23f7e2b8%22%20fill-opacity%3D%220.90%22%2F%3E%3C%2Fsvg%3E");
   background-position: center bottom;
   background-repeat: no-repeat;
-  background-size: 664px 96px;
+  background-size: 664px 106px;
   pointer-events: none;
   z-index: 1;
 }
 
-/* FULL UNCLIPPED 72x72 CIRCULAR HP POTION ORB (Centered at x:332, y:90 in 140.6px panel!) */
+/* Pin overlay wrappers to exact same bottom:0 / 106px coordinate frame! */
+html.mn-enabled .bottom-panel-of-bottom-positioner .exp-bar-wrapper,
+html.mn-enabled .bottom-panel-of-bottom-positioner .exp-bar-wrapper .exp-progress,
+html.mn-enabled .bottom-panel-of-bottom-positioner .battle-bars-wrapper,
+html.mn-enabled .bottom-panel-of-bottom-positioner .battle-bars-wrapper .battle-bar,
+html.mn-enabled .bottom-panel-of-bottom-positioner .bottom-panel-pointer-bg {
+  position: absolute !important;
+  left: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  top: auto !important;
+  width: 664px !important;
+  height: 106px !important;
+  pointer-events: none !important;
+  z-index: 4 !important;
+}
+
+/* FULL UNCLIPPED 72x72 CIRCULAR HP POTION ORB — Anchored via bottom:16px (center = bottom:52px = exact SVG socket!) */
 html.mn-enabled .bottom-panel-of-bottom-positioner .hp-indicator-wrapper {
+  position: absolute !important;
   left: 296px !important;
-  top: 54px !important;
+  bottom: 16px !important;
+  top: auto !important;
   right: auto !important;
-  bottom: auto !important;
   width: 72px !important;
   height: 72px !important;
   border-radius: 50% !important;
@@ -346,7 +364,7 @@ html.mn-enabled .bottom-panel-of-bottom-positioner .hp-indicator-wrapper {
   filter: none !important;
 }
 
-/* Native 98x78 .hp-indicator scaled cleanly to exact 72x72 so JS blood-height stays 100% accurate! */
+/* Native 98x78 .hp-indicator scaled cleanly to exact 72x72 */
 html.mn-enabled .bottom-panel-of-bottom-positioner .hp-indicator {
   left: 0 !important;
   top: 0 !important;
@@ -399,7 +417,7 @@ html.mn-enabled .bottom-panel .hp-indicator-wrapper > .glass {
   pointer-events: auto !important;
 }
 
-/* Slim 8px Jewel-Like EXP / Energy / Mana Rails (Zero Collision with Orb or Readouts!) */
+/* Slim 8px Jewel-Like EXP / Energy / Mana Rails (Anchored at bottom:56px, cleanly above slots!) */
 html.mn-enabled .interface-layer .exp-bar-wrapper .exp-progress .overlay,
 html.mn-enabled .bottom-panel .exp-progress > .overlay,
 html.mn-enabled .battle-bars-wrapper .battle-bar .background,
@@ -411,36 +429,38 @@ html.mn-enabled .bottom-panel-of-bottom-positioner .pointer-ttl-graphic {
   pointer-events: none !important;
 }
 
-html.mn-enabled .bottom-panel-of-bottom-positioner .exp-bar-wrapper,
-html.mn-enabled .bottom-panel-of-bottom-positioner .battle-bars-wrapper,
-html.mn-enabled .bottom-panel-of-bottom-positioner .bottom-panel-pointer-bg {
-  z-index: 4 !important;
-}
-
 html.mn-enabled .interface-layer .exp-bar-wrapper .exp-progress.left .progress,
 html.mn-enabled .battle-bars-wrapper .battle-bar.energy .bar-overflow {
-  left: 44px !important;
-  top: 80px !important;
-  width: 182px !important;
+  position: absolute !important;
+  left: 48px !important;
+  bottom: 56px !important;
+  top: auto !important;
+  right: auto !important;
+  width: 184px !important;
   height: 8px !important;
   background-color: #0e0a18 !important;
   border: 1px solid rgba(178, 154, 224, 0.26) !important;
   border-radius: 999px !important;
   overflow: hidden !important;
   box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.72) !important;
+  pointer-events: auto !important;
 }
 
 html.mn-enabled .interface-layer .exp-bar-wrapper .exp-progress.right .progress,
 html.mn-enabled .battle-bars-wrapper .battle-bar.mana .bar-overflow {
-  left: 438px !important;
-  top: 80px !important;
-  width: 182px !important;
+  position: absolute !important;
+  left: 432px !important;
+  bottom: 56px !important;
+  top: auto !important;
+  right: auto !important;
+  width: 184px !important;
   height: 8px !important;
   background-color: #0e0a18 !important;
   border: 1px solid rgba(178, 154, 224, 0.26) !important;
   border-radius: 999px !important;
   overflow: hidden !important;
   box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.72) !important;
+  pointer-events: auto !important;
 }
 
 html.mn-enabled .interface-layer .exp-bar-wrapper .exp-progress .progress .inner {
@@ -460,57 +480,62 @@ html.mn-enabled .battle-bars-wrapper .battle-bar.mana .bar-overflow .inner {
   background-image: linear-gradient(90deg, var(--mn-mana-start), var(--mn-mana-end)) !important;
 }
 
-/* Cleanly Spaced Readouts: 57,02% (x:234..286) & 0 min (x:378..430) — 10px gap from Orb! */
+/* Cleanly Spaced Readouts: 57,02% & 0 min at bottom:52px */
 html.mn-enabled .bottom-panel-of-bottom-positioner .pointer-exp,
 html.mn-enabled .battle-bars-wrapper .battle-bar.energy .values {
-  left: 234px !important;
-  top: 76px !important;
+  position: absolute !important;
+  left: 238px !important;
+  bottom: 52px !important;
+  top: auto !important;
   right: auto !important;
-  bottom: auto !important;
-  width: 52px !important;
+  width: 48px !important;
   height: 16px !important;
   line-height: 16px !important;
   font-size: 9.5px !important;
   text-align: center !important;
   white-space: nowrap !important;
-  background-color: rgba(14, 10, 24, 0.85) !important;
+  background-color: rgba(14, 10, 24, 0.88) !important;
   border: 1px solid rgba(223, 190, 127, 0.28) !important;
   border-radius: 999px !important;
   color: var(--mn-gold-soft) !important;
   text-shadow: none !important;
+  pointer-events: auto !important;
 }
 
 html.mn-enabled .bottom-panel-of-bottom-positioner .pointer-ttl,
 html.mn-enabled .battle-bars-wrapper .battle-bar.mana .values {
+  position: absolute !important;
   left: 378px !important;
-  top: 76px !important;
+  bottom: 52px !important;
+  top: auto !important;
   right: auto !important;
-  bottom: auto !important;
-  width: 52px !important;
+  width: 48px !important;
   height: 16px !important;
   line-height: 16px !important;
   font-size: 9.5px !important;
   text-align: center !important;
   white-space: nowrap !important;
-  background-color: rgba(14, 10, 24, 0.85) !important;
+  background-color: rgba(14, 10, 24, 0.88) !important;
   border: 1px solid rgba(223, 190, 127, 0.28) !important;
   border-radius: 999px !important;
   color: var(--mn-gold-soft) !important;
   text-shadow: none !important;
+  pointer-events: auto !important;
 }
 
-/* Hide EXP/TTL during combat so Energy/Mana sit in exact same slots with zero collision */
+/* Hide EXP/TTL during combat */
 html.mn-enabled .in-battle .bottom-panel-pointer-bg,
 html.mn-enabled .in-battle .bottom-panel-of-bottom-positioner .exp-bar-wrapper {
   display: none !important;
 }
 
-/* Lagmeter neatly tucked beside slot 5 (y:97..131 — ZERO overlap with 0 min!) */
+/* Lagmeter neatly tucked beside slot 5 at bottom:10px */
 html.mn-enabled .bottom-panel-of-bottom-positioner .lagmeter {
-  left: 398px !important;
-  top: 97px !important;
+  position: absolute !important;
+  left: 394px !important;
+  bottom: 10px !important;
+  top: auto !important;
   right: auto !important;
-  bottom: auto !important;
   width: 14px !important;
   height: 34px !important;
   background-color: #100b1b !important;
@@ -1307,7 +1332,7 @@ html.mn-enabled :is(.button, .auction-but) {
   box-shadow: inset 0 1px 0 rgba(255, 236, 200, 0.07) !important;
 }
 
-/* Remove ALL nested double borders / native highlight pseudo-overlays on every .button variant! */
+/* Completely suppress native NI silver outer bevel ring on ALL .button variants! */
 html.mn-enabled .button::before,
 html.mn-enabled .button::after,
 html.mn-enabled .button.green::before,
@@ -1318,26 +1343,26 @@ html.mn-enabled .button.blue::before,
 html.mn-enabled .button.small::before,
 html.mn-enabled .button.black::before,
 html.mn-enabled .button.active::before,
+html.mn-enabled .button.pressed::before,
 html.mn-enabled .button.window-is-open::before,
+html.mn-enabled .divide-button .button::before,
 html.mn-enabled .auction-but::before,
-html.mn-enabled .auction-but::after,
+html.mn-enabled .auction-but::after {
+  display: none !important;
+  content: none !important;
+}
+
+/* Clear inner button wrappers WITHOUT erasing Loot [✓]/[×]/[★] icon sprites (.want/.not/.must)! */
 html.mn-enabled .button .background,
 html.mn-enabled .button .label-wrapper,
 html.mn-enabled .button .click-area,
-html.mn-enabled .button .label {
+html.mn-enabled .button .label:not(.want):not(.not):not(.must) {
   background-color: transparent !important;
   background-image: none !important;
   border: none !important;
   border-image: none !important;
   box-shadow: none !important;
   outline: none !important;
-}
-
-/* Preserve checkmark/cross icons inside Loot Window Need/Pass buttons */
-html.mn-enabled .loot-window .loot-item-wrapper .button .label.want,
-html.mn-enabled .loot-window .loot-item-wrapper .button .label.not,
-html.mn-enabled .loot-window .loot-item-wrapper .button .label.must {
-  background-image: revert !important;
 }
 
 html.mn-enabled :is(.button, .auction-but):hover:not(.disabled):not(.disable) {

@@ -343,7 +343,7 @@ html.mn-enabled :is(.button, .auction-but) {
   box-shadow: inset 0 1px 0 rgba(255, 236, 200, 0.07) !important;
 }
 
-/* Remove ALL nested double borders / native highlight pseudo-overlays on every .button variant! */
+/* Completely suppress native NI silver outer bevel ring on ALL .button variants! */
 html.mn-enabled .button::before,
 html.mn-enabled .button::after,
 html.mn-enabled .button.green::before,
@@ -354,26 +354,26 @@ html.mn-enabled .button.blue::before,
 html.mn-enabled .button.small::before,
 html.mn-enabled .button.black::before,
 html.mn-enabled .button.active::before,
+html.mn-enabled .button.pressed::before,
 html.mn-enabled .button.window-is-open::before,
+html.mn-enabled .divide-button .button::before,
 html.mn-enabled .auction-but::before,
-html.mn-enabled .auction-but::after,
+html.mn-enabled .auction-but::after {
+  display: none !important;
+  content: none !important;
+}
+
+/* Clear inner button wrappers WITHOUT erasing Loot [✓]/[×]/[★] icon sprites (.want/.not/.must)! */
 html.mn-enabled .button .background,
 html.mn-enabled .button .label-wrapper,
 html.mn-enabled .button .click-area,
-html.mn-enabled .button .label {
+html.mn-enabled .button .label:not(.want):not(.not):not(.must) {
   background-color: transparent !important;
   background-image: none !important;
   border: none !important;
   border-image: none !important;
   box-shadow: none !important;
   outline: none !important;
-}
-
-/* Preserve checkmark/cross icons inside Loot Window Need/Pass buttons */
-html.mn-enabled .loot-window .loot-item-wrapper .button .label.want,
-html.mn-enabled .loot-window .loot-item-wrapper .button .label.not,
-html.mn-enabled .loot-window .loot-item-wrapper .button .label.must {
-  background-image: revert !important;
 }
 
 html.mn-enabled :is(.button, .auction-but):hover:not(.disabled):not(.disable) {

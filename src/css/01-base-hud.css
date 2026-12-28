@@ -132,29 +132,47 @@ html.mn-enabled .bottom-panel-of-bottom-positioner {
   filter: none !important;
 }
 
-/* Sculpted Winged Deck SVG aligned exactly to 664x96 at bottom:0 */
+/* Sculpted Winged Deck SVG (664x106, unclipped smooth arch at bottom:0!) */
 html.mn-enabled .bottom-panel-of-bottom-positioner::before {
   content: "";
   position: absolute;
   left: 0;
   right: 0;
   bottom: 0;
-  height: 96px;
+  height: 106px;
   background-color: transparent;
   background-image: {{SVG:hud-bottom}};
   background-position: center bottom;
   background-repeat: no-repeat;
-  background-size: 664px 96px;
+  background-size: 664px 106px;
   pointer-events: none;
   z-index: 1;
 }
 
-/* FULL UNCLIPPED 72x72 CIRCULAR HP POTION ORB (Centered at x:332, y:90 in 140.6px panel!) */
+/* Pin overlay wrappers to exact same bottom:0 / 106px coordinate frame! */
+html.mn-enabled .bottom-panel-of-bottom-positioner .exp-bar-wrapper,
+html.mn-enabled .bottom-panel-of-bottom-positioner .exp-bar-wrapper .exp-progress,
+html.mn-enabled .bottom-panel-of-bottom-positioner .battle-bars-wrapper,
+html.mn-enabled .bottom-panel-of-bottom-positioner .battle-bars-wrapper .battle-bar,
+html.mn-enabled .bottom-panel-of-bottom-positioner .bottom-panel-pointer-bg {
+  position: absolute !important;
+  left: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  top: auto !important;
+  width: 664px !important;
+  height: 106px !important;
+  pointer-events: none !important;
+  z-index: 4 !important;
+}
+
+/* FULL UNCLIPPED 72x72 CIRCULAR HP POTION ORB — Anchored via bottom:16px (center = bottom:52px = exact SVG socket!) */
 html.mn-enabled .bottom-panel-of-bottom-positioner .hp-indicator-wrapper {
+  position: absolute !important;
   left: 296px !important;
-  top: 54px !important;
+  bottom: 16px !important;
+  top: auto !important;
   right: auto !important;
-  bottom: auto !important;
   width: 72px !important;
   height: 72px !important;
   border-radius: 50% !important;
@@ -165,7 +183,7 @@ html.mn-enabled .bottom-panel-of-bottom-positioner .hp-indicator-wrapper {
   filter: none !important;
 }
 
-/* Native 98x78 .hp-indicator scaled cleanly to exact 72x72 so JS blood-height stays 100% accurate! */
+/* Native 98x78 .hp-indicator scaled cleanly to exact 72x72 */
 html.mn-enabled .bottom-panel-of-bottom-positioner .hp-indicator {
   left: 0 !important;
   top: 0 !important;
@@ -218,7 +236,7 @@ html.mn-enabled .bottom-panel .hp-indicator-wrapper > .glass {
   pointer-events: auto !important;
 }
 
-/* Slim 8px Jewel-Like EXP / Energy / Mana Rails (Zero Collision with Orb or Readouts!) */
+/* Slim 8px Jewel-Like EXP / Energy / Mana Rails (Anchored at bottom:56px, cleanly above slots!) */
 html.mn-enabled .interface-layer .exp-bar-wrapper .exp-progress .overlay,
 html.mn-enabled .bottom-panel .exp-progress > .overlay,
 html.mn-enabled .battle-bars-wrapper .battle-bar .background,
@@ -230,36 +248,38 @@ html.mn-enabled .bottom-panel-of-bottom-positioner .pointer-ttl-graphic {
   pointer-events: none !important;
 }
 
-html.mn-enabled .bottom-panel-of-bottom-positioner .exp-bar-wrapper,
-html.mn-enabled .bottom-panel-of-bottom-positioner .battle-bars-wrapper,
-html.mn-enabled .bottom-panel-of-bottom-positioner .bottom-panel-pointer-bg {
-  z-index: 4 !important;
-}
-
 html.mn-enabled .interface-layer .exp-bar-wrapper .exp-progress.left .progress,
 html.mn-enabled .battle-bars-wrapper .battle-bar.energy .bar-overflow {
-  left: 44px !important;
-  top: 80px !important;
-  width: 182px !important;
+  position: absolute !important;
+  left: 48px !important;
+  bottom: 56px !important;
+  top: auto !important;
+  right: auto !important;
+  width: 184px !important;
   height: 8px !important;
   background-color: #0e0a18 !important;
   border: 1px solid rgba(178, 154, 224, 0.26) !important;
   border-radius: 999px !important;
   overflow: hidden !important;
   box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.72) !important;
+  pointer-events: auto !important;
 }
 
 html.mn-enabled .interface-layer .exp-bar-wrapper .exp-progress.right .progress,
 html.mn-enabled .battle-bars-wrapper .battle-bar.mana .bar-overflow {
-  left: 438px !important;
-  top: 80px !important;
-  width: 182px !important;
+  position: absolute !important;
+  left: 432px !important;
+  bottom: 56px !important;
+  top: auto !important;
+  right: auto !important;
+  width: 184px !important;
   height: 8px !important;
   background-color: #0e0a18 !important;
   border: 1px solid rgba(178, 154, 224, 0.26) !important;
   border-radius: 999px !important;
   overflow: hidden !important;
   box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.72) !important;
+  pointer-events: auto !important;
 }
 
 html.mn-enabled .interface-layer .exp-bar-wrapper .exp-progress .progress .inner {
@@ -279,57 +299,62 @@ html.mn-enabled .battle-bars-wrapper .battle-bar.mana .bar-overflow .inner {
   background-image: linear-gradient(90deg, var(--mn-mana-start), var(--mn-mana-end)) !important;
 }
 
-/* Cleanly Spaced Readouts: 57,02% (x:234..286) & 0 min (x:378..430) — 10px gap from Orb! */
+/* Cleanly Spaced Readouts: 57,02% & 0 min at bottom:52px */
 html.mn-enabled .bottom-panel-of-bottom-positioner .pointer-exp,
 html.mn-enabled .battle-bars-wrapper .battle-bar.energy .values {
-  left: 234px !important;
-  top: 76px !important;
+  position: absolute !important;
+  left: 238px !important;
+  bottom: 52px !important;
+  top: auto !important;
   right: auto !important;
-  bottom: auto !important;
-  width: 52px !important;
+  width: 48px !important;
   height: 16px !important;
   line-height: 16px !important;
   font-size: 9.5px !important;
   text-align: center !important;
   white-space: nowrap !important;
-  background-color: rgba(14, 10, 24, 0.85) !important;
+  background-color: rgba(14, 10, 24, 0.88) !important;
   border: 1px solid rgba(223, 190, 127, 0.28) !important;
   border-radius: 999px !important;
   color: var(--mn-gold-soft) !important;
   text-shadow: none !important;
+  pointer-events: auto !important;
 }
 
 html.mn-enabled .bottom-panel-of-bottom-positioner .pointer-ttl,
 html.mn-enabled .battle-bars-wrapper .battle-bar.mana .values {
+  position: absolute !important;
   left: 378px !important;
-  top: 76px !important;
+  bottom: 52px !important;
+  top: auto !important;
   right: auto !important;
-  bottom: auto !important;
-  width: 52px !important;
+  width: 48px !important;
   height: 16px !important;
   line-height: 16px !important;
   font-size: 9.5px !important;
   text-align: center !important;
   white-space: nowrap !important;
-  background-color: rgba(14, 10, 24, 0.85) !important;
+  background-color: rgba(14, 10, 24, 0.88) !important;
   border: 1px solid rgba(223, 190, 127, 0.28) !important;
   border-radius: 999px !important;
   color: var(--mn-gold-soft) !important;
   text-shadow: none !important;
+  pointer-events: auto !important;
 }
 
-/* Hide EXP/TTL during combat so Energy/Mana sit in exact same slots with zero collision */
+/* Hide EXP/TTL during combat */
 html.mn-enabled .in-battle .bottom-panel-pointer-bg,
 html.mn-enabled .in-battle .bottom-panel-of-bottom-positioner .exp-bar-wrapper {
   display: none !important;
 }
 
-/* Lagmeter neatly tucked beside slot 5 (y:97..131 — ZERO overlap with 0 min!) */
+/* Lagmeter neatly tucked beside slot 5 at bottom:10px */
 html.mn-enabled .bottom-panel-of-bottom-positioner .lagmeter {
-  left: 398px !important;
-  top: 97px !important;
+  position: absolute !important;
+  left: 394px !important;
+  bottom: 10px !important;
+  top: auto !important;
   right: auto !important;
-  bottom: auto !important;
   width: 14px !important;
   height: 34px !important;
   background-color: #100b1b !important;
