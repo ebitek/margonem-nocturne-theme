@@ -1,8 +1,11 @@
-# Margonem Nocturne — Czysty motyw Dark Violet (NI + Dodatki)
+# Margonem Nocturne v2 — Elegancki motyw Dark Violet (NI + 17+ Dodatków)
 
-Lekki, minimalistyczny i przyjazny dla oczu motyw w odcieniach **przygaszonego ciemnego fioletu** (*Muted Dark Violet*) dla gry **Margonem.pl** (Nowy Interfejs + fallback SI + lobby `www.margonem.pl`).
+Lekki, minimalistyczny i stonowany motyw w odcieniach **Obsidian-Violet** (*Muted Dark Violet*) dla gry **Margonem.pl** (Nowy Interfejs + fallback SI + lobby `www.margonem.pl`).
 
-Zaprojektowany od zera tak, aby był **szybki, czysty i nierażący** (zero ciężkich PNG-ów, zero neonowych poświat, zero ciężkich pętli JS), a jednocześnie pokrywał **wszystkie 40+ pop-upów gry** i naturalnie łączył się z najpopularniejszymi dodatkami oraz zestawami społeczności.
+W wersji **v2.0.0** motyw został całkowicie przebudowany pod realną grę z dużymi paczkami dodatków:
+- **Zero rozjechanego HUD-a** — 100% reguł paint-only dla górnego i dolnego paska Margonem NI (bez ingerencji w pozycjonowanie pikselowe).
+- **Zero brązu, drewna i plastikowego fioletu** — stonowane przyciski w ciemnym grafitowym ametyście (`#2f264a`), wygaszone ramki `Konfiguracji`, przygaszone checkboxy i stonowana kula HP.
+- **Trójwarstwowy silnik dla dodatków** — automatyczny **Shadow DOM Interceptor** dla **Lootloga** (`Timery`, `Czat`, pasek górny), pilnowanie kolejności `<style>` na końcu `<head>` oraz lekki klasyfikator `data-mn-addon` ujednolicający **Yuuki Pack** (`Quest Window+`, `Sortownik`, `Spalarka`, `Klanowicze online`, `Online`, `Minutnik`, `Okno przelogowywania`), **NI Essentials**, **Tytan Helper**, **Dobijator**, **Auto F**, **Gargonem**, **Maddonz** i **Nerthus**.
 
 ---
 
@@ -10,7 +13,7 @@ Zaprojektowany od zera tak, aby był **szybki, czysty i nierażący** (zero cię
 
 - **Przygaszony Dark Violet bez neonu** — głęboki śliwkowy grafit (`#0d0b13` / `#14111d` / `#1b1726`) + spokojny ametyst (`#8b6fc0`) i lawendowy tekst (`#cbb9ec`). Do wyboru 3 warianty w locie: **Dusk** (domyślny), **Amethyst** i **Slate**.
 - **Czytelna, nowoczesna typografia** — **Plus Jakarta Sans** (pełne polskie znaki `ą ć ę ł ń ó ś ź ż`, świetna czytelność w 11–13 px) + **JetBrains Mono** z `tabular-nums` dla HP, EXP, złota i timerów (liczby nigdy nie „skaczą”).
-- **Ultra-lekki i zoptymalizowany** — cały zminifikowany CSS (`dist/nocturne.min.css`) waży zaledwie **~8,3 KB po kompresji gzip** (mniejszy niż jedna grafika PNG z gry), bez `backdrop-filter` spowalniającego canvas gry i bez ciężkich `MutationObserver`. Dodatkowo wbudowany **Tryb wydajnościowy (0 cieni / 0 animacji)** na wojny i słabszy sprzęt.
+- **Ultra-lekki i zoptymalizowany** — cały zminifikowany CSS (`dist/nocturne.min.css`) waży zaledwie **~7,5 KB po kompresji gzip** (mniejszy niż jedna grafika PNG z gry), bez `backdrop-filter` spowalniającego canvas gry i bez ciężkich `MutationObserver`. Dodatkowo wbudowany **Tryb wydajnościowy (0 cieni / 0 animacji)** na wojny i słabszy sprzęt.
 - **Wszystkie pop-upy i warstwy NI** — kompletne ostylowanie wszystkich **40+ okien, modali, alertów, menu kontekstowych i dymków (tooltipów)** — zobacz pełną listę w [docs/POPUPS_CATALOG.md](docs/POPUPS_CATALOG.md).
 - **Kompatybilność z najpopularniejszymi dodatkami i zestawami**:
   - **Lootlog** (`lootlog.pl` / `lootlog/monorepo`) — mostek zmiennych Tailwind/Radix + okna timerów

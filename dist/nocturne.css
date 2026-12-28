@@ -1,119 +1,125 @@
-/*! Margonem Nocturne Theme v1.0.0 | Muted Dark Violet | MIT License */
+/*! Margonem Nocturne Theme v2.0.0 | Muted Dark Violet | MIT License */
 
 /* ==========================================================================
-   MARGONEM NOCTURNE THEME — 00: DESIGN TOKENS & TYPOGRAPHY
-   Muted Dark Violet • Clean • Lightweight • Eye-Friendly
+   MARGONEM NOCTURNE v2 — 00: DESIGN TOKENS & TYPOGRAPHY
+   Refined Muted Obsidian-Violet • Zero Neon • Zero Plastic Pastel • Zero Brown
    ========================================================================== */
 
 :root,
 body.mn-enabled {
-  /* --- Surfaces (Deep Muted Plum-Slate — Zero Harsh Black, Zero Neon) --- */
-  --mn-bg-deep:        #0d0b13;
-  --mn-bg-base:        #14111d;
-  --mn-bg-elevated:    #1b1726;
-  --mn-bg-surface:     #231e31;
-  --mn-bg-hover:       #2c253e;
-  --mn-bg-active:      #352c4b;
-  --mn-bg-glass:       rgba(20, 17, 29, 0.93);
-  --mn-bg-glass-heavy: rgba(15, 12, 22, 0.96);
-  --mn-bg-scrim:       rgba(8, 6, 14, 0.68);
+  /* --- Surfaces (Deep Muted Obsidian-Violet — Harmonized with Margonem Canvas) --- */
+  --mn-bg-deep:         #0f0d16;
+  --mn-bg-base:         #151220;
+  --mn-bg-elevated:     #1c182a;
+  --mn-bg-surface:      #231e34;
+  --mn-bg-hover:        #2d2642;
+  --mn-bg-active:       #362e50;
+  --mn-bg-glass:        rgba(20, 17, 30, 0.94);
+  --mn-bg-glass-heavy:  rgba(15, 13, 22, 0.97);
+  --mn-bg-scrim:        rgba(6, 4, 12, 0.72);
 
-  /* --- Borders & Dividers (Crisp 1px Soft Violet-Gray) --- */
-  --mn-border-subtle:  rgba(176, 156, 218, 0.11);
-  --mn-border-default: rgba(176, 156, 218, 0.21);
-  --mn-border-strong:  rgba(176, 156, 218, 0.34);
-  --mn-border-accent:  rgba(147, 118, 206, 0.52);
+  /* --- Borders & Hairlines (Crisp 1px Restrained Lavender-Slate) --- */
+  --mn-border-subtle:   rgba(158, 144, 206, 0.13);
+  --mn-border-default:  rgba(158, 144, 206, 0.23);
+  --mn-border-strong:   rgba(158, 144, 206, 0.36);
+  --mn-border-accent:   rgba(130, 110, 194, 0.52);
 
-  /* --- Primary Accent (Muted Dusk Amethyst — Calm & Clean) --- */
-  --mn-accent:         #8b6fc0;
-  --mn-accent-hover:   #9c80d1;
-  --mn-accent-pressed: #755aa9;
-  --mn-accent-soft:    rgba(139, 111, 192, 0.16);
-  --mn-accent-softer:  rgba(139, 111, 192, 0.08);
-  --mn-accent-text:    #cbb9ec;
+  /* --- Primary Accent (Restrained Dark Amethyst — Never Neon, Never Pastel) --- */
+  --mn-accent:          #635296;
+  --mn-accent-hover:    #7562ad;
+  --mn-accent-pressed:  #52437d;
+  --mn-accent-soft:     rgba(116, 97, 178, 0.20);
+  --mn-accent-softer:   rgba(116, 97, 178, 0.10);
+  --mn-accent-text:     #cfc4ea;
 
-  /* --- Text Hierarchy (High Contrast, Warm-Cool Off-White) --- */
-  --mn-text-primary:   #ece8f4;
-  --mn-text-secondary: #b7afc9;
-  --mn-text-muted:     #827999;
-  --mn-text-disabled:  #59526c;
+  /* --- Button Surfaces (Dignified Dark Slate-Violet) --- */
+  --mn-btn-bg:          #221d33;
+  --mn-btn-hover:       #2c2542;
+  --mn-btn-border:      rgba(158, 144, 206, 0.26);
+  --mn-btn-pri-bg:      #2f264a;
+  --mn-btn-pri-hover:   #3c315e;
+  --mn-btn-pri-border:  #5e4d91;
 
-  /* --- Semantic & Game Resource Colors (Harmonized, Non-Glaring) --- */
-  --mn-hp-start:       #963549;
-  --mn-hp-end:         #bf4d63;
-  --mn-exp-start:      #6752a3;
-  --mn-exp-end:        #9178d0;
-  --mn-mana-start:     #3b5e8f;
-  --mn-mana-end:       #5682bd;
-  --mn-energy-start:   #387478;
-  --mn-energy-end:     #509da3;
-  --mn-gold:           #d8b46a;
-  --mn-sl:             #b794e8;
-  --mn-success:        #59a97c;
-  --mn-success-bg:     rgba(89, 169, 124, 0.16);
-  --mn-warning:        #d6a354;
-  --mn-warning-bg:     rgba(214, 163, 84, 0.16);
-  --mn-danger:         #c95765;
-  --mn-danger-bg:      rgba(201, 87, 101, 0.18);
-  --mn-info:           #6c9fd4;
+  /* --- Text Hierarchy (Soft Lavender-White, Zero Harsh #FFF Glare) --- */
+  --mn-text-primary:    #e6e1f4;
+  --mn-text-secondary:  #a79ebc;
+  --mn-text-muted:      #746b8c;
+  --mn-text-disabled:   #514a64;
+
+  /* --- Semantic & Game Resource Colors (Harmonized, Calm, Legible) --- */
+  --mn-hp-start:        #9a2f49;
+  --mn-hp-end:          #631b2e;
+  --mn-exp-start:       #56468a;
+  --mn-exp-end:         #7863b8;
+  --mn-mana-start:      #395782;
+  --mn-mana-end:        #5179b0;
+  --mn-energy-start:    #366b70;
+  --mn-energy-end:      #4d9196;
+  --mn-gold:            #d4b26e;
+  --mn-sl:              #b496e0;
+  --mn-success:         #5fa888;
+  --mn-success-bg:      rgba(95, 168, 136, 0.16);
+  --mn-warning:         #cfa96e;
+  --mn-warning-bg:      rgba(207, 169, 110, 0.15);
+  --mn-danger:          #c25c72;
+  --mn-danger-bg:       #381c28;
+  --mn-danger-border:   #783952;
+  --mn-info:            #6d99c9;
 
   /* --- Margonem Item Rarities (Clear, Instant Recognition) --- */
-  --mn-rarity-common:    #9f97b3;
-  --mn-rarity-unique:    #e1c166;
-  --mn-rarity-heroic:    #6aa5e3;
-  --mn-rarity-upgraded:  #c07ede;
-  --mn-rarity-legendary: #e2824b;
-  --mn-rarity-artefact:  #d95564;
-  --mn-rarity-pursuit:   #66bf8e;
+  --mn-rarity-common:    #9e96b2;
+  --mn-rarity-unique:    #dfc06b;
+  --mn-rarity-heroic:    #6da4dc;
+  --mn-rarity-upgraded:  #ba7fd6;
+  --mn-rarity-legendary: #df844f;
+  --mn-rarity-artefact:  #d45a6a;
+  --mn-rarity-pursuit:   #63ba8c;
 
   /* --- Typography --- */
-  --mn-font-sans: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --mn-font-sans: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   --mn-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 
-  /* --- Radii --- */
-  --mn-radius-xs:  4px;
-  --mn-radius-sm:  6px;
-  --mn-radius-md:  9px;
-  --mn-radius-lg:  12px;
+  /* --- Radii (Uniform Across Native NI & All 17+ Addons) --- */
+  --mn-radius-xs:   4px;
+  --mn-radius-sm:   5px;
+  --mn-radius-md:   8px;
+  --mn-radius-lg:   10px;
   --mn-radius-pill: 999px;
 
-  /* --- Elevation (Single-Layer, GPU-Friendly Shadows) --- */
-  --mn-shadow-sm:  0 2px 8px rgba(5, 3, 10, 0.35);
-  --mn-shadow-md:  0 8px 24px rgba(5, 3, 10, 0.52);
-  --mn-shadow-lg:  0 16px 40px rgba(4, 2, 9, 0.66);
+  /* --- Elevation (Single-Layer, GPU-Friendly) --- */
+  --mn-shadow-sm:   0 2px 10px rgba(4, 2, 10, 0.42);
+  --mn-shadow-md:   0 10px 28px rgba(4, 2, 10, 0.58);
+  --mn-shadow-lg:   0 16px 42px rgba(3, 1, 9, 0.72);
 
-  /* --- Motion (Snappy & Lightweight) --- */
-  --mn-ease: 130ms cubic-bezier(0.2, 0.7, 0.3, 1);
-
-  /* --- Sizing --- */
-  --mn-win-pad: 10px;
-  --mn-header-h: 30px;
+  /* --- Motion --- */
+  --mn-ease: 120ms cubic-bezier(0.2, 0.7, 0.3, 1);
 }
 
-/* Accent Presets controlled via Tampermonkey quick-settings */
+/* Preset 2: Deep Amethyst (slightly richer violet accent) */
 body.mn-accent-deep {
-  --mn-accent:         #7e5eb8;
-  --mn-accent-hover:   #9372ce;
-  --mn-border-accent:  rgba(148, 114, 214, 0.62);
-  --mn-accent-text:    #d4c2f5;
+  --mn-accent:          #7059b0;
+  --mn-accent-hover:    #8269c7;
+  --mn-btn-pri-bg:      #372b59;
+  --mn-btn-pri-hover:   #45376e;
+  --mn-btn-pri-border:  #7059b0;
+  --mn-border-accent:   rgba(142, 116, 214, 0.58);
+  --mn-accent-text:     #d8ccf5;
 }
 
+/* Preset 3: Midnight Slate (ultra subtle graphite with whisper of violet) */
 body.mn-accent-slate {
-  --mn-bg-base:        #121218;
-  --mn-bg-elevated:    #181822;
-  --mn-bg-surface:     #20202d;
-  --mn-accent:         #7e74a8;
-  --mn-accent-hover:   #9489bf;
-  --mn-border-default: rgba(164, 158, 194, 0.18);
-  --mn-accent-text:    #c6c0de;
-}
-
-/* Compact Mode for smaller screens (1366x768 / laptops) */
-body.mn-compact {
-  --mn-win-pad: 6px;
-  --mn-header-h: 26px;
-  --mn-radius-md: 7px;
-  --mn-radius-lg: 9px;
+  --mn-bg-deep:         #0e0e13;
+  --mn-bg-base:         #14141b;
+  --mn-bg-elevated:     #1a1a24;
+  --mn-bg-surface:      #22222f;
+  --mn-bg-glass:        rgba(20, 20, 27, 0.95);
+  --mn-accent:          #6c658f;
+  --mn-accent-hover:    #7f77a6;
+  --mn-btn-pri-bg:      #272638;
+  --mn-btn-pri-hover:   #323047;
+  --mn-btn-pri-border:  #565178;
+  --mn-border-default:  rgba(160, 158, 188, 0.20);
+  --mn-accent-text:     #cbc8de;
 }
 
 /* Ultra-Light Performance Mode (0 shadows, 0 transitions) */
@@ -127,7 +133,7 @@ body.mn-perf * {
   animation: none !important;
 }
 
-/* Base Font & Rendering across Game Layers (Safe: never breaks icon sprites) */
+/* Base Font & Tabular Numbers */
 body,
 .game-window-positioner,
 .layer,
@@ -142,7 +148,6 @@ body,
   color: var(--mn-text-primary);
 }
 
-/* Tabular numbers for stats, timers, gold, HP, EXP (zero horizontal jitter) */
 .hp-bar,
 .exp-bar,
 .hero-data,
@@ -152,20 +157,24 @@ body,
 .cooldown,
 .battle-turn-timer,
 .auction-price,
+.hp-indicator,
+.exp-bar-wrapper,
 [class*="timer"],
 [class*="counter"],
 [class*="gold"] {
   font-variant-numeric: tabular-nums;
 }
 
-/* Text Selection */
 ::selection {
   background: var(--mn-accent-soft);
   color: var(--mn-text-primary);
 }
 
 /* ==========================================================================
-   MARGONEM NOCTURNE THEME — 01: BASE VIEWPORT, HUD, BARS & SCROLLBARS
+   MARGONEM NOCTURNE v2 — 01: BASE VIEWPORT, HUD, BARS & SCROLLBARS
+   STRICT RULE: Never change display/padding/margin/width/height on native
+   Margonem NI pixel-positioned HUD containers (.positioner / .hud-container)!
+   Paint-only styling guarantees ZERO text/icon overlap on Top & Bottom HUD.
    ========================================================================== */
 
 /* --- Page & Game Canvas Backdrop --- */
@@ -175,125 +184,124 @@ body {
   color: var(--mn-text-primary);
 }
 
-.game-window-positioner {
-  background: var(--mn-bg-deep);
+.game-window-positioner,
+.window-mode-background-layer {
+  background-color: var(--mn-bg-deep) !important;
 }
 
-/* Window Mode / Game Border Frame */
+/* Window Mode Outer Border */
 #game-border-wrapper,
 .game-window-positioner .window-mode-border {
   border-image: none !important;
-  border: 1px solid var(--mn-border-default) !important;
-  border-radius: var(--mn-radius-md);
+  border-color: var(--mn-border-default) !important;
   box-shadow: var(--mn-shadow-lg);
 }
 
-/* --- Main Interface Layer Panels (Top, Bottom, Left, Right) --- */
-.layer.interface-layer .positioner .hud-container,
-.layer.interface-layer .top-panel,
-.layer.interface-layer .bottom-panel,
-.layer.interface-layer .bottom-panel-of-bottom-positioner,
-.layer.interface-layer .main-column,
-.layer.interface-layer .left-column,
-.layer.interface-layer .right-column,
-.layer.interface-layer .panel-wrapper {
-  background: var(--mn-bg-glass) !important;
-  background-image: none !important;
-  border-color: var(--mn-border-subtle) !important;
-  color: var(--mn-text-primary);
-}
-
+/* --- TOP HUD BAR (Paint-Only: Preserves 100% Native Pixel Coordinates!) --- */
 .layer.interface-layer .positioner.top .hud-container {
-  border-bottom: 1px solid var(--mn-border-default) !important;
-  border-radius: 0 0 var(--mn-radius-md) var(--mn-radius-md);
-  box-shadow: var(--mn-shadow-sm);
-}
-
-.layer.interface-layer .positioner.bottom .hud-container,
-.layer.interface-layer .bottom-panel {
-  border-top: 1px solid var(--mn-border-default) !important;
-  border-radius: var(--mn-radius-md) var(--mn-radius-md) 0 0;
-  box-shadow: var(--mn-shadow-sm);
-}
-
-.layer.interface-layer .main-column.left-column {
-  border-right: 1px solid var(--mn-border-subtle) !important;
-}
-
-.layer.interface-layer .main-column.right-column {
-  border-left: 1px solid var(--mn-border-subtle) !important;
-}
-
-/* --- Hero Data, Avatar, Level, Gold, SŁ --- */
-.hud-container .hero-data,
-.interface-layer .hero-data {
-  background: var(--mn-bg-elevated) !important;
+  background-color: var(--mn-bg-glass) !important;
   background-image: none !important;
-  border: 1px solid var(--mn-border-subtle);
-  border-radius: var(--mn-radius-sm);
-  padding: 4px 8px;
+  border-image: none !important;
+  border: 1px solid var(--mn-border-default) !important;
+  border-top: none !important;
+  border-radius: 0 0 var(--mn-radius-lg) var(--mn-radius-lg) !important;
+  box-shadow: var(--mn-shadow-sm) !important;
+  color: var(--mn-text-primary) !important;
 }
 
-.hero-data .heroname,
-.hero-data .nick {
+/* Strip any brown/metal sub-backgrounds inside top HUD without touching geometry */
+.layer.interface-layer .positioner.top .hud-container .background,
+.layer.interface-layer .positioner.top .hud-container .top-panel,
+.layer.interface-layer .positioner.top .hud-container .hero-data {
+  background-color: transparent !important;
+  background-image: none !important;
+  border-image: none !important;
+}
+
+/* Tone down native harsh neon-green '+' micro-buttons in top HUD */
+.layer.interface-layer .positioner.top .hud-container [class*="add"],
+.layer.interface-layer .positioner.top .hud-container [class*="plus"],
+.layer.interface-layer .positioner.top .hud-container .button {
+  filter: saturate(0.55) brightness(0.92);
+}
+
+.hud-container .heroname,
+.hud-container .nick {
   color: var(--mn-text-primary) !important;
   font-weight: 600;
-  letter-spacing: -0.01em;
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.6);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.75);
 }
 
-.hero-data .herolvl,
-.hero-data .lvl {
+.hud-container .herolvl,
+.hud-container .lvl {
   color: var(--mn-accent-text) !important;
   font-family: var(--mn-font-mono);
-  font-weight: 600;
 }
 
-.hero-data .herogold,
+.hud-container .herogold,
 .hud-container .gold,
 .gold-amount {
   color: var(--mn-gold) !important;
-  font-weight: 600;
 }
 
-.hero-data .credits,
 .hud-container .credits,
 .draconite-amount {
   color: var(--mn-sl) !important;
-  font-weight: 600;
 }
 
-/* --- HP, EXP, Mana, Energy, Stamina Bars --- */
+/* --- BOTTOM HUD DOCK, HP ORB (100%) & HOTBAR 1-8 --- */
+.layer.interface-layer .positioner.bottom,
+.layer.interface-layer .bottom-panel,
+.layer.interface-layer .bottom-panel-of-bottom-positioner,
+.layer.interface-layer .positioner.bottom .hud-container {
+  background-color: var(--mn-bg-glass) !important;
+  background-image: none !important;
+  border-image: none !important;
+  border-top: 1px solid var(--mn-border-default) !important;
+  color: var(--mn-text-primary);
+}
+
+/* Desaturate heavy silver/brown chrome wings around the HP orb & bottom hotbar
+   while preserving exact pixel alignment and keeping HP orb rich velvet crimson */
+.layer.interface-layer .positioner.bottom .bottom-wrapper,
+.layer.interface-layer .bottom-panel-of-bottom-positioner > div:not(.hp-indicator-wrapper):not(.main-buttons-container) {
+  filter: sepia(0.18) hue-rotate(225deg) saturate(0.75) brightness(0.84) contrast(1.06);
+}
+
+/* Keep HP Orb crisp, moody velvet wine-crimson (not washed out) */
+.hp-indicator-wrapper {
+  filter: saturate(0.76) brightness(0.9) contrast(1.06) !important;
+}
+
+.hp-indicator-wrapper .glass {
+  box-shadow: inset 0 0 10px rgba(10, 6, 18, 0.55);
+}
+
+/* Standard Progress Bars (HP / EXP / Mana / Energy / Stamina) */
 .hp-bar,
 .exp-bar,
 .mana-bar,
 .energy-bar,
-.stamina-bar,
-.hud-container .bar-wrapper {
+.stamina-bar {
   background: var(--mn-bg-deep) !important;
   background-image: none !important;
   border: 1px solid var(--mn-border-default) !important;
   border-radius: var(--mn-radius-pill) !important;
   overflow: hidden;
-  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.55);
 }
 
 .hp-bar .inner-bar,
 .hp-bar .bar-fill,
 .hp-bar .hp-fill {
-  background: linear-gradient(90deg, var(--mn-hp-start), var(--mn-hp-end)) !important;
-  background-image: linear-gradient(90deg, var(--mn-hp-start), var(--mn-hp-end)) !important;
+  background: linear-gradient(90deg, var(--mn-hp-end), var(--mn-hp-start)) !important;
   border-radius: var(--mn-radius-pill);
-  transition: width 180ms ease-out;
 }
 
 .exp-bar .inner-bar,
 .exp-bar .bar-fill,
 .exp-bar .exp-fill {
   background: linear-gradient(90deg, var(--mn-exp-start), var(--mn-exp-end)) !important;
-  background-image: linear-gradient(90deg, var(--mn-exp-start), var(--mn-exp-end)) !important;
   border-radius: var(--mn-radius-pill);
-  transition: width 220ms ease-out;
 }
 
 .mana-bar .inner-bar,
@@ -306,119 +314,145 @@ body {
   background: linear-gradient(90deg, var(--mn-energy-start), var(--mn-energy-end)) !important;
 }
 
-.hp-bar .label,
-.exp-bar .label,
-.hp-bar .text,
-.exp-bar .text {
-  color: #f6f3fc !important;
-  font-family: var(--mn-font-mono);
-  font-size: 11px;
-  font-weight: 600;
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.85);
+/* --- LEFT & RIGHT MAIN COLUMNS (Native Chat & EQ/Stats/Inventory) --- */
+.layer.interface-layer .main-column.left-column,
+.chat-size-1 .layer.interface-layer .main-column.left-column,
+.chat-size-2 .layer.interface-layer .main-column.left-column,
+.layer.interface-layer .right-column.main-column,
+.layer.interface-layer .main-column.right-column {
+  background-color: var(--mn-bg-base) !important;
+  background-image: none !important;
+  border-image: none !important;
+  color: var(--mn-text-primary);
 }
 
-/* --- Main Widget Buttons & Hotbar Slots --- */
-.main-buttons-container {
-  gap: 4px;
+.layer.interface-layer .main-column.left-column,
+.chat-size-1 .layer.interface-layer .main-column.left-column {
+  border-right: 1px solid var(--mn-border-default) !important;
 }
 
-.main-buttons-container .widget-button,
-.interface-layer .widget-button,
-.bottom-panel .widget-button {
-  background: var(--mn-bg-surface) !important;
+.layer.interface-layer .right-column.main-column,
+.layer.interface-layer .main-column.right-column {
+  border-left: 1px solid var(--mn-border-default) !important;
+}
+
+/* Strip brown/metal backgrounds inside Right Column (Stats, EQ, Bags, Grid) */
+.right-column.main-column .background,
+.right-column.main-column .inner-wrapper,
+.right-column.main-column .stats-wrapper,
+.right-column.main-column .hero-stats,
+.right-column.main-column .equip-bag-wrapper,
+.right-column.main-column .bags-navigation,
+.right-column.main-column .inventory-grid,
+.right-column.main-column .bag-wrapper {
+  background-color: var(--mn-bg-base) !important;
+  background-image: none !important;
+  border-image: none !important;
+  border-color: var(--mn-border-subtle) !important;
+}
+
+/* Clean Obsidian-Violet Recessed Slots for Equipment & Inventory */
+.right-column .equip-slot,
+.right-column .slot,
+.bag-wrapper .slot,
+.equipment-wrapper .equip-slot,
+.interface-layer .item-slot {
+  background-color: var(--mn-bg-deep) !important;
+  border: 1px solid var(--mn-border-subtle) !important;
+  border-radius: var(--mn-radius-xs) !important;
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.45);
+}
+
+.right-column .slot:hover,
+.bag-wrapper .slot:hover,
+.equipment-wrapper .equip-slot:hover {
+  background-color: var(--mn-bg-elevated) !important;
+  border-color: var(--mn-border-strong) !important;
+}
+
+/* Bag Tabs (33, 8, 18, 8) */
+.bags-navigation .bag-slot,
+.right-column .bag-tab {
+  background-color: var(--mn-bg-elevated) !important;
   background-image: none !important;
   border: 1px solid var(--mn-border-default) !important;
+  border-radius: var(--mn-radius-xs) !important;
+  color: var(--mn-text-secondary) !important;
+}
+
+.bags-navigation .bag-slot.active,
+.right-column .bag-tab.active {
+  background-color: var(--mn-btn-pri-bg) !important;
+  border-color: var(--mn-btn-pri-border) !important;
+  color: var(--mn-text-primary) !important;
+}
+
+/* --- MAIN WIDGET BUTTONS (Top-Left, Top-Right, Bottom-Left, Bottom-Right) --- */
+.main-buttons-container .widget-button,
+.bottom-left.main-buttons-container .widget-button,
+.bottom-right.main-buttons-container .widget-button,
+.interface-layer .widget-button {
+  background-color: var(--mn-bg-elevated) !important;
+  background-image: none !important;
+  border-image: none !important;
+  border: 1px solid var(--mn-border-default) !important;
   border-radius: var(--mn-radius-sm) !important;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
-  transition: background-color var(--mn-ease), border-color var(--mn-ease), transform var(--mn-ease);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04) !important;
+  transition: background-color var(--mn-ease), border-color var(--mn-ease);
 }
 
 .main-buttons-container .widget-button:hover,
 .interface-layer .widget-button:hover {
-  background: var(--mn-bg-hover) !important;
+  background-color: var(--mn-bg-hover) !important;
   border-color: var(--mn-border-accent) !important;
 }
 
-.main-buttons-container .widget-button:active,
-.interface-layer .widget-button.active,
-.main-buttons-container .widget-button.green {
-  background: var(--mn-bg-active) !important;
-  border-color: var(--mn-accent) !important;
-  box-shadow: inset 0 0 0 1px rgba(139, 111, 192, 0.25);
+.main-buttons-container .widget-button.active,
+.main-buttons-container .widget-button.green,
+.interface-layer .widget-button.active {
+  background-color: var(--mn-btn-pri-bg) !important;
+  border-color: var(--mn-btn-pri-border) !important;
+  box-shadow: none !important;
 }
 
-/* Badge / Notification Pill on Widgets (e.g. unread mail, new quest, clan) */
+/* Subtle tint harmonization for widget frame overlays without touching inner icons */
+.main-buttons-container .widget-button .background {
+  background-image: none !important;
+  background-color: transparent !important;
+}
+
+/* Notification Badges on Widgets (e.g. Unread Mail / Alerts) */
 .widget-button .widget-badge,
 .widget-button .amount,
 .widget-button .notif-dot {
-  background: var(--mn-accent) !important;
-  color: #ffffff !important;
-  border: 1px solid var(--mn-bg-base);
-  border-radius: var(--mn-radius-pill);
+  background-color: var(--mn-danger-bg) !important;
+  color: #f3cdd8 !important;
+  border: 1px solid var(--mn-danger-border) !important;
+  border-radius: var(--mn-radius-pill) !important;
   font-family: var(--mn-font-mono);
   font-size: 10px;
   font-weight: 700;
 }
 
-/* --- Bag Switcher & Equipment Slots --- */
-.bags-navigation .bag-slot,
-.bag-wrapper .slot,
-.equipment-wrapper .equip-slot,
-.interface-layer .item-slot,
-.bottom-wrapper .slot {
-  background-color: var(--mn-bg-elevated) !important;
-  border: 1px solid var(--mn-border-subtle) !important;
-  border-radius: var(--mn-radius-xs);
-  transition: border-color var(--mn-ease), background-color var(--mn-ease);
-}
-
-.bags-navigation .bag-slot:hover,
-.bag-wrapper .slot:hover,
-.equipment-wrapper .equip-slot:hover {
-  background-color: var(--mn-bg-surface) !important;
-  border-color: var(--mn-border-strong) !important;
-}
-
-.bags-navigation .bag-slot.active {
-  background-color: var(--mn-accent-soft) !important;
-  border-color: var(--mn-accent) !important;
-}
-
-/* --- Mini-Map Container --- */
+/* --- Mini-Map --- */
 .mini-map,
 .mini-map-wrapper,
 .minimap-container {
-  background: var(--mn-bg-base) !important;
+  background-color: var(--mn-bg-base) !important;
   border: 1px solid var(--mn-border-default) !important;
   border-radius: var(--mn-radius-md);
   box-shadow: var(--mn-shadow-sm);
 }
 
-.mini-map .map-name,
-.map-info .map-name,
-.hud-container .map-name {
-  color: var(--mn-text-primary) !important;
-  font-weight: 600;
-  font-size: 12px;
-}
-
-.mini-map .coords,
-.map-info .coords,
-.hud-container .coords {
-  color: var(--mn-text-muted) !important;
-  font-family: var(--mn-font-mono);
-  font-size: 11px;
-}
-
-/* --- Custom Slim Scrollbars (Native + Margonem .scrollbar-wrapper) --- */
+/* --- Slim Dark-Violet Scrollbars (Native + Margonem JS Scrollbar) --- */
 * {
   scrollbar-width: thin;
-  scrollbar-color: rgba(155, 130, 205, 0.34) transparent;
+  scrollbar-color: rgba(152, 136, 200, 0.30) transparent;
 }
 
 ::-webkit-scrollbar {
-  width: 6px;
-  height: 6px;
+  width: 5px;
+  height: 5px;
 }
 
 ::-webkit-scrollbar-track {
@@ -426,21 +460,21 @@ body {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: rgba(155, 130, 205, 0.28);
+  background: rgba(152, 136, 200, 0.28);
   border-radius: var(--mn-radius-pill);
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(155, 130, 205, 0.52);
+  background: rgba(152, 136, 200, 0.50);
 }
 
-/* Margonem NI custom JS scrollbar component */
 .scroll-wrapper .scrollbar-wrapper,
 .scrollbar-wrapper {
-  background: rgba(14, 11, 20, 0.45) !important;
+  background: rgba(12, 10, 18, 0.50) !important;
   background-image: none !important;
+  border: none !important;
   border-radius: var(--mn-radius-pill);
-  width: 7px !important;
+  width: 6px !important;
 }
 
 .scrollbar-wrapper .background,
@@ -453,16 +487,15 @@ body {
 
 .scrollbar-wrapper .track .handle,
 .scrollbar-wrapper .handle {
-  background: rgba(155, 130, 205, 0.36) !important;
+  background: rgba(152, 136, 200, 0.34) !important;
   background-image: none !important;
   border: none !important;
   border-radius: var(--mn-radius-pill) !important;
-  transition: background-color var(--mn-ease);
 }
 
 .scrollbar-wrapper .track .handle:hover,
 .scrollbar-wrapper .handle:hover {
-  background: var(--mn-accent) !important;
+  background: var(--mn-accent-hover) !important;
 }
 
 /* --- Loading / Reconnect Screen --- */
@@ -473,192 +506,204 @@ body {
   color: var(--mn-text-primary);
 }
 
-.game-loading .progress-bar,
-.loading-layer .progress-bar {
-  background: var(--mn-bg-surface) !important;
-  border: 1px solid var(--mn-border-default) !important;
-  border-radius: var(--mn-radius-pill);
-  overflow: hidden;
-}
-
-.game-loading .progress-bar .fill,
-.loading-layer .progress-bar .inner {
-  background: linear-gradient(90deg, var(--mn-accent-pressed), var(--mn-accent-hover)) !important;
-}
-
 /* ==========================================================================
-   MARGONEM NOCTURNE THEME — 02: CORE WINDOWS, CONTROLS, BUTTONS & TABLES
-   Universal primitives that theme EVERY native & addon .border-window cleanly
+   MARGONEM NOCTURNE v2 — 02: CORE WINDOWS, KONFIGURACJA, BUTTONS & CONTROLS
+   Completely eliminates native brown/wood frames, gothic spikes, toxic-green
+   checkboxes, and loud pastel-purple buttons across ALL .border-window UI!
    ========================================================================== */
 
 /* --- Universal Margonem NI Window Frame (.border-window) --- */
 .border-window,
+.windows-layer .border-window,
+.layer .border-window,
 .window-content-wrapper {
-  background: var(--mn-bg-base) !important;
+  background-color: var(--mn-bg-base) !important;
   background-image: none !important;
   border: 1px solid var(--mn-border-default) !important;
   border-image: none !important;
-  border-radius: var(--mn-radius-lg) !important;
+  border-radius: var(--mn-radius-md) !important;
   box-shadow: var(--mn-shadow-md) !important;
-  color: var(--mn-text-primary);
-  overflow: visible;
+  color: var(--mn-text-primary) !important;
 }
 
-/* Active / Focused Window subtle elevation highlight */
+/* Active / Focused Window subtle elevation */
 .border-window.active,
 .border-window.focused,
 .border-window:focus-within {
   border-color: var(--mn-border-accent) !important;
-  box-shadow: var(--mn-shadow-lg), 0 0 0 1px rgba(139, 111, 192, 0.16) !important;
+  box-shadow: var(--mn-shadow-lg) !important;
 }
 
-/* Hide legacy heavy ornamental PNG corners / borders cleanly */
+/* Nuke ALL brown/wood/gothic PNG border layers & corner spikes */
 .border-window .border-image,
+.border-window .background,
+.border-window .window-background,
 .border-window .window-decor,
 .border-window .left-decor,
 .border-window .right-decor,
 .border-window .top-decor,
 .border-window .bottom-decor,
-.border-window .corner-decor {
+.border-window .corner-decor,
+.border-window .close-button-corner-decor,
+.border-window .header-label-positioner .header-label .left-decor,
+.border-window .header-label-positioner .header-label .right-decor {
   background-image: none !important;
   border-image: none !important;
 }
 
-/* --- Window Title Bar / Header --- */
+.border-window .close-button-corner-decor,
+.border-window .corner-decor,
+.border-window .window-decor {
+  background-color: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/* --- Window Header Bar (Clean 28px Elevated Obsidian-Violet) --- */
 .border-window .header-label-positioner,
 .border-window .window-header {
-  background: var(--mn-bg-elevated) !important;
+  background-color: var(--mn-bg-elevated) !important;
   background-image: none !important;
+  border-image: none !important;
   border-bottom: 1px solid var(--mn-border-subtle) !important;
-  border-radius: var(--mn-radius-lg) var(--mn-radius-lg) 0 0;
-  min-height: var(--mn-header-h);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 0 34px 0 14px;
+  border-radius: var(--mn-radius-md) var(--mn-radius-md) 0 0 !important;
 }
 
 .border-window .header-label,
 .border-window .header-label .text,
 .border-window .window-title {
-  background: transparent !important;
+  background-color: transparent !important;
   background-image: none !important;
-  color: var(--mn-accent-text) !important;
-  font-size: 12.5px !important;
-  font-weight: 600 !important;
-  letter-spacing: 0.015em;
-  text-shadow: none !important;
   border: none !important;
+  color: var(--mn-text-primary) !important;
+  font-size: 12px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.02em;
+  text-shadow: none !important;
 }
 
-/* --- Window Close Button (.close-decor / .close-but) --- */
+/* --- Clean Close Button (No Gothic Spikes) --- */
 .border-window .close-decor,
 .border-window .close-but,
-.border-window .close-button {
-  background: var(--mn-bg-surface) !important;
+.border-window .close-button,
+.border-window .window-close-but {
+  background-color: transparent !important;
   background-image: none !important;
-  border: 1px solid var(--mn-border-subtle) !important;
+  border: 1px solid transparent !important;
   border-radius: var(--mn-radius-xs) !important;
-  width: 22px !important;
-  height: 22px !important;
-  top: 4px !important;
-  right: 6px !important;
-  display: flex !important;
-  align-items: center;
-  justify-content: center;
   cursor: pointer;
-  transition: background-color var(--mn-ease), border-color var(--mn-ease), color var(--mn-ease);
-}
-
-.border-window .close-decor::before,
-.border-window .close-but::before {
-  content: "×";
-  color: var(--mn-text-secondary);
-  font-size: 16px;
-  line-height: 1;
-  font-weight: 500;
+  transition: background-color var(--mn-ease), border-color var(--mn-ease);
 }
 
 .border-window .close-decor:hover,
 .border-window .close-but:hover,
-.border-window .close-button:hover {
-  background: var(--mn-danger-bg) !important;
-  border-color: rgba(201, 87, 101, 0.5) !important;
+.border-window .close-button:hover,
+.border-window .window-close-but:hover {
+  background-color: var(--mn-danger-bg) !important;
+  border-color: var(--mn-danger-border) !important;
 }
 
-.border-window .close-decor:hover::before,
-.border-window .close-but:hover::before {
-  color: #f4b4bc;
-}
-
-/* --- Window Content Container --- */
+/* --- Window Content Body (Paint-Only: Never Break Internal NI Flex/Scroll Math) --- */
 .border-window .content,
 .border-window .inner-content,
-.border-window .window-body {
-  background: var(--mn-bg-base) !important;
+.border-window .window-content,
+.border-window .window-body,
+.border-window .scroll-pane {
+  background-color: var(--mn-bg-base) !important;
   background-image: none !important;
+  border-image: none !important;
   color: var(--mn-text-primary);
-  padding: var(--mn-win-pad);
-  border-radius: 0 0 var(--mn-radius-lg) var(--mn-radius-lg);
 }
 
-/* --- Tabs / Cards Header --- */
+/* --- Tagged Native Brown/Wood Sub-Elements (Detected Automatically by v2 Engine) --- */
+[data-mn-ni="wood-panel"] {
+  background-color: var(--mn-bg-base) !important;
+  background-image: none !important;
+  border-image: none !important;
+  border-color: var(--mn-border-subtle) !important;
+}
+
+[data-mn-ni="wood-header"] {
+  background-color: var(--mn-bg-elevated) !important;
+  background-image: none !important;
+  border-image: none !important;
+  border-color: var(--mn-border-default) !important;
+  color: var(--mn-accent-text) !important;
+}
+
+[data-mn-ni="wood-row"] {
+  background-color: var(--mn-bg-elevated) !important;
+  background-image: none !important;
+  border-color: var(--mn-border-subtle) !important;
+  border-radius: var(--mn-radius-xs) !important;
+}
+
+[data-mn-ni="wood-row"]:hover {
+  background-color: var(--mn-bg-surface) !important;
+}
+
+[data-mn-ni="wood-footer"] {
+  background-color: var(--mn-bg-elevated) !important;
+  background-image: none !important;
+  border-top: 1px solid var(--mn-border-subtle) !important;
+}
+
+/* --- Tabs / Cards Header (e.g. Konfiguracja: Ustawienia Gry | Sterowanie) --- */
 .border-window .cards-header-wrapper,
 .border-window .cards-header,
 .border-window .tabs-header,
+.border-window .tabs-nav,
 .border-window .tab-bar {
-  background: var(--mn-bg-elevated) !important;
+  background-color: var(--mn-bg-deep) !important;
   background-image: none !important;
   border-bottom: 1px solid var(--mn-border-subtle) !important;
-  display: flex;
-  gap: 4px;
-  padding: 4px 6px 0;
 }
 
 .border-window .cards-header .card,
 .border-window .tabs-header .tab,
+.border-window .tabs-nav .card,
 .border-window .tab-item {
-  background: transparent !important;
+  background-color: transparent !important;
   background-image: none !important;
   border: 1px solid transparent !important;
   border-bottom: 2px solid transparent !important;
-  border-radius: var(--mn-radius-xs) var(--mn-radius-xs) 0 0 !important;
   color: var(--mn-text-secondary) !important;
   font-size: 12px;
   font-weight: 500;
-  padding: 5px 10px;
   text-shadow: none !important;
   transition: color var(--mn-ease), background-color var(--mn-ease), border-color var(--mn-ease);
 }
 
 .border-window .cards-header .card:hover,
 .border-window .tabs-header .tab:hover,
-.border-window .tab-item:hover {
-  background: var(--mn-bg-surface) !important;
+.border-window .tabs-nav .card:hover {
+  background-color: var(--mn-bg-elevated) !important;
   color: var(--mn-text-primary) !important;
 }
 
 .border-window .cards-header .card.active,
 .border-window .tabs-header .tab.active,
+.border-window .tabs-nav .card.active,
 .border-window .tab-item.active {
-  background: var(--mn-accent-soft) !important;
-  color: var(--mn-accent-text) !important;
-  border-bottom-color: var(--mn-accent) !important;
+  background-color: var(--mn-bg-surface) !important;
+  color: var(--mn-text-primary) !important;
+  border-bottom-color: var(--mn-accent-hover) !important;
   font-weight: 600;
 }
 
-/* --- Buttons (All Margonem Variants: Default, Green, Violet, Blue, Red, Black, Small) --- */
+/* --- Buttons (RESTRAINED DARK SLATE-VIOLET — NEVER PLASTIC PASTEL!) --- */
 .button,
 button.margo-btn,
+.border-window .button,
 .border-window button,
 .mAlert .button {
-  background: var(--mn-bg-surface) !important;
+  background-color: var(--mn-btn-bg) !important;
   background-image: none !important;
-  border: 1px solid var(--mn-border-default) !important;
+  border-image: none !important;
+  border: 1px solid var(--mn-btn-border) !important;
   border-radius: var(--mn-radius-sm) !important;
   color: var(--mn-text-primary) !important;
   font-family: var(--mn-font-sans) !important;
-  font-size: 12px;
   font-weight: 500;
   text-shadow: none !important;
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04) !important;
@@ -667,87 +712,80 @@ button.margo-btn,
 }
 
 .button:hover,
+.border-window .button:hover,
 .border-window button:hover {
-  background: var(--mn-bg-hover) !important;
-  border-color: var(--mn-border-strong) !important;
+  background-color: var(--mn-btn-hover) !important;
+  border-color: var(--mn-border-accent) !important;
 }
 
 .button:active,
 .border-window button:active {
-  background: var(--mn-bg-active) !important;
+  background-color: var(--mn-bg-active) !important;
 }
 
 .button.disabled,
 .button.black,
 .border-window button:disabled {
-  background: rgba(27, 23, 38, 0.65) !important;
+  background-color: rgba(21, 18, 32, 0.72) !important;
   border-color: var(--mn-border-subtle) !important;
   color: var(--mn-text-disabled) !important;
   cursor: not-allowed;
-  opacity: 0.72;
+  opacity: 0.7;
 }
 
-/* Primary / Confirm (Green in NI -> Muted Amethyst or Soft Sage Accent) */
+/* Primary / Confirm / Violet (STARY INTERFEJS, Rozwiń, Napraw listę, OK)
+   Dignified dark amethyst-slate — zero neon, zero plastic bright lilac! */
 .button.green,
 .button.primary,
-.button.small.green {
-  background: var(--mn-accent) !important;
-  border-color: rgba(196, 174, 240, 0.35) !important;
-  color: #ffffff !important;
+.button.small.green,
+.button.violet,
+.button.purple {
+  background-color: var(--mn-btn-pri-bg) !important;
+  background-image: none !important;
+  border: 1px solid var(--mn-btn-pri-border) !important;
+  color: var(--mn-text-primary) !important;
   font-weight: 600;
 }
 
 .button.green:hover,
-.button.primary:hover {
-  background: var(--mn-accent-hover) !important;
-  border-color: rgba(212, 194, 248, 0.5) !important;
-}
-
-.button.green:active {
-  background: var(--mn-accent-pressed) !important;
-}
-
-/* Violet / Special Action */
-.button.violet,
-.button.purple {
-  background: rgba(139, 111, 192, 0.24) !important;
-  border-color: var(--mn-border-accent) !important;
-  color: var(--mn-accent-text) !important;
-}
-
+.button.primary:hover,
 .button.violet:hover,
 .button.purple:hover {
-  background: rgba(139, 111, 192, 0.36) !important;
+  background-color: var(--mn-btn-pri-hover) !important;
+  border-color: var(--mn-accent-hover) !important;
+  color: #ffffff !important;
 }
 
-/* Danger / Red Action (Delete, Flee, Decline, Cancel) */
+/* Danger / Red Action (Delete, Flee, Decline, Cancel) — Muted Wine-Burgundy */
 .button.red,
 .button.danger {
-  background: var(--mn-danger-bg) !important;
-  border-color: rgba(201, 87, 101, 0.44) !important;
-  color: #f2bcc3 !important;
+  background-color: var(--mn-danger-bg) !important;
+  background-image: none !important;
+  border: 1px solid var(--mn-danger-border) !important;
+  color: #f0ccd8 !important;
 }
 
 .button.red:hover,
 .button.danger:hover {
-  background: rgba(201, 87, 101, 0.32) !important;
-  border-color: rgba(220, 108, 122, 0.65) !important;
+  background-color: #4a2335 !important;
+  border-color: #964765 !important;
 }
 
 /* Info / Blue Action */
 .button.blue {
-  background: rgba(108, 159, 212, 0.18) !important;
-  border-color: rgba(108, 159, 212, 0.42) !important;
-  color: #c2dcf5 !important;
+  background-color: #1f2b3d !important;
+  border: 1px solid #3f5d85 !important;
+  color: #cddff5 !important;
 }
 
 .button.blue:hover {
-  background: rgba(108, 159, 212, 0.28) !important;
+  background-color: #283850 !important;
 }
 
-/* Button inner overlay fix in NI */
+/* Strip inner button sprite wrappers in NI */
 .button .background,
-.button .label-wrapper {
+.button .label-wrapper,
+.button .click-area {
   background: transparent !important;
   background-image: none !important;
 }
@@ -765,15 +803,14 @@ button.margo-btn,
 .border-window textarea,
 .border-window select,
 .input-wrapper input,
+.magic-input,
 .mAlert input {
-  background: var(--mn-bg-deep) !important;
+  background-color: var(--mn-bg-deep) !important;
   background-image: none !important;
   border: 1px solid var(--mn-border-default) !important;
   border-radius: var(--mn-radius-xs) !important;
   color: var(--mn-text-primary) !important;
   font-family: var(--mn-font-sans) !important;
-  font-size: 12px;
-  padding: 4px 8px;
   outline: none !important;
   transition: border-color var(--mn-ease), box-shadow var(--mn-ease);
 }
@@ -781,58 +818,43 @@ button.margo-btn,
 .border-window input:focus,
 .border-window textarea:focus,
 .border-window select:focus,
+.magic-input:focus,
 .mAlert input:focus {
-  border-color: var(--mn-accent) !important;
+  border-color: var(--mn-accent-hover) !important;
   box-shadow: 0 0 0 2px var(--mn-accent-soft) !important;
 }
 
 .border-window input::placeholder,
-.border-window textarea::placeholder {
+.border-window textarea::placeholder,
+.magic-input::placeholder {
   color: var(--mn-text-muted) !important;
 }
 
-/* Custom Margonem Checkbox (.margo-checkbox / .one-checkbox) */
+/* Native NI Checkboxes (.c-checkbox, .one-checkbox, .margo-checkbox):
+   Convert toxic neon-green sprite checkmarks into calm muted amethyst! */
+.c-checkbox,
 .one-checkbox .checkbox,
-.margo-checkbox .checkbox,
-.checkbox-custom {
-  background: var(--mn-bg-deep) !important;
-  background-image: none !important;
-  border: 1px solid var(--mn-border-strong) !important;
+.margo-checkbox .checkbox {
+  filter: hue-rotate(140deg) saturate(0.62) brightness(0.95) !important;
   border-radius: 4px !important;
-  transition: background-color var(--mn-ease), border-color var(--mn-ease);
 }
 
-.one-checkbox .checkbox.active,
-.margo-checkbox .checkbox.active,
-.checkbox-custom.active,
-.one-checkbox input:checked + .checkbox {
-  background: var(--mn-accent) !important;
-  border-color: var(--mn-accent-hover) !important;
+input[type="checkbox"],
+input[type="radio"],
+input[type="range"] {
+  accent-color: var(--mn-accent-hover);
 }
 
-.one-checkbox .checkbox.active::after,
-.margo-checkbox .checkbox.active::after {
-  content: "✓";
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: #ffffff;
-  font-size: 11px;
-  font-weight: 700;
-  line-height: 1;
-}
-
-/* --- Tables & Lists inside Windows (Auctions, Clan, Mail, Friends, WhoIsHere) --- */
+/* --- Tables & Lists inside Native Windows --- */
 .border-window table {
   border-collapse: separate;
   border-spacing: 0;
-  width: 100%;
 }
 
 .border-window table th,
 .border-window .table-header,
 .border-window .list-header {
-  background: var(--mn-bg-elevated) !important;
+  background-color: var(--mn-bg-elevated) !important;
   background-image: none !important;
   color: var(--mn-text-secondary) !important;
   font-size: 11px;
@@ -840,7 +862,6 @@ button.margo-btn,
   text-transform: uppercase;
   letter-spacing: 0.04em;
   border-bottom: 1px solid var(--mn-border-default) !important;
-  padding: 6px 8px;
 }
 
 .border-window table td,
@@ -848,22 +869,21 @@ button.margo-btn,
 .border-window .list-row {
   border-bottom: 1px solid var(--mn-border-subtle) !important;
   color: var(--mn-text-primary);
-  padding: 5px 8px;
 }
 
 .border-window table tr:hover td,
 .border-window .table-row:hover,
 .border-window .list-row:hover {
-  background: var(--mn-accent-softer) !important;
+  background-color: var(--mn-accent-softer) !important;
 }
 
 .border-window table tr.selected td,
 .border-window .list-row.active,
 .border-window .list-row.selected {
-  background: var(--mn-accent-soft) !important;
+  background-color: var(--mn-accent-soft) !important;
 }
 
-/* --- Horizontal Dividers & Section Headers --- */
+/* --- Dividers & Section Headers (Konfiguracja: Nieznajomi / Klan / Grupa) --- */
 .border-window hr,
 .border-window .divider,
 .border-window .separator {
@@ -873,49 +893,44 @@ button.margo-btn,
 }
 
 .border-window .section-header,
-.border-window .sub-header {
+.border-window .sub-header,
+.settings-window .section-header,
+.settings-window .header,
+.config-window .section-header {
+  background-color: var(--mn-bg-elevated) !important;
+  background-image: none !important;
   color: var(--mn-accent-text) !important;
-  font-size: 11.5px;
+  border: 1px solid var(--mn-border-subtle) !important;
+  border-radius: var(--mn-radius-xs);
   font-weight: 600;
-  letter-spacing: 0.02em;
-  border-bottom: 1px solid var(--mn-border-subtle);
-  padding-bottom: 4px;
-  margin-bottom: 6px;
+  text-shadow: none !important;
 }
 
 /* ==========================================================================
-   MARGONEM NOCTURNE THEME — 03: ALL POP-UPS, MODALS, ALERTS, MENUS & TOOLTIPS
-   Covers all 40+ Margonem NI pop-up layers & interactive overlays
+   MARGONEM NOCTURNE v2 — 03: ALL POP-UPS, MODALS, ALERTS, MENUS & TOOLTIPS
+   Covers all 40+ Margonem NI pop-up layers & overlays cleanly
    ========================================================================== */
 
 /* ==========================================================================
-   A. SYSTEM MODALS, CONFIRMATIONS & ALERTS (mAlert / Console / Big Messages)
+   A. SYSTEM MODALS, CONFIRMATIONS, INACTIVITY TOAST & FLOATING ALERTS
    ========================================================================== */
-
-/* Backdrop Scrim for Modal Pop-ups */
-.layer.mAlert-layer,
-.layer.console-and-mAlert-layer,
-.layer.mAlert-mobile-layer {
-  --mn-modal-active: 1;
-}
 
 .mAlert-layer .mAlert-background,
 .console-and-mAlert-layer .mAlert-background,
 .mAlert-backdrop {
-  background: var(--mn-bg-scrim) !important;
+  background-color: var(--mn-bg-scrim) !important;
 }
 
-/* mAlert Confirmation / Prompt / Input Modal */
 .mAlert,
 .mAlert-layer .border-window,
 .console-and-mAlert-layer .border-window,
 .confirm-prompt,
 .confirm-window,
 #alert {
-  background: var(--mn-bg-elevated) !important;
+  background-color: var(--mn-bg-elevated) !important;
   background-image: none !important;
   border: 1px solid var(--mn-border-accent) !important;
-  border-radius: var(--mn-radius-lg) !important;
+  border-radius: var(--mn-radius-md) !important;
   box-shadow: var(--mn-shadow-lg) !important;
   color: var(--mn-text-primary) !important;
 }
@@ -923,11 +938,11 @@ button.margo-btn,
 .mAlert .mAlert-header,
 .mAlert .header-label-positioner,
 #alert .a1 {
-  background: var(--mn-bg-surface) !important;
+  background-color: var(--mn-bg-surface) !important;
   background-image: none !important;
   border-bottom: 1px solid var(--mn-border-subtle) !important;
-  border-radius: var(--mn-radius-lg) var(--mn-radius-lg) 0 0;
-  color: var(--mn-accent-text) !important;
+  border-radius: var(--mn-radius-md) var(--mn-radius-md) 0 0;
+  color: var(--mn-text-primary) !important;
   font-weight: 600;
 }
 
@@ -935,81 +950,70 @@ button.margo-btn,
 .mAlert .content,
 .mAlert .message,
 #alert .a2 {
-  background: transparent !important;
+  background-color: transparent !important;
   color: var(--mn-text-primary) !important;
   font-size: 12.5px;
   line-height: 1.5;
-  padding: 12px 16px;
 }
 
 .mAlert .mAlert-buttons,
 .mAlert .controls,
 #alert .a3 {
-  background: var(--mn-bg-base) !important;
+  background-color: var(--mn-bg-base) !important;
   border-top: 1px solid var(--mn-border-subtle) !important;
-  border-radius: 0 0 var(--mn-radius-lg) var(--mn-radius-lg);
-  padding: 8px 12px;
-  display: flex;
-  justify-content: center;
-  gap: 8px;
+  border-radius: 0 0 var(--mn-radius-md) var(--mn-radius-md);
 }
 
-/* Floating Center Messages & System Toasts (.alerts-layer) */
+/* Floating Center Messages & Inactivity Warning ("Za 23s wejdziesz w stan nieaktywności") */
 .alerts-layer .big-messages .message,
 .console-and-mAlert-layer .big-messages .message,
 .alerts-layer .message-wrapper,
 .alerts-layer .message,
+.stasis-warning,
+[data-mn-ni="toast-warn"],
 #msg {
-  background: var(--mn-bg-glass-heavy) !important;
+  background-color: var(--mn-bg-glass-heavy) !important;
   background-image: none !important;
-  border: 1px solid var(--mn-border-accent) !important;
+  border: 1px solid rgba(207, 169, 110, 0.42) !important;
   border-radius: var(--mn-radius-md) !important;
-  color: var(--mn-text-primary) !important;
-  font-size: 12.5px !important;
-  font-weight: 500;
-  padding: 7px 14px !important;
+  color: #e4c995 !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  padding: 6px 14px !important;
   box-shadow: var(--mn-shadow-md) !important;
   text-shadow: none !important;
 }
 
-.alerts-layer .message.error,
-.alerts-layer .message.warning {
-  border-color: rgba(214, 163, 84, 0.52) !important;
-  color: #f3d7a8 !important;
+.alerts-layer .message.danger,
+.alerts-layer .message.error {
+  border-color: var(--mn-danger-border) !important;
+  color: #f0ccd8 !important;
 }
 
-.alerts-layer .message.danger {
-  border-color: rgba(201, 87, 101, 0.56) !important;
-  color: #f4bcc3 !important;
-}
-
-/* Server Global Broadcasts & Disconnect / Reconnect Modals */
 .server-message,
 .global-message,
 .reconnect-window,
 .disconnect-alert {
-  background: var(--mn-bg-elevated) !important;
+  background-color: var(--mn-bg-elevated) !important;
   border: 1px solid var(--mn-border-accent) !important;
   border-radius: var(--mn-radius-md) !important;
   color: var(--mn-accent-text) !important;
   box-shadow: var(--mn-shadow-lg);
 }
 
-/* In-Game Developer / Addon Console Pop-up */
 .console-window,
 .console-and-mAlert-layer .console {
-  background: #0f0d16 !important;
+  background-color: var(--mn-bg-deep) !important;
   border: 1px solid var(--mn-border-default) !important;
   border-radius: var(--mn-radius-md) !important;
   font-family: var(--mn-font-mono) !important;
   font-size: 11.5px;
 }
 
-/* Tutorial Pop-ups */
 .tutorial-layer .tutorial-window,
 .tutorial-layer .tutorial-box,
 .tutorial-popup {
-  background: var(--mn-bg-elevated) !important;
+  background-color: var(--mn-bg-elevated) !important;
   border: 1px solid var(--mn-border-accent) !important;
   border-radius: var(--mn-radius-md) !important;
   box-shadow: var(--mn-shadow-lg);
@@ -1026,13 +1030,12 @@ button.margo-btn,
 .drop-down-menu .menu-wrapper,
 .select-wrapper .options-list,
 .menu-popup {
-  background: var(--mn-bg-elevated) !important;
+  background-color: var(--mn-bg-elevated) !important;
   background-image: none !important;
   border: 1px solid var(--mn-border-strong) !important;
   border-radius: var(--mn-radius-md) !important;
   box-shadow: var(--mn-shadow-lg) !important;
   padding: 4px !important;
-  min-width: 140px;
 }
 
 .popup-menu .menu-item,
@@ -1040,16 +1043,13 @@ button.margo-btn,
 .context-menu .menu-item,
 .drop-down-menu .one-option,
 .select-wrapper .option {
-  background: transparent !important;
+  background-color: transparent !important;
   background-image: none !important;
   border: none !important;
   border-radius: var(--mn-radius-xs) !important;
   color: var(--mn-text-primary) !important;
   font-size: 12px;
   font-weight: 500;
-  padding: 5px 10px !important;
-  margin: 1px 0;
-  text-align: left;
   text-shadow: none !important;
   transition: background-color var(--mn-ease), color var(--mn-ease);
 }
@@ -1059,35 +1059,23 @@ button.margo-btn,
 .context-menu .menu-item:hover,
 .drop-down-menu .one-option:hover,
 .select-wrapper .option:hover {
-  background: var(--mn-accent-soft) !important;
+  background-color: var(--mn-accent-soft) !important;
   color: var(--mn-accent-text) !important;
-}
-
-.popup-menu .menu-item.disabled,
-.popup-menu .one-option.disabled {
-  color: var(--mn-text-disabled) !important;
-  pointer-events: none;
 }
 
 .popup-menu .menu-item.red:hover,
 .popup-menu .one-option.danger:hover {
-  background: var(--mn-danger-bg) !important;
-  color: #f4bcc3 !important;
+  background-color: var(--mn-danger-bg) !important;
+  color: #f0ccd8 !important;
 }
 
-/* Dropdown Trigger Button */
 .drop-down-menu,
 .select-wrapper .select-header {
-  background: var(--mn-bg-surface) !important;
+  background-color: var(--mn-bg-deep) !important;
   background-image: none !important;
   border: 1px solid var(--mn-border-default) !important;
   border-radius: var(--mn-radius-xs) !important;
   color: var(--mn-text-primary) !important;
-}
-
-.drop-down-menu:hover,
-.select-wrapper .select-header:hover {
-  border-color: var(--mn-border-accent) !important;
 }
 
 /* ==========================================================================
@@ -1096,7 +1084,7 @@ button.margo-btn,
 
 .tip-wrapper,
 #tip {
-  background: var(--mn-bg-glass-heavy) !important;
+  background-color: var(--mn-bg-glass-heavy) !important;
   background-image: none !important;
   border: 1px solid var(--mn-border-strong) !important;
   border-radius: var(--mn-radius-md) !important;
@@ -1106,166 +1094,109 @@ button.margo-btn,
   font-size: 12px !important;
   line-height: 1.42;
   padding: 8px 10px !important;
-  max-width: 300px;
 }
 
 .tip-wrapper .content,
 .tip-wrapper .inner-tip {
-  background: transparent !important;
+  background-color: transparent !important;
   background-image: none !important;
   border: none !important;
 }
 
-/* Tooltip Section Dividers */
 .tip-wrapper .item-head,
 .tip-wrapper .tip-header {
   border-bottom: 1px solid var(--mn-border-subtle);
-  padding-bottom: 5px;
+  padding-bottom: 4px;
   margin-bottom: 5px;
   font-weight: 600;
 }
 
-.tip-wrapper .s-wrapper,
-.tip-wrapper .item-stats {
-  color: var(--mn-text-secondary);
-}
-
-/* Item Rarity Borders & Subtle Top Accent Bar (Clean, Never Blinding Neon) */
-.tip-wrapper[data-item-type="common"],
-.tip-wrapper[data-item-type="t-norm"] {
-  border-color: rgba(159, 151, 179, 0.34) !important;
-}
-
+/* Subtle Top Rarity Hairline (Clear, Never Neon) */
 .tip-wrapper[data-item-type="unique"],
 .tip-wrapper[data-item-type="t-uniupg"] {
-  border-color: rgba(225, 193, 102, 0.52) !important;
+  border-color: rgba(223, 192, 107, 0.48) !important;
   border-top: 2px solid var(--mn-rarity-unique) !important;
 }
 
 .tip-wrapper[data-item-type="heroic"],
 .tip-wrapper[data-item-type="t-her"] {
-  border-color: rgba(106, 165, 227, 0.56) !important;
+  border-color: rgba(109, 164, 220, 0.52) !important;
   border-top: 2px solid var(--mn-rarity-heroic) !important;
 }
 
 .tip-wrapper[data-item-type="upgraded"],
 .tip-wrapper[data-item-type="t-upg"] {
-  border-color: rgba(192, 126, 222, 0.56) !important;
+  border-color: rgba(186, 127, 214, 0.52) !important;
   border-top: 2px solid var(--mn-rarity-upgraded) !important;
 }
 
 .tip-wrapper[data-item-type="legendary"],
 .tip-wrapper[data-item-type="t-leg"] {
-  border-color: rgba(226, 130, 75, 0.65) !important;
+  border-color: rgba(223, 132, 79, 0.62) !important;
   border-top: 2px solid var(--mn-rarity-legendary) !important;
-  box-shadow: var(--mn-shadow-lg), 0 0 14px rgba(226, 130, 75, 0.14) !important;
 }
 
 .tip-wrapper[data-item-type="artefact"],
 .tip-wrapper[data-item-type="t-art"] {
-  border-color: rgba(217, 85, 100, 0.65) !important;
+  border-color: rgba(212, 90, 106, 0.62) !important;
   border-top: 2px solid var(--mn-rarity-artefact) !important;
-  box-shadow: var(--mn-shadow-lg), 0 0 14px rgba(217, 85, 100, 0.15) !important;
 }
 
 .tip-wrapper[data-item-type="pursuit"],
 .tip-wrapper[data-item-type="t-quest"] {
-  border-color: rgba(102, 191, 142, 0.52) !important;
+  border-color: rgba(99, 186, 140, 0.50) !important;
   border-top: 2px solid var(--mn-rarity-pursuit) !important;
 }
 
-/* NPC / Monster / Player / Hero Tooltips */
 .tip-wrapper[data-type="t_npc"],
 .tip-wrapper[data-type="t_other"],
 .tip-wrapper[data-type="t_hero"] {
   border-color: var(--mn-border-accent) !important;
 }
 
-.tip-wrapper .nick,
-.tip-wrapper .npc-name {
-  color: var(--mn-text-primary);
-  font-weight: 600;
-}
-
-.tip-wrapper .clan-in-tip {
-  color: var(--mn-accent-text);
-  font-size: 11px;
-}
-
 /* ==========================================================================
-   D. INTERACTION POP-UPS (Dialogue, Loot, Trade, Party Invite, WhoIsHere)
+   D. INTERACTION POP-UPS (Dialogue, Loot, Trade, Party, WhoIsHere, Friends)
    ========================================================================== */
-
-/* NPC Dialogue Pop-up */
-.dialogue-window,
-.dialog-window,
-.border-window.dialogue-window {
-  background: var(--mn-bg-base) !important;
-  border-color: var(--mn-border-accent) !important;
-}
 
 .dialogue-window .npc-message,
 .dialogue-window .dialogue-text,
 .dialogue-window .inner-wrapper .text {
-  background: var(--mn-bg-elevated) !important;
+  background-color: var(--mn-bg-elevated) !important;
   border: 1px solid var(--mn-border-subtle);
   border-radius: var(--mn-radius-sm);
   color: var(--mn-text-primary) !important;
-  font-size: 13px;
-  line-height: 1.55;
-  padding: 10px 12px;
-  margin-bottom: 8px;
 }
 
 .dialogue-window .answers .answer,
 .dialogue-window .dialogue-answers li,
 .dialogue-window .reply {
-  background: var(--mn-bg-surface) !important;
+  background-color: var(--mn-bg-surface) !important;
   background-image: none !important;
   border: 1px solid var(--mn-border-subtle) !important;
   border-radius: var(--mn-radius-sm) !important;
   color: var(--mn-text-primary) !important;
-  padding: 6px 10px !important;
-  margin-bottom: 4px;
-  cursor: pointer;
-  transition: background-color var(--mn-ease), border-color var(--mn-ease), transform var(--mn-ease);
+  transition: background-color var(--mn-ease), border-color var(--mn-ease);
 }
 
 .dialogue-window .answers .answer:hover,
 .dialogue-window .dialogue-answers li:hover,
 .dialogue-window .reply:hover {
-  background: var(--mn-accent-soft) !important;
+  background-color: var(--mn-accent-soft) !important;
   border-color: var(--mn-border-accent) !important;
   color: var(--mn-accent-text) !important;
 }
 
-.dialogue-window .answers .answer.line_exit,
-.dialogue-window .answers .answer.exit {
-  color: var(--mn-text-muted) !important;
-}
-
-/* Loot Distribution Pop-up */
-.loot-window,
-.border-window.loot-window {
-  border-color: var(--mn-border-accent) !important;
-}
-
+.loot-window .items-wrapper,
 .loot-window .loot-item-wrapper,
 .loot-window .one-loot-item {
-  background: var(--mn-bg-elevated) !important;
+  background-color: var(--mn-bg-elevated) !important;
   border: 1px solid var(--mn-border-subtle) !important;
   border-radius: var(--mn-radius-sm);
-  padding: 6px 8px;
-  margin-bottom: 5px;
-}
-
-.loot-window .loot-item-wrapper:hover {
-  border-color: var(--mn-border-strong) !important;
 }
 
 .loot-window .time-left-bar,
 .loot-window .progress-bar {
-  background: var(--mn-bg-deep) !important;
+  background-color: var(--mn-bg-deep) !important;
   border-radius: var(--mn-radius-pill);
   overflow: hidden;
 }
@@ -1275,575 +1206,426 @@ button.margo-btn,
   background: linear-gradient(90deg, var(--mn-accent-pressed), var(--mn-accent-hover)) !important;
 }
 
-/* Loot Decision Buttons: Need / Greed / Pass */
 .loot-window .btn-need,
 .loot-window .want-btn.active {
-  background: var(--mn-success-bg) !important;
-  border-color: rgba(89, 169, 124, 0.5) !important;
-  color: #a9e2c1 !important;
+  background-color: var(--mn-success-bg) !important;
+  border-color: rgba(95, 168, 136, 0.48) !important;
+  color: #a9dec6 !important;
 }
 
 .loot-window .btn-not-want,
 .loot-window .pass-btn.active {
-  background: var(--mn-danger-bg) !important;
-  border-color: rgba(201, 87, 101, 0.5) !important;
-  color: #f2bcc3 !important;
+  background-color: var(--mn-danger-bg) !important;
+  border-color: var(--mn-danger-border) !important;
+  color: #f0ccd8 !important;
 }
 
-/* Trade Pop-up */
 .trade-window .trade-side,
 .trade-window .my-trade,
 .trade-window .other-trade {
-  background: var(--mn-bg-elevated) !important;
+  background-color: var(--mn-bg-elevated) !important;
   border: 1px solid var(--mn-border-subtle) !important;
   border-radius: var(--mn-radius-sm);
-  padding: 8px;
 }
 
 .trade-window .trade-side.accepted {
-  border-color: rgba(89, 169, 124, 0.6) !important;
-  background: rgba(89, 169, 124, 0.08) !important;
+  border-color: rgba(95, 168, 136, 0.56) !important;
+  background-color: rgba(95, 168, 136, 0.08) !important;
 }
 
-/* Party Frame & Party Invite Pop-up */
 .party,
 .party-window,
 .party-wrapper {
-  background: var(--mn-bg-glass) !important;
+  background-color: var(--mn-bg-glass) !important;
   border: 1px solid var(--mn-border-default) !important;
   border-radius: var(--mn-radius-md);
   box-shadow: var(--mn-shadow-sm);
 }
 
 .party .party-member,
-.party-window .member-row {
-  background: var(--mn-bg-elevated) !important;
-  border: 1px solid var(--mn-border-subtle);
-  border-radius: var(--mn-radius-xs);
-  margin: 3px;
-  padding: 4px 6px;
-}
-
-.party .party-member.leader {
-  border-color: rgba(216, 180, 106, 0.48);
-}
-
-/* Who-Is-Here & Friends / Enemies Pop-ups */
+.party-window .member-row,
 .who-is-here .player-row,
 .friends-window .friend-row,
 .enemies-list .enemy-row {
-  background: var(--mn-bg-elevated) !important;
+  background-color: var(--mn-bg-elevated) !important;
   border: 1px solid var(--mn-border-subtle);
   border-radius: var(--mn-radius-xs);
-  margin-bottom: 3px;
-  padding: 5px 8px;
-  transition: background-color var(--mn-ease), border-color var(--mn-ease);
 }
 
-.who-is-here .player-row:hover,
-.friends-window .friend-row:hover {
-  background: var(--mn-bg-surface) !important;
-  border-color: var(--mn-border-accent);
-}
-
-/* Color Picker & Widget Config Pop-ups */
 .color-picker,
 .hot-widget-edit,
 .widget-editor,
 .chat-config-window {
-  background: var(--mn-bg-elevated) !important;
+  background-color: var(--mn-bg-elevated) !important;
   border: 1px solid var(--mn-border-strong) !important;
   border-radius: var(--mn-radius-md) !important;
   box-shadow: var(--mn-shadow-lg);
 }
 
 /* ==========================================================================
-   MARGONEM NOCTURNE THEME — 04: GAME MODULES (CHAT, BATTLE, ECONOMY, CLAN)
-   Refined dark-violet styling for every major window in Margonem NI
+   MARGONEM NOCTURNE v2 — 04: GAME MODULES (CHAT, BATTLE, ECONOMY, CLAN)
    ========================================================================== */
 
-/* ==========================================================================
-   1. CHAT (.chat-layer / .new-chat-window)
-   ========================================================================== */
-
+/* --- 1. Native NI Chat (.chat-layer / .new-chat-window / .chat-tpl) --- */
 .layer.chat-layer,
 .new-chat-window,
 .chat-window {
-  background: var(--mn-bg-glass) !important;
+  background-color: var(--mn-bg-base) !important;
   background-image: none !important;
-  border: 1px solid var(--mn-border-default) !important;
-  border-radius: var(--mn-radius-md) !important;
-  box-shadow: var(--mn-shadow-sm);
+  border-color: var(--mn-border-default) !important;
 }
 
 .new-chat-window .chat-tabs,
 .new-chat-window .chat-channel-card-wrapper {
-  background: var(--mn-bg-elevated) !important;
+  background-color: var(--mn-bg-elevated) !important;
   background-image: none !important;
   border-bottom: 1px solid var(--mn-border-subtle) !important;
-  padding: 3px 4px;
-  gap: 3px;
 }
 
 .new-chat-window .chat-channel-card,
 .new-chat-window .chat-tab {
-  background: transparent !important;
+  background-color: transparent !important;
   background-image: none !important;
   border: 1px solid transparent !important;
   border-radius: var(--mn-radius-xs) !important;
   color: var(--mn-text-secondary) !important;
-  font-size: 11.5px;
-  font-weight: 500;
-  padding: 3px 8px;
-  transition: background-color var(--mn-ease), color var(--mn-ease);
 }
 
 .new-chat-window .chat-channel-card:hover,
 .new-chat-window .chat-tab:hover {
-  background: var(--mn-bg-surface) !important;
+  background-color: var(--mn-bg-surface) !important;
   color: var(--mn-text-primary) !important;
 }
 
 .new-chat-window .chat-channel-card.active,
 .new-chat-window .chat-tab.active {
-  background: var(--mn-accent-soft) !important;
+  background-color: var(--mn-accent-soft) !important;
   border-color: var(--mn-border-accent) !important;
   color: var(--mn-accent-text) !important;
-  font-weight: 600;
 }
 
-/* Chat Messages Stream */
 .new-chat-window .chat-message-wrapper,
 .new-chat-window .chat-messages {
-  background: transparent !important;
-  font-size: 12px;
-  line-height: 1.45;
-  padding: 4px 6px;
-}
-
-.new-chat-window .one-message-wrapper,
-.new-chat-window .chat-message {
-  padding: 2px 5px;
-  border-radius: var(--mn-radius-xs);
-  transition: background-color var(--mn-ease);
+  background-color: transparent !important;
 }
 
 .new-chat-window .one-message-wrapper:hover {
-  background: rgba(176, 156, 218, 0.06);
+  background-color: rgba(158, 144, 206, 0.06);
 }
 
-/* Chat Timestamps & Channel Color Harmonies */
 .new-chat-window .ts-section,
 .new-chat-window .message-ts {
   color: var(--mn-text-muted) !important;
   font-family: var(--mn-font-mono);
-  font-size: 10.5px;
 }
 
 .new-chat-window .one-message-wrapper.private-section,
 .new-chat-window .chat-PRIV {
-  background: rgba(139, 111, 192, 0.12);
-  border-left: 2px solid var(--mn-accent);
+  background-color: rgba(116, 97, 178, 0.12);
+  border-left: 2px solid var(--mn-accent-hover);
 }
 
 .new-chat-window .one-message-wrapper.clan-section,
 .new-chat-window .chat-CLAN {
-  border-left: 2px solid #59a97c;
+  border-left: 2px solid var(--mn-success);
 }
 
 .new-chat-window .one-message-wrapper.group-section,
 .new-chat-window .chat-GROUP {
-  border-left: 2px solid #6c9fd4;
+  border-left: 2px solid var(--mn-info);
 }
 
-.new-chat-window .one-message-wrapper.system-section,
-.new-chat-window .chat-SYSTEM {
-  color: var(--mn-warning) !important;
-}
-
-/* Chat Input Bar */
 .new-chat-window .chat-input-wrapper,
-.new-chat-window .input-wrapper {
-  background: var(--mn-bg-deep) !important;
+.new-chat-window .input-wrapper,
+.chat-tpl .input-wrapper {
+  background-color: var(--mn-bg-deep) !important;
   border-top: 1px solid var(--mn-border-subtle) !important;
-  padding: 4px 6px;
 }
 
 .new-chat-window .chat-input-wrapper input,
-.new-chat-window .magic-input {
-  background: var(--mn-bg-elevated) !important;
+.chat-tpl .input-wrapper input {
+  background-color: var(--mn-bg-elevated) !important;
   border: 1px solid var(--mn-border-default) !important;
   border-radius: var(--mn-radius-xs) !important;
   color: var(--mn-text-primary) !important;
-  font-size: 12px;
-  padding: 4px 8px;
 }
 
-.new-chat-window .chat-input-wrapper input:focus,
-.new-chat-window .magic-input:focus {
-  border-color: var(--mn-accent) !important;
-}
-
-/* ==========================================================================
-   2. BATTLE (.battle-controller / .battle-window / .battle-log-window)
-   ========================================================================== */
-
+/* --- 2. Battle (.battle-controller / .battle-window / .battle-log-window) --- */
 .battle-controller,
 .battle-window,
 .battle-panel {
-  background: var(--mn-bg-glass-heavy) !important;
+  background-color: var(--mn-bg-glass-heavy) !important;
   border: 1px solid var(--mn-border-default) !important;
-  border-radius: var(--mn-radius-lg) !important;
+  border-radius: var(--mn-radius-md) !important;
   box-shadow: var(--mn-shadow-lg);
 }
 
 .battle-controller .battle-panel-bottom,
 .battle-controller .battle-skills-panel,
 .battle-controller .skills-list {
-  background: var(--mn-bg-elevated) !important;
+  background-color: var(--mn-bg-elevated) !important;
   background-image: none !important;
   border-top: 1px solid var(--mn-border-subtle) !important;
-  padding: 6px;
 }
 
 .battle-controller .skill-slot,
 .battle-controller .battle-skill {
-  background: var(--mn-bg-surface) !important;
+  background-color: var(--mn-bg-surface) !important;
   border: 1px solid var(--mn-border-default) !important;
   border-radius: var(--mn-radius-xs);
-  transition: border-color var(--mn-ease), background-color var(--mn-ease);
 }
 
 .battle-controller .skill-slot:hover,
 .battle-controller .battle-skill:hover {
-  border-color: var(--mn-accent) !important;
-  background: var(--mn-bg-hover) !important;
-}
-
-.battle-controller .skill-slot.active,
-.battle-controller .battle-skill.selected {
   border-color: var(--mn-accent-hover) !important;
-  box-shadow: 0 0 0 1px var(--mn-accent);
-}
-
-/* Turn Indicator & Battle Log */
-.battle-controller .turn-timer,
-.battle-controller .battle-turn-timer {
-  color: var(--mn-accent-text) !important;
-  font-family: var(--mn-font-mono);
-  font-weight: 700;
+  background-color: var(--mn-bg-hover) !important;
 }
 
 .battle-log-window,
 .battle-log {
-  background: var(--mn-bg-base) !important;
+  background-color: var(--mn-bg-base) !important;
   border: 1px solid var(--mn-border-default) !important;
   border-radius: var(--mn-radius-md);
-  font-size: 11.5px;
-  line-height: 1.45;
 }
 
-/* ==========================================================================
-   3. INVENTORY, EQUIPMENT & RARITY HIGHLIGHTS
-   ========================================================================== */
-
+/* --- 3. Item Rarity Subtle Highlights --- */
 body:not(.mn-no-rarity) .item[data-item-type="unique"],
 body:not(.mn-no-rarity) .item.t-uniupg {
-  box-shadow: inset 0 0 0 1px rgba(225, 193, 102, 0.55);
+  box-shadow: inset 0 0 0 1px rgba(223, 192, 107, 0.50);
   border-radius: var(--mn-radius-xs);
 }
 
 body:not(.mn-no-rarity) .item[data-item-type="heroic"],
 body:not(.mn-no-rarity) .item.t-her {
-  box-shadow: inset 0 0 0 1px rgba(106, 165, 227, 0.65);
+  box-shadow: inset 0 0 0 1px rgba(109, 164, 220, 0.60);
   border-radius: var(--mn-radius-xs);
 }
 
 body:not(.mn-no-rarity) .item[data-item-type="upgraded"],
 body:not(.mn-no-rarity) .item.t-upg {
-  box-shadow: inset 0 0 0 1px rgba(192, 126, 222, 0.62);
+  box-shadow: inset 0 0 0 1px rgba(186, 127, 214, 0.58);
   border-radius: var(--mn-radius-xs);
 }
 
 body:not(.mn-no-rarity) .item[data-item-type="legendary"],
 body:not(.mn-no-rarity) .item.t-leg {
-  box-shadow: inset 0 0 0 1.5px rgba(226, 130, 75, 0.8), 0 0 8px rgba(226, 130, 75, 0.22);
+  box-shadow: inset 0 0 0 1.5px rgba(223, 132, 79, 0.78), 0 0 6px rgba(223, 132, 79, 0.18);
   border-radius: var(--mn-radius-xs);
 }
 
 body:not(.mn-no-rarity) .item[data-item-type="artefact"],
 body:not(.mn-no-rarity) .item.t-art {
-  box-shadow: inset 0 0 0 1.5px rgba(217, 85, 100, 0.82), 0 0 8px rgba(217, 85, 100, 0.22);
+  box-shadow: inset 0 0 0 1.5px rgba(212, 90, 106, 0.78), 0 0 6px rgba(212, 90, 106, 0.18);
   border-radius: var(--mn-radius-xs);
 }
 
-/* ==========================================================================
-   4. SHOP, AUCTIONS, BARTER & DEPO
-   ========================================================================== */
-
+/* --- 4. Economy, Crafting, Clan, Mail, Quests, Skills, Builds & Misc Windows --- */
 .shop-wrapper .shop-content,
 .shop-window .shop-items,
-.shop-wrapper .basket-wrapper {
-  background: var(--mn-bg-elevated) !important;
-  border: 1px solid var(--mn-border-subtle);
-  border-radius: var(--mn-radius-sm);
-}
-
-/* Auction House */
+.shop-wrapper .basket-wrapper,
 .auction-window .auction-filters,
 .auctions-window .filters-wrapper,
-.auction-window .search-panel {
-  background: var(--mn-bg-elevated) !important;
-  border: 1px solid var(--mn-border-subtle);
-  border-radius: var(--mn-radius-sm);
-  padding: 8px;
-  margin-bottom: 6px;
-}
-
 .auction-window .one-auction,
-.auctions-window .auction-row {
-  background: var(--mn-bg-elevated) !important;
-  border-bottom: 1px solid var(--mn-border-subtle) !important;
-  transition: background-color var(--mn-ease);
+.auctions-window .auction-row,
+.barter-window .barter-item,
+.depo .depo-tabs,
+.clan-depo .depo-tabs,
+.crafting .recipe-item,
+.enhancement .enhancement-panel,
+.salvager .salvage-panel,
+.extractor .extract-panel,
+.bonus-reselect .bonus-option,
+.item-socket .socket-slot,
+.clan .clan-info-panel,
+.clan .clan-members-table,
+.mails-window .one-mail-wraper,
+.quests-window .quest-item,
+.skills-window .skill-row,
+.builds-window .build-card,
+.matchmaking .rank-card,
+.rewards-calendar .day-box,
+.draconite-shop .offer-card,
+.settings-window .setting-row,
+.addons-panel .addon-row,
+.news-panel .news-item,
+.change-outfit .outfit-card,
+.world-window .world-map-panel {
+  background-color: var(--mn-bg-elevated) !important;
+  background-image: none !important;
+  border-color: var(--mn-border-subtle) !important;
+  border-radius: var(--mn-radius-xs);
 }
 
-.auction-window .one-auction:hover,
-.auctions-window .auction-row:hover {
-  background: var(--mn-bg-surface) !important;
+.mails-window .one-mail-wraper.unread {
+  border-left: 3px solid var(--mn-accent-hover) !important;
+  background-color: var(--mn-bg-surface) !important;
 }
 
 .auction-window .price,
 .auctions-window .buyout-price {
   color: var(--mn-gold) !important;
   font-family: var(--mn-font-mono);
-  font-weight: 600;
-}
-
-/* Barter & Vaults (Depo / Clan Depo) */
-.barter-window .barter-item,
-.barter .barter-offer,
-.depo .depo-tabs,
-.clan-depo .depo-tabs {
-  background: var(--mn-bg-elevated) !important;
-  border: 1px solid var(--mn-border-subtle);
-  border-radius: var(--mn-radius-sm);
-}
-
-/* ==========================================================================
-   5. CRAFTING, ENHANCEMENT, SALVAGER, EXTRACTOR, BONUS RESELECT & SOCKETS
-   ========================================================================== */
-
-.crafting .recipe-item,
-.crafting-window .recipe-row,
-.enhancement .enhancement-panel,
-.salvager .salvage-panel,
-.extractor .extract-panel,
-.bonus-reselect .bonus-option,
-.item-socket .socket-slot {
-  background: var(--mn-bg-elevated) !important;
-  border: 1px solid var(--mn-border-subtle) !important;
-  border-radius: var(--mn-radius-sm);
-  transition: background-color var(--mn-ease), border-color var(--mn-ease);
-}
-
-.crafting .recipe-item:hover,
-.bonus-reselect .bonus-option:hover {
-  background: var(--mn-bg-surface) !important;
-  border-color: var(--mn-border-accent) !important;
-}
-
-.enhancement .progress-bar,
-.crafting .progress-bar {
-  background: var(--mn-bg-deep) !important;
-  border: 1px solid var(--mn-border-default);
-  border-radius: var(--mn-radius-pill);
-  overflow: hidden;
-}
-
-.enhancement .progress-bar .fill,
-.crafting .progress-bar .fill {
-  background: linear-gradient(90deg, var(--mn-accent-pressed), var(--mn-accent-hover)) !important;
-}
-
-/* ==========================================================================
-   6. CLAN, MAIL, QUESTS, SKILLS, BUILDS, WORLD MAP & MATCHMAKING
-   ========================================================================== */
-
-/* Clan */
-.clan .clan-info-panel,
-.clan-window .clan-section,
-.clan .clan-members-table {
-  background: var(--mn-bg-elevated) !important;
-  border: 1px solid var(--mn-border-subtle);
-  border-radius: var(--mn-radius-sm);
-}
-
-.clan .online-dot,
-.friends-window .online-status.online {
-  background: var(--mn-success) !important;
-  box-shadow: 0 0 6px rgba(89, 169, 124, 0.5);
-}
-
-/* Mail */
-.mails-window .one-mail-wraper,
-.mails-window .mail-row {
-  background: var(--mn-bg-elevated) !important;
-  border: 1px solid var(--mn-border-subtle) !important;
-  border-radius: var(--mn-radius-sm);
-  margin-bottom: 4px;
-  padding: 6px 8px;
-}
-
-.mails-window .one-mail-wraper.unread {
-  border-left: 3px solid var(--mn-accent) !important;
-  background: var(--mn-bg-surface) !important;
-}
-
-/* Quests & Quest Tracker */
-.quests-window .quest-item,
-.quest-log-window .quest-entry,
-.quest-track {
-  background: var(--mn-bg-elevated) !important;
-  border: 1px solid var(--mn-border-subtle) !important;
-  border-radius: var(--mn-radius-sm);
-}
-
-.quest-track {
-  background: var(--mn-bg-glass) !important;
-  padding: 6px 8px;
-}
-
-/* Skills & Builds */
-.skills-window .skill-row,
-.builds-window .build-card,
-.eq-sets-window .set-item {
-  background: var(--mn-bg-elevated) !important;
-  border: 1px solid var(--mn-border-subtle) !important;
-  border-radius: var(--mn-radius-sm);
-  padding: 6px 8px;
 }
 
 .builds-window .build-card.active,
-.eq-sets-window .set-item.active {
-  border-color: var(--mn-accent) !important;
-  background: var(--mn-accent-soft) !important;
-}
-
-/* Matchmaking, Calendar, Draconite Shop, Settings, Addons, News, Outfit */
-.matchmaking .rank-card,
-.rewards-calendar .day-box,
-.draconite-shop .offer-card,
-.gold-shop .offer-card,
-.settings-window .setting-row,
-.addons-panel .addon-row,
-.news-panel .news-item,
-.change-outfit .outfit-card {
-  background: var(--mn-bg-elevated) !important;
-  border: 1px solid var(--mn-border-subtle) !important;
-  border-radius: var(--mn-radius-sm);
-}
-
 .rewards-calendar .day-box.today,
 .rewards-calendar .day-box.claimable {
-  border-color: var(--mn-accent) !important;
-  background: var(--mn-accent-soft) !important;
-}
-
-.world-window .world-map-panel,
-.server-parameters .param-row {
-  background: var(--mn-bg-elevated) !important;
-  border: 1px solid var(--mn-border-subtle);
-  border-radius: var(--mn-radius-sm);
+  border-color: var(--mn-btn-pri-border) !important;
+  background-color: var(--mn-accent-soft) !important;
 }
 
 /* ==========================================================================
-   MARGONEM NOCTURNE THEME — 05: POPULAR ADDONS & SUITES COMPATIBILITY
-   Seamless dark-violet integration for:
-   - Lootlog (lootlog.pl / lootlog/monorepo)
-   - Gargonem (Priw8 / Priweejt — Panel dodatków+, miniMap+, Fullscreen)
-   - Maddonz (Barlag)
-   - gswist0 / margoaddons (AutoHeal, AutoUpgrade, QuickSmelt, Barter)
-   - Wexurro / MargonemDodatki (AutoHeal, MiniQuestSolution)
-   - Nerthus Global Addon & Chat Plus Plus (KrisAphalon)
-   - Zestaw NI by Roko / Yuuki Pack / NI Essentials / Margometer
+   MARGONEM NOCTURNE v2 — 05: UNIVERSAL ADDONS & SUITES HARMONIZATION
+   Paint-only styling for ALL 17+ user addons & popular Margonem suites:
+   - Lootlog (Shadow DOM + Light DOM + Radix Portals)
+   - Yuuki Pack (Quest Window+, Sortownik, Spalarka, Klanowicze, Online,
+     Okno przelogowywania, Minutnik, Manager Pill)
+   - NI Essentials, Tytan Helper, Dobijator, Auto F
+   - Gargonem (Priw8), Maddonz (Barlag), Nerthus (KrisAphalon), gswist0, Wexurro
    ========================================================================== */
 
-/* Respect user toggle: disabling addon skinning removes all rules cleanly */
+/* ==========================================================================
+   1. UNIVERSAL CLASSIFIER TARGETS (Stamped safely by Nocturne v2 Engine)
+   NEVER modifies layout/position/size/drag/resize/icons/canvas!
+   ========================================================================== */
+
+body:not(.mn-no-addons) [data-mn-addon="panel"] {
+  background-color: var(--mn-bg-glass) !important;
+  border-color: var(--mn-border-default) !important;
+  border-radius: var(--mn-radius-md) !important;
+  box-shadow: var(--mn-shadow-md) !important;
+  color: var(--mn-text-primary);
+  font-family: var(--mn-font-sans);
+}
+
+body:not(.mn-no-addons) [data-mn-addon="surface"] {
+  background-color: var(--mn-bg-elevated) !important;
+  border-color: var(--mn-border-subtle) !important;
+  color: var(--mn-text-primary);
+}
+
+/* Neutral (achromatic gray/black) addon buttons: Stop, PvE, PvP, + in Minutnik */
+body:not(.mn-no-addons) [data-mn-addon="btn"] {
+  background-color: var(--mn-btn-bg) !important;
+  background-image: none !important;
+  border-color: var(--mn-btn-border) !important;
+  border-radius: var(--mn-radius-sm) !important;
+  color: var(--mn-text-primary) !important;
+  transition: background-color var(--mn-ease), border-color var(--mn-ease);
+}
+
+body:not(.mn-no-addons) [data-mn-addon="btn"]:hover {
+  background-color: var(--mn-btn-hover) !important;
+  border-color: var(--mn-border-accent) !important;
+}
+
+/* Restrained Slate-Violet CTA buttons (replaces plastic bright purple like "Napraw listę") */
+body:not(.mn-no-addons) [data-mn-addon="btn-primary"] {
+  background-color: var(--mn-btn-pri-bg) !important;
+  background-image: none !important;
+  border: 1px solid var(--mn-btn-pri-border) !important;
+  border-radius: var(--mn-radius-sm) !important;
+  color: var(--mn-text-primary) !important;
+  box-shadow: none !important;
+}
+
+body:not(.mn-no-addons) [data-mn-addon="btn-primary"]:hover {
+  background-color: var(--mn-btn-pri-hover) !important;
+  border-color: var(--mn-accent-hover) !important;
+}
+
+/* Restrained Wine-Burgundy Danger/Action buttons (replaces screaming crimson "Ulepsz z EQ") */
+body:not(.mn-no-addons) [data-mn-addon="btn-danger"] {
+  background-color: var(--mn-danger-bg) !important;
+  background-image: none !important;
+  border: 1px solid var(--mn-danger-border) !important;
+  border-radius: var(--mn-radius-sm) !important;
+  color: #f0ccd8 !important;
+  box-shadow: none !important;
+}
+
+body:not(.mn-no-addons) [data-mn-addon="btn-danger"]:hover {
+  background-color: #4a2335 !important;
+  border-color: #964765 !important;
+}
+
+/* Tamed Cobalt-Blue Highlight Rows (e.g. Timery highlighted bosses: Morthen, Książę Kasim) */
+body:not(.mn-no-addons) [data-mn-addon="row-blue"] {
+  background-color: var(--mn-accent-soft) !important;
+  border-left: 2px solid var(--mn-accent-hover) !important;
+  border-color: var(--mn-border-accent) !important;
+  color: var(--mn-text-primary) !important;
+}
+
+/* Universal Clean Inputs & Scrollbars inside ANY Tagged Addon Panel */
+body:not(.mn-no-addons) [data-mn-addon="panel"] input:not([type="checkbox"]):not([type="radio"]):not([type="color"]):not([type="range"]),
+body:not(.mn-no-addons) [data-mn-addon="panel"] select,
+body:not(.mn-no-addons) [data-mn-addon="panel"] textarea {
+  background-color: var(--mn-bg-deep) !important;
+  border: 1px solid var(--mn-border-default) !important;
+  border-radius: var(--mn-radius-xs) !important;
+  color: var(--mn-text-primary) !important;
+  outline: none !important;
+}
+
+body:not(.mn-no-addons) [data-mn-addon="panel"] input:focus,
+body:not(.mn-no-addons) [data-mn-addon="panel"] select:focus,
+body:not(.mn-no-addons) [data-mn-addon="panel"] textarea:focus {
+  border-color: var(--mn-accent-hover) !important;
+}
 
 /* ==========================================================================
-   1. LOOTLOG (lootlog.pl — React / Tailwind / Radix UI bridge)
+   2. LOOTLOG LIGHT DOM & RADIX UI PORTALS (Shadow DOM is styled via v2 JS)
    ========================================================================== */
 
 body:not(.mn-no-addons) #lootlog-root,
-body:not(.mn-no-addons) [id^="lootlog"],
+body:not(.mn-no-addons) [id*="lootlog" i],
 body:not(.mn-no-addons) [data-lootlog-root],
-body:not(.mn-no-addons) .lootlog-container {
-  --background: 258 26% 9%;
-  --foreground: 260 32% 93%;
-  --card: 258 24% 12%;
-  --card-foreground: 260 32% 93%;
-  --popover: 258 24% 14%;
-  --popover-foreground: 260 32% 93%;
-  --primary: 261 38% 59%;
-  --primary-foreground: 0 0% 100%;
-  --secondary: 258 24% 18%;
-  --secondary-foreground: 260 22% 84%;
-  --muted: 258 22% 16%;
-  --muted-foreground: 258 15% 58%;
-  --accent: 261 32% 24%;
-  --accent-foreground: 261 52% 84%;
-  --border: 260 26% 24%;
-  --input: 258 24% 16%;
-  --ring: 261 38% 59%;
-  font-family: var(--mn-font-sans) !important;
-}
-
-body:not(.mn-no-addons) [class*="lootlog-window"],
-body:not(.mn-no-addons) [class*="lootlog-panel"],
-body:not(.mn-no-addons) [class*="ll-window"],
-body:not(.mn-no-addons) [data-lootlog-window] {
-  background: var(--mn-bg-glass) !important;
-  border: 1px solid var(--mn-border-default) !important;
-  border-radius: var(--mn-radius-md) !important;
-  box-shadow: var(--mn-shadow-md) !important;
-  color: var(--mn-text-primary) !important;
-}
-
-body:not(.mn-no-addons) [class*="lootlog-timer"],
-body:not(.mn-no-addons) [data-lootlog-timer] {
-  background: var(--mn-bg-elevated) !important;
-  border: 1px solid var(--mn-border-subtle) !important;
-  border-radius: var(--mn-radius-xs) !important;
-  font-variant-numeric: tabular-nums;
+body:not(.mn-no-addons) [data-radix-popper-content-wrapper] {
+  --background: 254 27% 10%;
+  --foreground: 256 42% 92%;
+  --card: 254 27% 13%;
+  --card-foreground: 256 42% 92%;
+  --popover: 254 27% 14%;
+  --popover-foreground: 256 42% 92%;
+  --primary: 255 29% 45%;
+  --primary-foreground: 256 42% 96%;
+  --secondary: 254 27% 18%;
+  --secondary-foreground: 256 20% 78%;
+  --muted: 254 25% 15%;
+  --muted-foreground: 256 15% 55%;
+  --accent: 255 28% 22%;
+  --accent-foreground: 256 45% 86%;
+  --border: 255 24% 25%;
+  --input: 254 27% 12%;
+  --ring: 255 32% 52%;
+  font-family: var(--mn-font-sans);
 }
 
 /* ==========================================================================
-   2. GARGONEM & PRIW8 ADDONS (Panel dodatków+, miniMap+, Item Overlays)
+   3. KNOWN ADDON SUITE PREFIXES (Opportunistic Safe Paint Layer)
    ========================================================================== */
 
-body:not(.mn-no-addons) [class*="gargonem-window"],
-body:not(.mn-no-addons) [id*="gargonem"],
+body:not(.mn-no-addons) [class*="nerthus-window" i],
+body:not(.mn-no-addons) [class*="nerthus-panel" i],
+body:not(.mn-no-addons) [class*="gargonem-window" i],
+body:not(.mn-no-addons) [class*="maddonz-window" i],
+body:not(.mn-no-addons) [class*="maddonz-panel" i],
 body:not(.mn-no-addons) .priw8-window,
 body:not(.mn-no-addons) .priw8-panel,
-body:not(.mn-no-addons) .priw8-minimap-window {
-  background: var(--mn-bg-base) !important;
+body:not(.mn-no-addons) .chat-plus-plus-window {
+  background-color: var(--mn-bg-glass) !important;
   background-image: none !important;
-  border: 1px solid var(--mn-border-default) !important;
+  border-color: var(--mn-border-default) !important;
   border-radius: var(--mn-radius-md) !important;
   box-shadow: var(--mn-shadow-md) !important;
-  color: var(--mn-text-primary) !important;
-  font-family: var(--mn-font-sans) !important;
+  color: var(--mn-text-primary);
 }
 
-body:not(.mn-no-addons) [class*="gargonem"] .header,
-body:not(.mn-no-addons) .priw8-window .header {
-  background: var(--mn-bg-elevated) !important;
-  border-bottom: 1px solid var(--mn-border-subtle) !important;
-  color: var(--mn-accent-text) !important;
-  font-weight: 600;
-}
+/* ==========================================================================
+   4. HARD SAFETY GUARDS (Never Corrupt Item Sprites, Canvases, RP Weather)
+   ========================================================================== */
 
-/* SAFETY GUARD: Never break Priw8 item overlay canvases or small icon layers */
 .priw8-item-overlay,
 .priw8-item-small-icon {
   background: transparent !important;
@@ -1852,128 +1634,29 @@ body:not(.mn-no-addons) .priw8-window .header {
   pointer-events: none;
 }
 
-/* ==========================================================================
-   3. MADDONZ (Barlag)
-   ========================================================================== */
-
-body:not(.mn-no-addons) [id*="maddonz"],
-body:not(.mn-no-addons) [class*="maddonz-window"],
-body:not(.mn-no-addons) [class*="maddonz-panel"],
-body:not(.mn-no-addons) [class*="maddonz-modal"] {
-  background: var(--mn-bg-base) !important;
-  background-image: none !important;
-  border: 1px solid var(--mn-border-default) !important;
-  border-radius: var(--mn-radius-md) !important;
-  box-shadow: var(--mn-shadow-md) !important;
-  color: var(--mn-text-primary) !important;
-  font-family: var(--mn-font-sans) !important;
-}
-
-body:not(.mn-no-addons) [class*="maddonz"] button,
-body:not(.mn-no-addons) [id*="maddonz"] button {
-  background: var(--mn-bg-surface) !important;
-  border: 1px solid var(--mn-border-default) !important;
-  border-radius: var(--mn-radius-xs) !important;
-  color: var(--mn-text-primary) !important;
-}
-
-body:not(.mn-no-addons) [class*="maddonz"] button:hover,
-body:not(.mn-no-addons) [id*="maddonz"] button:hover {
-  background: var(--mn-bg-hover) !important;
-  border-color: var(--mn-border-accent) !important;
-}
-
-/* ==========================================================================
-   4. NERTHUS GLOBAL ADDON & CHAT PLUS PLUS (KrisAphalon)
-   ========================================================================== */
-
-body:not(.mn-no-addons) [id*="nerthus"],
-body:not(.mn-no-addons) [class*="nerthus-panel"],
-body:not(.mn-no-addons) [class*="nerthus-window"],
-body:not(.mn-no-addons) .chat-plus-plus-window,
-body:not(.mn-no-addons) [class*="cpp-window"] {
-  background: var(--mn-bg-glass) !important;
-  border: 1px solid var(--mn-border-default) !important;
-  border-radius: var(--mn-radius-md) !important;
-  color: var(--mn-text-primary) !important;
-  font-family: var(--mn-font-sans) !important;
-}
-
-/* Preserve Nerthus RP weather/time overlays untouched */
 .nerthus-weather,
 .nerthus-night,
 #nerthus-weather-layer {
-  background: inherit;
   border: none !important;
+  box-shadow: none !important;
 }
 
-/* ==========================================================================
-   5. GSWIST0 / WEXURRO / ROKO / YUUKI / MARGOMETER / GENERIC NI ADDONS
-   ========================================================================== */
-
-body:not(.mn-no-addons) [class*="margoaddon"],
-body:not(.mn-no-addons) [class*="autoheal"],
-body:not(.mn-no-addons) [class*="margometer"],
-body:not(.mn-no-addons) [class*="quest-solution"],
-body:not(.mn-no-addons) [class*="roko-"],
-body:not(.mn-no-addons) [class*="yuuki-"] {
-  background: var(--mn-bg-elevated) !important;
-  border: 1px solid var(--mn-border-default) !important;
-  border-radius: var(--mn-radius-md) !important;
-  box-shadow: var(--mn-shadow-sm);
-  color: var(--mn-text-primary) !important;
-  font-family: var(--mn-font-sans) !important;
-}
-
-/* Universal Clean Bridge for any Addon injected into Margonem NI layers */
-body:not(.mn-no-addons) .alerts-layer > div[id]:not(.big-messages):not(.message-wrapper),
-body:not(.mn-no-addons) .windows-layer > .border-window[data-addon],
-body:not(.mn-no-addons) .game-window-positioner > div[class*="addon-window"] {
-  border-radius: var(--mn-radius-md);
-  font-family: var(--mn-font-sans);
-}
-
-/* Safety: Never clip or obscure canvases, icons, or map tiles inside any addon */
 canvas {
   image-rendering: pixelated;
 }
 
 /* ==========================================================================
-   MARGONEM NOCTURNE THEME — 06: LAYOUT ENHANCEMENTS & SI GRACEFUL FALLBACK
-   Tasteful polish: clearer hierarchy, subtle active focus, cleaner spacing,
-   and quick-settings drawer styles for the lean Tampermonkey loader
+   MARGONEM NOCTURNE v2 — 06: POLISH, QUICK-SETTINGS DRAWER & SI FALLBACK
    ========================================================================== */
 
-/* --- Elevated Focus Ring on Active Windows & Modals --- */
-.border-window {
-  transition: border-color var(--mn-ease), box-shadow var(--mn-ease);
+/* --- Subtle Top Amethyst Hairline on High-Priority Modals --- */
+.mAlert,
+.loot-window,
+.dialogue-window {
+  border-top-color: var(--mn-btn-pri-border) !important;
 }
 
-/* Subtle top accent hairline on high-priority interactive pop-ups */
-.mAlert::before,
-.loot-window::before,
-.dialogue-window::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 16px;
-  right: 16px;
-  height: 1px;
-  background: linear-gradient(90deg, transparent, var(--mn-accent), transparent);
-  pointer-events: none;
-}
-
-/* --- Tasteful HUD Highlight: Hero Bar & Map Info Alignment --- */
-.layer.interface-layer .positioner.top .hud-container {
-  padding: 4px 10px;
-  gap: 8px;
-}
-
-.layer.interface-layer .bottom-panel {
-  padding: 4px 8px;
-}
-
-/* Better readability for numbers on dark canvas overlays */
+/* Crisp item stack counts */
 .interface-layer .amount,
 .item .amount {
   font-family: var(--mn-font-mono);
@@ -1983,42 +1666,42 @@ canvas {
   text-shadow: 0 1px 2px #000, 0 0 3px #000;
 }
 
-/* --- Nocturne Theme Quick-Settings Drawer (Injected by Tampermonkey) --- */
+/* --- Nocturne v2 Quick-Settings Drawer (Restrained Dark Obsidian-Violet) --- */
 #mn-launcher-btn {
   position: fixed;
-  right: 12px;
-  bottom: 12px;
+  right: 10px;
+  bottom: 10px;
   z-index: 99998;
-  width: 32px;
-  height: 32px;
+  width: 30px;
+  height: 30px;
   border-radius: var(--mn-radius-sm);
-  background: var(--mn-bg-elevated);
-  border: 1px solid var(--mn-border-accent);
+  background-color: var(--mn-bg-elevated);
+  border: 1px solid var(--mn-btn-pri-border);
   color: var(--mn-accent-text);
   display: flex;
   align-items: center;
   justify-content: center;
   cursor: pointer;
   box-shadow: var(--mn-shadow-md);
-  opacity: 0.72;
-  transition: opacity var(--mn-ease), background-color var(--mn-ease), transform var(--mn-ease);
+  opacity: 0.78;
+  transition: opacity var(--mn-ease), background-color var(--mn-ease), border-color var(--mn-ease);
 }
 
 #mn-launcher-btn:hover {
   opacity: 1;
-  background: var(--mn-bg-hover);
-  transform: translateY(-1px);
+  background-color: var(--mn-btn-pri-bg);
+  border-color: var(--mn-accent-hover);
 }
 
 #mn-settings-panel {
   position: fixed;
-  right: 12px;
-  bottom: 52px;
+  right: 10px;
+  bottom: 48px;
   z-index: 99999;
-  width: 280px;
-  background: var(--mn-bg-elevated);
+  width: 288px;
+  background-color: var(--mn-bg-elevated);
   border: 1px solid var(--mn-border-accent);
-  border-radius: var(--mn-radius-lg);
+  border-radius: var(--mn-radius-md);
   box-shadow: var(--mn-shadow-lg);
   color: var(--mn-text-primary);
   font-family: var(--mn-font-sans);
@@ -2042,17 +1725,17 @@ canvas {
 
 #mn-settings-panel .mn-sp-title {
   font-size: 13px;
-  font-weight: 700;
-  color: var(--mn-accent-text);
-  letter-spacing: 0.01em;
+  font-weight: 600;
+  color: var(--mn-text-primary);
 }
 
 #mn-settings-panel .mn-sp-ver {
   font-family: var(--mn-font-mono);
   font-size: 10px;
-  color: var(--mn-text-muted);
-  background: var(--mn-bg-surface);
-  padding: 2px 6px;
+  color: var(--mn-accent-text);
+  background-color: var(--mn-btn-pri-bg);
+  border: 1px solid var(--mn-btn-pri-border);
+  padding: 1px 6px;
   border-radius: var(--mn-radius-pill);
 }
 
@@ -2062,6 +1745,7 @@ canvas {
   justify-content: space-between;
   padding: 6px 0;
   border-bottom: 1px solid var(--mn-border-subtle);
+  cursor: pointer;
 }
 
 #mn-settings-panel .mn-sp-row:last-of-type {
@@ -2087,8 +1771,8 @@ canvas {
 
 #mn-settings-panel .mn-pill {
   flex: 1;
-  background: var(--mn-bg-surface);
-  border: 1px solid var(--mn-border-default);
+  background-color: var(--mn-btn-bg);
+  border: 1px solid var(--mn-btn-border);
   border-radius: var(--mn-radius-xs);
   color: var(--mn-text-secondary);
   font-size: 11px;
@@ -2099,9 +1783,9 @@ canvas {
 }
 
 #mn-settings-panel .mn-pill.active {
-  background: var(--mn-accent-soft);
-  border-color: var(--mn-accent);
-  color: var(--mn-accent-text);
+  background-color: var(--mn-btn-pri-bg);
+  border-color: var(--mn-btn-pri-border);
+  color: var(--mn-text-primary);
   font-weight: 600;
 }
 
@@ -2110,7 +1794,7 @@ canvas {
   width: 32px;
   height: 18px;
   border-radius: var(--mn-radius-pill);
-  background: var(--mn-bg-deep);
+  background-color: var(--mn-bg-deep);
   border: 1px solid var(--mn-border-strong);
   position: relative;
   cursor: pointer;
@@ -2125,36 +1809,48 @@ canvas {
   width: 12px;
   height: 12px;
   border-radius: 50%;
-  background: var(--mn-text-muted);
+  background-color: var(--mn-text-muted);
   transition: transform var(--mn-ease), background-color var(--mn-ease);
 }
 
 #mn-settings-panel .mn-toggle:checked {
-  background: var(--mn-accent-soft);
-  border-color: var(--mn-accent);
+  background-color: var(--mn-btn-pri-bg);
+  border-color: var(--mn-btn-pri-border);
 }
 
 #mn-settings-panel .mn-toggle:checked::after {
   transform: translateX(14px);
-  background: var(--mn-accent-text);
+  background-color: var(--mn-accent-text);
 }
 
-#mn-settings-panel .mn-sp-foot {
+#mn-settings-panel .mn-sp-actions {
+  display: flex;
+  gap: 6px;
   margin-top: 10px;
   padding-top: 8px;
   border-top: 1px solid var(--mn-border-subtle);
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  font-size: 10.5px;
-  color: var(--mn-text-muted);
 }
 
-/* ==========================================================================
-   GRACEFUL SI (STARY INTERFEJS) FALLBACK
-   Keeps classic SI windows cohesive if the user ever logs in on SI
-   ========================================================================== */
+#mn-settings-panel .mn-sp-action-btn {
+  flex: 1;
+  background-color: var(--mn-btn-bg);
+  border: 1px solid var(--mn-btn-border);
+  border-radius: var(--mn-radius-xs);
+  color: var(--mn-text-secondary);
+  font-size: 11px;
+  font-weight: 500;
+  padding: 5px 6px;
+  cursor: pointer;
+  text-align: center;
+}
 
+#mn-settings-panel .mn-sp-action-btn:hover {
+  background-color: var(--mn-btn-hover);
+  border-color: var(--mn-border-accent);
+  color: var(--mn-text-primary);
+}
+
+/* --- Graceful SI (Stary Interfejs) Fallback --- */
 #panel,
 #chat,
 #dlgwin,

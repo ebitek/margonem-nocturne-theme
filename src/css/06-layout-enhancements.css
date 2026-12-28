@@ -1,39 +1,15 @@
 /* ==========================================================================
-   MARGONEM NOCTURNE THEME — 06: LAYOUT ENHANCEMENTS & SI GRACEFUL FALLBACK
-   Tasteful polish: clearer hierarchy, subtle active focus, cleaner spacing,
-   and quick-settings drawer styles for the lean Tampermonkey loader
+   MARGONEM NOCTURNE v2 — 06: POLISH, QUICK-SETTINGS DRAWER & SI FALLBACK
    ========================================================================== */
 
-/* --- Elevated Focus Ring on Active Windows & Modals --- */
-.border-window {
-  transition: border-color var(--mn-ease), box-shadow var(--mn-ease);
+/* --- Subtle Top Amethyst Hairline on High-Priority Modals --- */
+.mAlert,
+.loot-window,
+.dialogue-window {
+  border-top-color: var(--mn-btn-pri-border) !important;
 }
 
-/* Subtle top accent hairline on high-priority interactive pop-ups */
-.mAlert::before,
-.loot-window::before,
-.dialogue-window::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 16px;
-  right: 16px;
-  height: 1px;
-  background: linear-gradient(90deg, transparent, var(--mn-accent), transparent);
-  pointer-events: none;
-}
-
-/* --- Tasteful HUD Highlight: Hero Bar & Map Info Alignment --- */
-.layer.interface-layer .positioner.top .hud-container {
-  padding: 4px 10px;
-  gap: 8px;
-}
-
-.layer.interface-layer .bottom-panel {
-  padding: 4px 8px;
-}
-
-/* Better readability for numbers on dark canvas overlays */
+/* Crisp item stack counts */
 .interface-layer .amount,
 .item .amount {
   font-family: var(--mn-font-mono);
@@ -43,42 +19,42 @@
   text-shadow: 0 1px 2px #000, 0 0 3px #000;
 }
 
-/* --- Nocturne Theme Quick-Settings Drawer (Injected by Tampermonkey) --- */
+/* --- Nocturne v2 Quick-Settings Drawer (Restrained Dark Obsidian-Violet) --- */
 #mn-launcher-btn {
   position: fixed;
-  right: 12px;
-  bottom: 12px;
+  right: 10px;
+  bottom: 10px;
   z-index: 99998;
-  width: 32px;
-  height: 32px;
+  width: 30px;
+  height: 30px;
   border-radius: var(--mn-radius-sm);
-  background: var(--mn-bg-elevated);
-  border: 1px solid var(--mn-border-accent);
+  background-color: var(--mn-bg-elevated);
+  border: 1px solid var(--mn-btn-pri-border);
   color: var(--mn-accent-text);
   display: flex;
   align-items: center;
   justify-content: center;
   cursor: pointer;
   box-shadow: var(--mn-shadow-md);
-  opacity: 0.72;
-  transition: opacity var(--mn-ease), background-color var(--mn-ease), transform var(--mn-ease);
+  opacity: 0.78;
+  transition: opacity var(--mn-ease), background-color var(--mn-ease), border-color var(--mn-ease);
 }
 
 #mn-launcher-btn:hover {
   opacity: 1;
-  background: var(--mn-bg-hover);
-  transform: translateY(-1px);
+  background-color: var(--mn-btn-pri-bg);
+  border-color: var(--mn-accent-hover);
 }
 
 #mn-settings-panel {
   position: fixed;
-  right: 12px;
-  bottom: 52px;
+  right: 10px;
+  bottom: 48px;
   z-index: 99999;
-  width: 280px;
-  background: var(--mn-bg-elevated);
+  width: 288px;
+  background-color: var(--mn-bg-elevated);
   border: 1px solid var(--mn-border-accent);
-  border-radius: var(--mn-radius-lg);
+  border-radius: var(--mn-radius-md);
   box-shadow: var(--mn-shadow-lg);
   color: var(--mn-text-primary);
   font-family: var(--mn-font-sans);
@@ -102,17 +78,17 @@
 
 #mn-settings-panel .mn-sp-title {
   font-size: 13px;
-  font-weight: 700;
-  color: var(--mn-accent-text);
-  letter-spacing: 0.01em;
+  font-weight: 600;
+  color: var(--mn-text-primary);
 }
 
 #mn-settings-panel .mn-sp-ver {
   font-family: var(--mn-font-mono);
   font-size: 10px;
-  color: var(--mn-text-muted);
-  background: var(--mn-bg-surface);
-  padding: 2px 6px;
+  color: var(--mn-accent-text);
+  background-color: var(--mn-btn-pri-bg);
+  border: 1px solid var(--mn-btn-pri-border);
+  padding: 1px 6px;
   border-radius: var(--mn-radius-pill);
 }
 
@@ -122,6 +98,7 @@
   justify-content: space-between;
   padding: 6px 0;
   border-bottom: 1px solid var(--mn-border-subtle);
+  cursor: pointer;
 }
 
 #mn-settings-panel .mn-sp-row:last-of-type {
@@ -147,8 +124,8 @@
 
 #mn-settings-panel .mn-pill {
   flex: 1;
-  background: var(--mn-bg-surface);
-  border: 1px solid var(--mn-border-default);
+  background-color: var(--mn-btn-bg);
+  border: 1px solid var(--mn-btn-border);
   border-radius: var(--mn-radius-xs);
   color: var(--mn-text-secondary);
   font-size: 11px;
@@ -159,9 +136,9 @@
 }
 
 #mn-settings-panel .mn-pill.active {
-  background: var(--mn-accent-soft);
-  border-color: var(--mn-accent);
-  color: var(--mn-accent-text);
+  background-color: var(--mn-btn-pri-bg);
+  border-color: var(--mn-btn-pri-border);
+  color: var(--mn-text-primary);
   font-weight: 600;
 }
 
@@ -170,7 +147,7 @@
   width: 32px;
   height: 18px;
   border-radius: var(--mn-radius-pill);
-  background: var(--mn-bg-deep);
+  background-color: var(--mn-bg-deep);
   border: 1px solid var(--mn-border-strong);
   position: relative;
   cursor: pointer;
@@ -185,36 +162,48 @@
   width: 12px;
   height: 12px;
   border-radius: 50%;
-  background: var(--mn-text-muted);
+  background-color: var(--mn-text-muted);
   transition: transform var(--mn-ease), background-color var(--mn-ease);
 }
 
 #mn-settings-panel .mn-toggle:checked {
-  background: var(--mn-accent-soft);
-  border-color: var(--mn-accent);
+  background-color: var(--mn-btn-pri-bg);
+  border-color: var(--mn-btn-pri-border);
 }
 
 #mn-settings-panel .mn-toggle:checked::after {
   transform: translateX(14px);
-  background: var(--mn-accent-text);
+  background-color: var(--mn-accent-text);
 }
 
-#mn-settings-panel .mn-sp-foot {
+#mn-settings-panel .mn-sp-actions {
+  display: flex;
+  gap: 6px;
   margin-top: 10px;
   padding-top: 8px;
   border-top: 1px solid var(--mn-border-subtle);
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  font-size: 10.5px;
-  color: var(--mn-text-muted);
 }
 
-/* ==========================================================================
-   GRACEFUL SI (STARY INTERFEJS) FALLBACK
-   Keeps classic SI windows cohesive if the user ever logs in on SI
-   ========================================================================== */
+#mn-settings-panel .mn-sp-action-btn {
+  flex: 1;
+  background-color: var(--mn-btn-bg);
+  border: 1px solid var(--mn-btn-border);
+  border-radius: var(--mn-radius-xs);
+  color: var(--mn-text-secondary);
+  font-size: 11px;
+  font-weight: 500;
+  padding: 5px 6px;
+  cursor: pointer;
+  text-align: center;
+}
 
+#mn-settings-panel .mn-sp-action-btn:hover {
+  background-color: var(--mn-btn-hover);
+  border-color: var(--mn-border-accent);
+  color: var(--mn-text-primary);
+}
+
+/* --- Graceful SI (Stary Interfejs) Fallback --- */
 #panel,
 #chat,
 #dlgwin,

@@ -1,6 +1,6 @@
 {
   "name": "margonem-nocturne-theme",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "description": "Clean, lightweight Muted Dark Violet theme for Margonem.pl (NI + all pop-ups + popular addons compatibility) delivered via GitHub & Tampermonkey.",
   "scripts": {
     "build": "node scripts/build.js"
