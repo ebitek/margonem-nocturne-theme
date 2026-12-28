@@ -1,14 +1,14 @@
 // ==UserScript==
 // @name         Margonem Nocturne — Dark Violet Clean Theme
 // @namespace    https://github.com/ebitek/margonem-nocturne-theme
-// @version      4.2.0
+// @version      4.2.1
 // @description  Cozy Twilight Dark Violet do Margonem.pl — ciepły aksamitny fiolet ze złotymi detalami, 0 PNG, 0 blur, 100% belek i 40+ pop-upów NI + Lootlog, Yuuki Pack, NI Essentials, Maddonz, Gargonem, Nerthus.
 // @author       ebitek / Nocturne Theme
 // @match        https://*.margonem.pl/*
 // @match        https://margonem.pl/*
 // @exclude      https://forum.margonem.pl/*
 // @icon         https://www.google.com/s2/favicons?sz=64&domain=margonem.pl
-// @resource     nocturneCSS https://raw.githubusercontent.com/ebitek/margonem-nocturne-theme/main/dist/nocturne.min.css
+// @resource     nocturneCSS https://raw.githubusercontent.com/ebitek/margonem-nocturne-theme/main/dist/nocturne.min.css?v=4.2.1
 // @updateURL    https://raw.githubusercontent.com/ebitek/margonem-nocturne-theme/main/nocturne.user.js
 // @downloadURL  https://raw.githubusercontent.com/ebitek/margonem-nocturne-theme/main/nocturne.user.js
 // @grant        GM_getResourceText
@@ -19,7 +19,7 @@
 (function () {
   'use strict';
 
-  const VERSION = '4.2.0';
+  const VERSION = '4.2.1';
   const STORAGE_KEY = 'mn_nocturne_cfg_v4';
   const RAW_CSS_URL =
     'https://raw.githubusercontent.com/ebitek/margonem-nocturne-theme/main/dist/nocturne.min.css';
@@ -98,10 +98,10 @@
       const cached = GM_getResourceText('nocturneCSS');
       if (cached && cached.length > 200) {
         mountStyle(cached);
-        return;
+        if (cached.includes('v' + VERSION)) return;
       }
     }
-    fetch(RAW_CSS_URL + '?t=' + Date.now())
+    fetch(RAW_CSS_URL + '?v=' + VERSION + '&t=' + Date.now(), { cache: 'no-store' })
       .then((r) => (r.ok ? r.text() : ''))
       .then((css) => {
         if (css) mountStyle(css);
