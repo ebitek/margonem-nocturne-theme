@@ -1,399 +1,482 @@
 /* ==========================================================================
-   MARGONEM NOCTURNE v2 — 02: CORE WINDOWS, KONFIGURACJA, BUTTONS & CONTROLS
-   Completely eliminates native brown/wood frames, gothic spikes, toxic-green
-   checkboxes, and loud pastel-purple buttons across ALL .border-window UI!
+   MARGONEM NOCTURNE v3.0 — 02: WINDOW CHROME, INTERFACE-ELEMENT-* & CONTROLS
+   Kills 100% of native NI brown wood, parchment, gothic spikes, neon-green
+   checkboxes, and loud buttons across EVERY current & future NI window!
    ========================================================================== */
 
-/* --- Universal Margonem NI Window Frame (.border-window) --- */
-.border-window,
-.windows-layer .border-window,
-.layer .border-window,
-.window-content-wrapper {
+/* ==========================================================================
+   1. OPAQUE & TRANSPARENT .border-window / .c-window FRAMES
+   ========================================================================== */
+
+html.mn-enabled .border-window:not(.transparent):not(.tip-window),
+html.mn-enabled .c-window:not(.transparent).border-window {
   background-color: var(--mn-bg-base) !important;
   background-image: none !important;
-  border: 1px solid var(--mn-border-default) !important;
   border-image: none !important;
+  border: 1px solid var(--mn-border-default) !important;
   border-radius: var(--mn-radius-md) !important;
-  box-shadow: var(--mn-shadow-md) !important;
+  box-shadow: var(--mn-shadow-md), inset 0 1px 0 rgba(190, 175, 230, 0.08) !important;
   color: var(--mn-text-primary) !important;
 }
 
-/* Active / Focused Window subtle elevation */
-.border-window.active,
-.border-window.focused,
-.border-window:focus-within {
+html.mn-enabled .c-window.window-on-peak:not(.transparent),
+html.mn-enabled .border-window.window-on-peak:not(.transparent) {
   border-color: var(--mn-border-accent) !important;
-  box-shadow: var(--mn-shadow-lg) !important;
+  box-shadow: var(--mn-shadow-lg), inset 0 1px 0 rgba(205, 190, 245, 0.12) !important;
 }
 
-/* Nuke ALL brown/wood/gothic PNG border layers & corner spikes */
-.border-window .border-image,
-.border-window .background,
-.border-window .window-background,
-.border-window .window-decor,
-.border-window .left-decor,
-.border-window .right-decor,
-.border-window .top-decor,
-.border-window .bottom-decor,
-.border-window .corner-decor,
-.border-window .close-button-corner-decor,
-.border-window .header-label-positioner .header-label .left-decor,
-.border-window .header-label-positioner .header-label .right-decor {
+html.mn-enabled .border-window:not(.transparent) > .content,
+html.mn-enabled .c-window:not(.transparent) > .content,
+html.mn-enabled .border-window:not(.transparent) .inner-content {
+  background-color: var(--mn-bg-base) !important;
   background-image: none !important;
   border-image: none !important;
+  color: var(--mn-text-primary);
 }
 
-.border-window .close-button-corner-decor,
-.border-window .corner-decor,
-.border-window .window-decor {
+/* Transparent Floating Windows (Minimap, Quest Tracker, Watch, Relog) */
+html.mn-enabled .border-window.transparent .border-image {
+  background-color: var(--mn-bg-glass) !important;
+  background-image: none !important;
+  border-image: none !important;
+  border: 1px solid var(--mn-border-default) !important;
+  border-radius: var(--mn-radius-md) !important;
+  box-shadow: var(--mn-shadow-sm) !important;
+}
+
+/* Strip Gothic Corner Spikes, Wooden Header Caps & Frame Overlays */
+html.mn-enabled .border-window .header-label-positioner .header-label .left-decor,
+html.mn-enabled .border-window .header-label-positioner .header-label .right-decor,
+html.mn-enabled .border-window .close-button-corner-decor,
+html.mn-enabled .border-window:not(.transparent) .border-image,
+html.mn-enabled .border-window .window-decor,
+html.mn-enabled .border-window .corner-decor {
+  background-image: none !important;
   background-color: transparent !important;
-  border: none !important;
+  border-image: none !important;
   box-shadow: none !important;
 }
 
-/* --- Window Header Bar (Clean 28px Elevated Obsidian-Violet) --- */
-.border-window .header-label-positioner,
-.border-window .window-header {
-  background-color: var(--mn-bg-elevated) !important;
-  background-image: none !important;
-  border-image: none !important;
-  border-bottom: 1px solid var(--mn-border-subtle) !important;
-  border-radius: var(--mn-radius-md) var(--mn-radius-md) 0 0 !important;
+/* Clean Window Header Plaque (No transform:scale blur, crisp 4-stop gradient!) */
+html.mn-enabled .border-window .header-label-positioner {
+  z-index: 3;
 }
 
-.border-window .header-label,
-.border-window .header-label .text,
-.border-window .window-title {
-  background-color: transparent !important;
-  background-image: none !important;
-  border: none !important;
+html.mn-enabled .border-window:not(.transparent) .header-label-positioner .header-label,
+html.mn-enabled .interface-element-border-window-header-middle {
+  background-color: var(--mn-bg-elevated) !important;
+  background-image: linear-gradient(180deg, #241f36 0%, #191526 100%) !important;
+  border-image: none !important;
+  border: 1px solid var(--mn-border-default) !important;
+  border-radius: var(--mn-radius-sm) !important;
+  box-shadow: 0 2px 8px rgba(4, 2, 10, 0.45), inset 0 1px 0 rgba(205, 190, 245, 0.10) !important;
+}
+
+html.mn-enabled .border-window .header-label-positioner .header-label .text,
+html.mn-enabled .border-window.transparent .header-label .text {
   color: var(--mn-text-primary) !important;
-  font-size: 12px !important;
   font-weight: 600 !important;
   letter-spacing: 0.02em;
-  text-shadow: none !important;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.75) !important;
 }
 
-/* --- Clean Close Button (No Gothic Spikes) --- */
-.border-window .close-decor,
-.border-window .close-but,
-.border-window .close-button,
-.border-window .window-close-but {
-  background-color: transparent !important;
+/* Clean Close Button (X) & Header Utility Buttons */
+html.mn-enabled .border-window .close-button-corner-decor .close-button,
+html.mn-enabled .border-window .close-button {
+  background-color: var(--mn-bg-surface) !important;
   background-image: none !important;
-  border: 1px solid transparent !important;
+  border: 1px solid var(--mn-border-default) !important;
   border-radius: var(--mn-radius-xs) !important;
-  cursor: pointer;
+  color: var(--mn-text-secondary) !important;
   transition: background-color var(--mn-ease), border-color var(--mn-ease);
 }
 
-.border-window .close-decor:hover,
-.border-window .close-but:hover,
-.border-window .close-button:hover,
-.border-window .window-close-but:hover {
+html.mn-enabled .border-window .close-button::after {
+  content: "×";
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1;
+  color: var(--mn-text-secondary);
+}
+
+html.mn-enabled .border-window .close-button:hover {
   background-color: var(--mn-danger-bg) !important;
   border-color: var(--mn-danger-border) !important;
 }
 
-/* --- Window Content Body (Paint-Only: Never Break Internal NI Flex/Scroll Math) --- */
-.border-window .content,
-.border-window .inner-content,
-.border-window .window-content,
-.border-window .window-body,
-.border-window .scroll-pane {
-  background-color: var(--mn-bg-base) !important;
-  background-image: none !important;
-  border-image: none !important;
-  color: var(--mn-text-primary);
+html.mn-enabled .border-window .close-button:hover::after {
+  color: #f4d0dc;
 }
 
-/* --- Tagged Native Brown/Wood Sub-Elements (Detected Automatically by v2 Engine) --- */
-[data-mn-ni="wood-panel"] {
+/* ==========================================================================
+   2. ALL NATIVE interface-element-* WOOD / BROWN / PARCHMENT PRIMITIVES
+   (This single block eliminates 95% of native brown wood across ALL 40+ pop-ups!)
+   ========================================================================== */
+
+html.mn-enabled .interface-element-middle-1-background,
+html.mn-enabled .interface-element-middle-1-background-stretch,
+html.mn-enabled .interface-element-middle-2-background,
+html.mn-enabled .interface-element-middle-2-background-stretch,
+html.mn-enabled .interface-element-middle-3-background,
+html.mn-enabled .interface-element-middle-3-background-stretch,
+html.mn-enabled .interface-element-middle-4-background,
+html.mn-enabled .interface-element-wood-box-background,
+html.mn-enabled .interface-element-border-window-frame,
+html.mn-enabled .interface-element-background-color-1,
+html.mn-enabled .interface-element-background-color-3,
+html.mn-enabled .interface-element-one-black-tile,
+html.mn-enabled .interface-element-one-gray-tile {
   background-color: var(--mn-bg-base) !important;
   background-image: none !important;
   border-image: none !important;
   border-color: var(--mn-border-subtle) !important;
 }
 
-[data-mn-ni="wood-header"] {
+html.mn-enabled .interface-element-middle-2-background,
+html.mn-enabled .interface-element-middle-2-background-stretch,
+html.mn-enabled .interface-element-middle-3-background,
+html.mn-enabled .interface-element-middle-3-background-stretch {
   background-color: var(--mn-bg-elevated) !important;
-  background-image: none !important;
-  border-image: none !important;
-  border-color: var(--mn-border-default) !important;
-  color: var(--mn-accent-text) !important;
 }
 
-[data-mn-ni="wood-row"] {
-  background-color: var(--mn-bg-elevated) !important;
-  background-image: none !important;
-  border-color: var(--mn-border-subtle) !important;
-  border-radius: var(--mn-radius-xs) !important;
-}
-
-[data-mn-ni="wood-row"]:hover {
+/* Section Headers, Quest Bars & Wooden Table Headers (Nieznajomi, Klan, Grupa...) */
+html.mn-enabled .interface-element-header-1-background,
+html.mn-enabled .interface-element-header-1-background-stretch,
+html.mn-enabled .interface-element-header-2-background,
+html.mn-enabled .interface-element-header-2-background-stretch,
+html.mn-enabled .interface-element-header-3,
+html.mn-enabled .interface-element-header-3-background,
+html.mn-enabled .interface-element-table-header-1-background,
+html.mn-enabled .interface-element-table-header-3-background,
+html.mn-enabled .interface-element-table-3 .table-header-tr td,
+html.mn-enabled .opt-header,
+html.mn-enabled .c-window table.table-header,
+html.mn-enabled .c-window .table-header-wrapper,
+html.mn-enabled .c-window td.table-header,
+html.mn-enabled .c-window th.table-header,
+html.mn-enabled .c-window div.table-header {
   background-color: var(--mn-bg-surface) !important;
+  background-image: linear-gradient(180deg, #252038 0%, #1c182b 100%) !important;
+  border-image: none !important;
+  border-color: var(--mn-border-subtle) !important;
+  color: var(--mn-accent-text) !important;
+  text-shadow: none !important;
 }
 
-[data-mn-ni="wood-footer"] {
+html.mn-enabled .c-window [class*="table-header-1"]::before,
+html.mn-enabled .c-window [class*="table-header-1"]::after,
+html.mn-enabled .c-window .table-header::before,
+html.mn-enabled .c-window .table-header::after {
+  background-image: none !important;
+  background-color: transparent !important;
+}
+
+/* Wooden Footers / Bottom Bars inside Windows (e.g. Konfiguracja bottom wood bar) */
+html.mn-enabled .interface-element-bottom-bar-background,
+html.mn-enabled .interface-element-bottom-bar-background-stretch,
+html.mn-enabled .c-window__bottom-bar,
+html.mn-enabled .border-window :is(.bottom-bar, .bottom-wrapper, .bottom-part, .bottom-row-panel, .bottom-change-outfit-panel, .premium-bottom-panel, .console-bottom-panel-wrapper, .bottom-mail-panel, .bottom-friend-panel, .bottom-panel-graphics) {
   background-color: var(--mn-bg-elevated) !important;
   background-image: none !important;
+  border-image: none !important;
   border-top: 1px solid var(--mn-border-subtle) !important;
 }
 
-/* --- Tabs / Cards Header (e.g. Konfiguracja: Ustawienia Gry | Sterowanie) --- */
-.border-window .cards-header-wrapper,
-.border-window .cards-header,
-.border-window .tabs-header,
-.border-window .tabs-nav,
-.border-window .tab-bar {
+/* Wooden Beams & Horizontal Dividers */
+html.mn-enabled .interface-element-line-1-background {
+  background-color: var(--mn-border-subtle) !important;
+  background-image: none !important;
+  border-image: none !important;
+}
+
+html.mn-enabled .interface-element-vertical-wood,
+html.mn-enabled .divide-wood {
+  background-color: var(--mn-border-subtle) !important;
+  background-image: none !important;
+  border-image: none !important;
+}
+
+html.mn-enabled .interface-element-green-box-background,
+html.mn-enabled .interface-element-green-box-background-stretch,
+html.mn-enabled .border-window:not(.transparent) .info-box {
+  background-color: var(--mn-bg-elevated) !important;
+  background-image: none !important;
+  border-image: none !important;
+  border: 1px solid var(--mn-border-default) !important;
+  border-radius: var(--mn-radius-xs) !important;
+}
+
+/* ==========================================================================
+   3. TABS & CARDS (.tabs-nav, .cards-header, .interface-element-card-*)
+   ========================================================================== */
+
+html.mn-enabled .tabs-nav::before,
+html.mn-enabled .cards-header-wrapper .header-background-graphic {
   background-color: var(--mn-bg-deep) !important;
   background-image: none !important;
+  border-image: none !important;
   border-bottom: 1px solid var(--mn-border-subtle) !important;
 }
 
-.border-window .cards-header .card,
-.border-window .tabs-header .tab,
-.border-window .tabs-nav .card,
-.border-window .tab-item {
-  background-color: transparent !important;
-  background-image: none !important;
-  border: 1px solid transparent !important;
-  border-bottom: 2px solid transparent !important;
-  color: var(--mn-text-secondary) !important;
-  font-size: 12px;
-  font-weight: 500;
-  text-shadow: none !important;
-  transition: color var(--mn-ease), background-color var(--mn-ease), border-color var(--mn-ease);
-}
-
-.border-window .cards-header .card:hover,
-.border-window .tabs-header .tab:hover,
-.border-window .tabs-nav .card:hover {
+html.mn-enabled .interface-element-card-background,
+html.mn-enabled .interface-element-card-background-stretch,
+html.mn-enabled .tabs-nav .card,
+html.mn-enabled .cards-header .card,
+html.mn-enabled .border-window .card {
   background-color: var(--mn-bg-elevated) !important;
-  color: var(--mn-text-primary) !important;
-}
-
-.border-window .cards-header .card.active,
-.border-window .tabs-header .tab.active,
-.border-window .tabs-nav .card.active,
-.border-window .tab-item.active {
-  background-color: var(--mn-bg-surface) !important;
-  color: var(--mn-text-primary) !important;
-  border-bottom-color: var(--mn-accent-hover) !important;
-  font-weight: 600;
-}
-
-/* --- Buttons (RESTRAINED DARK SLATE-VIOLET — NEVER PLASTIC PASTEL!) --- */
-.button,
-button.margo-btn,
-.border-window .button,
-.border-window button,
-.mAlert .button {
-  background-color: var(--mn-btn-bg) !important;
   background-image: none !important;
   border-image: none !important;
-  border: 1px solid var(--mn-btn-border) !important;
-  border-radius: var(--mn-radius-sm) !important;
-  color: var(--mn-text-primary) !important;
-  font-family: var(--mn-font-sans) !important;
-  font-weight: 500;
+  border-color: transparent !important;
+  color: var(--mn-text-secondary) !important;
   text-shadow: none !important;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04) !important;
-  cursor: pointer;
-  transition: background-color var(--mn-ease), border-color var(--mn-ease), color var(--mn-ease);
 }
 
-.button:hover,
-.border-window .button:hover,
-.border-window button:hover {
-  background-color: var(--mn-btn-hover) !important;
-  border-color: var(--mn-border-accent) !important;
-}
-
-.button:active,
-.border-window button:active {
-  background-color: var(--mn-bg-active) !important;
-}
-
-.button.disabled,
-.button.black,
-.border-window button:disabled {
-  background-color: rgba(21, 18, 32, 0.72) !important;
-  border-color: var(--mn-border-subtle) !important;
-  color: var(--mn-text-disabled) !important;
-  cursor: not-allowed;
-  opacity: 0.7;
-}
-
-/* Primary / Confirm / Violet (STARY INTERFEJS, Rozwiń, Napraw listę, OK)
-   Dignified dark amethyst-slate — zero neon, zero plastic bright lilac! */
-.button.green,
-.button.primary,
-.button.small.green,
-.button.violet,
-.button.purple {
-  background-color: var(--mn-btn-pri-bg) !important;
-  background-image: none !important;
-  border: 1px solid var(--mn-btn-pri-border) !important;
-  color: var(--mn-text-primary) !important;
-  font-weight: 600;
-}
-
-.button.green:hover,
-.button.primary:hover,
-.button.violet:hover,
-.button.purple:hover {
-  background-color: var(--mn-btn-pri-hover) !important;
-  border-color: var(--mn-accent-hover) !important;
-  color: #ffffff !important;
-}
-
-/* Danger / Red Action (Delete, Flee, Decline, Cancel) — Muted Wine-Burgundy */
-.button.red,
-.button.danger {
-  background-color: var(--mn-danger-bg) !important;
-  background-image: none !important;
-  border: 1px solid var(--mn-danger-border) !important;
-  color: #f0ccd8 !important;
-}
-
-.button.red:hover,
-.button.danger:hover {
-  background-color: #4a2335 !important;
-  border-color: #964765 !important;
-}
-
-/* Info / Blue Action */
-.button.blue {
-  background-color: #1f2b3d !important;
-  border: 1px solid #3f5d85 !important;
-  color: #cddff5 !important;
-}
-
-.button.blue:hover {
-  background-color: #283850 !important;
-}
-
-/* Strip inner button sprite wrappers in NI */
-.button .background,
-.button .label-wrapper,
-.button .click-area {
+html.mn-enabled .tabs-nav .card .bck,
+html.mn-enabled .tabs-nav .card .bck-wrapper {
   background: transparent !important;
   background-image: none !important;
 }
 
-.button .label {
+html.mn-enabled .tabs-nav .card:hover,
+html.mn-enabled .cards-header .card:hover,
+html.mn-enabled .border-window .card:hover {
+  background-color: var(--mn-bg-surface) !important;
+  color: var(--mn-text-primary) !important;
+}
+
+html.mn-enabled .interface-element-active-card-background,
+html.mn-enabled .interface-element-active-card-background-stretch,
+html.mn-enabled .interface-element-active-card-border-image,
+html.mn-enabled .tabs-nav .card.active,
+html.mn-enabled .cards-header .card.active,
+html.mn-enabled .border-window .card.active {
+  background-color: var(--mn-btn-pri-bot) !important;
+  background-image: none !important;
+  border-image: none !important;
+  border-color: transparent !important;
+  border-bottom: 2px solid var(--mn-accent-hover) !important;
+  color: var(--mn-text-primary) !important;
+  font-weight: 600 !important;
+}
+
+/* ==========================================================================
+   4. BUTTONS (Dignified Slate-Violet — Zero Plastic Bright Pastel!)
+   ========================================================================== */
+
+html.mn-enabled :is(.button, .auction-but) {
+  background-color: var(--mn-btn-bot) !important;
+  background-image: linear-gradient(180deg, var(--mn-btn-top) 0%, var(--mn-btn-bot) 100%) !important;
+  border-image: none !important;
+  border: 1px solid var(--mn-btn-border) !important;
+  border-radius: var(--mn-radius-sm) !important;
+  color: var(--mn-text-primary) !important;
+  text-shadow: none !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05) !important;
+}
+
+html.mn-enabled :is(.button, .auction-but)::before,
+html.mn-enabled .button .background,
+html.mn-enabled .button .label-wrapper,
+html.mn-enabled .button .click-area {
+  background: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+}
+
+html.mn-enabled :is(.button, .auction-but):hover:not(.disabled):not(.disable) {
+  background-image: linear-gradient(180deg, var(--mn-btn-hover-top) 0%, var(--mn-btn-hover-bot) 100%) !important;
+  border-color: var(--mn-border-accent) !important;
+}
+
+html.mn-enabled .button:is(.green, .purple, .violet, .primary):not(.background-gold):not(.background-draconite) {
+  background-image: linear-gradient(180deg, var(--mn-btn-pri-top) 0%, var(--mn-btn-pri-bot) 100%) !important;
+  border-color: var(--mn-btn-pri-border) !important;
+  color: var(--mn-text-primary) !important;
+}
+
+html.mn-enabled .button:is(.green, .purple, .violet, .primary):not(.background-gold):not(.background-draconite):hover {
+  background-color: var(--mn-btn-pri-hover) !important;
+  background-image: none !important;
+  border-color: var(--mn-accent-hover) !important;
+  color: #ffffff !important;
+}
+
+html.mn-enabled .button:is(.red, .danger) {
+  background-color: var(--mn-danger-bg) !important;
+  background-image: none !important;
+  border-color: var(--mn-danger-border) !important;
+  color: #f0ccd8 !important;
+}
+
+html.mn-enabled .button:is(.red, .danger):hover {
+  background-color: #4a2335 !important;
+  border-color: #964765 !important;
+}
+
+html.mn-enabled .button:is(.blue) {
+  background-color: #1f2b3d !important;
+  background-image: none !important;
+  border-color: #3f5d85 !important;
+  color: #cddff5 !important;
+}
+
+html.mn-enabled .button:is(.disabled, .disable, .inactive, .black) {
+  background-color: rgba(20, 17, 30, 0.72) !important;
+  background-image: none !important;
+  border-color: var(--mn-border-subtle) !important;
+  color: var(--mn-text-disabled) !important;
+  opacity: 0.72;
+}
+
+html.mn-enabled .button .label {
   color: inherit !important;
   text-shadow: none !important;
 }
 
-/* --- Inputs, Textareas, Selects & Checkboxes --- */
-.border-window input[type="text"],
-.border-window input[type="number"],
-.border-window input[type="password"],
-.border-window input[type="search"],
-.border-window textarea,
-.border-window select,
-.input-wrapper input,
-.magic-input,
-.mAlert input {
+/* ==========================================================================
+   5. INPUTS, CHECKBOXES, RADIOS, SLIDERS, DROPDOWNS, DIVIDED LISTS & TABLES
+   ========================================================================== */
+
+html.mn-enabled .ni-input input.default,
+html.mn-enabled .ni-input textarea.default,
+html.mn-enabled .border-window input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="color"]),
+html.mn-enabled .border-window textarea,
+html.mn-enabled .border-window select,
+html.mn-enabled .magic-input {
+  background-color: var(--mn-bg-deep) !important;
+  background-image: none !important;
+  border-image: none !important;
+  border: 1px solid var(--mn-border-default) !important;
+  border-radius: var(--mn-radius-xs) !important;
+  color: var(--mn-text-primary) !important;
+  outline: none !important;
+}
+
+html.mn-enabled .ni-input input.default:focus,
+html.mn-enabled .border-window input:focus,
+html.mn-enabled .border-window textarea:focus,
+html.mn-enabled .border-window select:focus {
+  border-color: var(--mn-accent-hover) !important;
+}
+
+/* Native Checkboxes (Konfiguracja & all NI pop-ups — kills neon green!) */
+html.mn-enabled .c-checkbox__label::before,
+html.mn-enabled .checkbox-custom [type="checkbox"] + label::before,
+html.mn-enabled .radio-custom [type="radio"] + label::before {
+  background-color: var(--mn-bg-deep) !important;
+  background-image: none !important;
+  border: 1px solid var(--mn-border-strong) !important;
+  border-radius: 4px !important;
+}
+
+html.mn-enabled .radio-custom [type="radio"] + label::before {
+  border-radius: 50% !important;
+}
+
+html.mn-enabled .c-checkbox input:checked + .c-checkbox__label::before,
+html.mn-enabled .checkbox-custom [type="checkbox"]:checked + label::before,
+html.mn-enabled .checkbox.active,
+html.mn-enabled .check-box.active {
+  background-color: var(--mn-accent) !important;
+  border-color: var(--mn-accent-hover) !important;
+}
+
+/* Tone down any sprite-based legacy checkmark icons without hiding the tick */
+html.mn-enabled .c-checkbox__label::after,
+html.mn-enabled .checkbox-custom [type="checkbox"] + label::after {
+  filter: hue-rotate(138deg) saturate(0.65) brightness(1.05);
+}
+
+/* Sliders */
+html.mn-enabled .c-slider__input {
+  accent-color: var(--mn-accent-hover);
+  background: var(--mn-bg-deep) !important;
+  border: 1px solid var(--mn-border-default) !important;
+  border-radius: var(--mn-radius-pill);
+}
+
+/* Dropdowns & Autocomplete */
+html.mn-enabled .dropdown-menu,
+html.mn-enabled .drop-down-menu,
+html.mn-enabled .drop-down-menu-section .type-header {
   background-color: var(--mn-bg-deep) !important;
   background-image: none !important;
   border: 1px solid var(--mn-border-default) !important;
   border-radius: var(--mn-radius-xs) !important;
   color: var(--mn-text-primary) !important;
-  font-family: var(--mn-font-sans) !important;
-  outline: none !important;
-  transition: border-color var(--mn-ease), box-shadow var(--mn-ease);
 }
 
-.border-window input:focus,
-.border-window textarea:focus,
-.border-window select:focus,
-.magic-input:focus,
-.mAlert input:focus {
-  border-color: var(--mn-accent-hover) !important;
-  box-shadow: 0 0 0 2px var(--mn-accent-soft) !important;
-}
-
-.border-window input::placeholder,
-.border-window textarea::placeholder,
-.magic-input::placeholder {
-  color: var(--mn-text-muted) !important;
-}
-
-/* Native NI Checkboxes (.c-checkbox, .one-checkbox, .margo-checkbox):
-   Convert toxic neon-green sprite checkmarks into calm muted amethyst! */
-.c-checkbox,
-.one-checkbox .checkbox,
-.margo-checkbox .checkbox {
-  filter: hue-rotate(140deg) saturate(0.62) brightness(0.95) !important;
-  border-radius: 4px !important;
-}
-
-input[type="checkbox"],
-input[type="radio"],
-input[type="range"] {
-  accent-color: var(--mn-accent-hover);
-}
-
-/* --- Tables & Lists inside Native Windows --- */
-.border-window table {
-  border-collapse: separate;
-  border-spacing: 0;
-}
-
-.border-window table th,
-.border-window .table-header,
-.border-window .list-header {
+html.mn-enabled .dropdown-menu .menu-wrapper .wrapper .bck-wrapper,
+html.mn-enabled .myAutoComplete,
+html.mn-enabled .drop-down-menu .menu-wrapper {
   background-color: var(--mn-bg-elevated) !important;
   background-image: none !important;
+  border: 1px solid var(--mn-border-strong) !important;
+  border-radius: var(--mn-radius-sm) !important;
+  box-shadow: var(--mn-shadow-lg) !important;
+}
+
+html.mn-enabled .dropdown-menu .option:hover,
+html.mn-enabled .drop-down-menu-item:hover,
+html.mn-enabled .drop-down-menu-item.selected {
+  background-color: var(--mn-accent-soft) !important;
+  color: var(--mn-text-primary) !important;
+}
+
+/* Divided Lists (Konfiguracja Sidebar, Crafting, Addons) */
+html.mn-enabled .one-item-on-divide-list,
+html.mn-enabled .divide-list-group {
+  background-color: transparent !important;
+  border-bottom: 1px solid var(--mn-border-subtle) !important;
   color: var(--mn-text-secondary) !important;
-  font-size: 11px;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
+}
+
+html.mn-enabled .one-item-on-divide-list:hover {
+  background-color: var(--mn-accent-softer) !important;
+  color: var(--mn-text-primary) !important;
+}
+
+html.mn-enabled .one-item-on-divide-list.active {
+  background-color: var(--mn-accent-soft) !important;
+  border-left: 2px solid var(--mn-accent-hover) !important;
+  color: var(--mn-text-primary) !important;
+}
+
+/* Data Tables (.c-table & .table-content) */
+html.mn-enabled .c-table table th,
+html.mn-enabled .c-window table.table-content th {
+  background-color: var(--mn-bg-surface) !important;
+  background-image: none !important;
+  color: var(--mn-accent-text) !important;
   border-bottom: 1px solid var(--mn-border-default) !important;
 }
 
-.border-window table td,
-.border-window .table-row,
-.border-window .list-row {
+html.mn-enabled .c-table table td,
+html.mn-enabled .c-window table.table-content td {
   border-bottom: 1px solid var(--mn-border-subtle) !important;
   color: var(--mn-text-primary);
 }
 
-.border-window table tr:hover td,
-.border-window .table-row:hover,
-.border-window .list-row:hover {
+html.mn-enabled .c-table tr:hover td,
+html.mn-enabled .c-window table.table-content tr:hover td {
   background-color: var(--mn-accent-softer) !important;
 }
 
-.border-window table tr.selected td,
-.border-window .list-row.active,
-.border-window .list-row.selected {
-  background-color: var(--mn-accent-soft) !important;
-}
-
-/* --- Dividers & Section Headers (Konfiguracja: Nieznajomi / Klan / Grupa) --- */
-.border-window hr,
-.border-window .divider,
-.border-window .separator {
-  border: none !important;
-  border-top: 1px solid var(--mn-border-subtle) !important;
-  background: transparent !important;
-}
-
-.border-window .section-header,
-.border-window .sub-header,
-.settings-window .section-header,
-.settings-window .header,
-.config-window .section-header {
-  background-color: var(--mn-bg-elevated) !important;
+/* Shared Progress Bars (excluding in-battle warrior HP bars) */
+html.mn-enabled :is(.interface-element-progress-bar-0, .interface-element-progress-bar-1):not(.one-warrior *),
+html.mn-enabled .progress-bar-wrapper .background {
+  background-color: var(--mn-bg-deep) !important;
   background-image: none !important;
-  color: var(--mn-accent-text) !important;
-  border: 1px solid var(--mn-border-subtle) !important;
-  border-radius: var(--mn-radius-xs);
-  font-weight: 600;
-  text-shadow: none !important;
+  border: 1px solid var(--mn-border-default) !important;
+  border-radius: var(--mn-radius-pill) !important;
+}
+
+html.mn-enabled :is(.interface-element-progress-bar-0, .interface-element-progress-bar-1):not(.one-warrior *) .inner {
+  background-image: linear-gradient(90deg, var(--mn-exp-start), var(--mn-exp-end)) !important;
+  border-radius: var(--mn-radius-pill);
 }

@@ -1,128 +1,130 @@
 /* ==========================================================================
-   MARGONEM NOCTURNE v2 — 00: DESIGN TOKENS & TYPOGRAPHY
-   Refined Muted Obsidian-Violet • Zero Neon • Zero Plastic Pastel • Zero Brown
+   MARGONEM NOCTURNE v3.0 — 00: DESIGN TOKENS & TYPOGRAPHY
+   Muted Obsidian-Violet • 0 Heavy PNGs • 0 Backdrop-Filter Lag • 60+ FPS
+   Scoped cleanly to html.mn-enabled for instant, leak-free toggle (Alt+Shift+N)
    ========================================================================== */
 
-:root,
-body.mn-enabled {
-  /* --- Surfaces (Deep Muted Obsidian-Violet — Harmonized with Margonem Canvas) --- */
-  --mn-bg-deep:         #0f0d16;
-  --mn-bg-base:         #151220;
-  --mn-bg-elevated:     #1c182a;
+html.mn-enabled {
+  /* --- Surfaces (Deep Muted Obsidian-Violet — Calm, Clean, Eye-Friendly) --- */
+  --mn-bg-deep:         #0e0c15;
+  --mn-bg-base:         #14111e;
+  --mn-bg-elevated:     #1b1728;
   --mn-bg-surface:      #231e34;
   --mn-bg-hover:        #2d2642;
   --mn-bg-active:       #362e50;
   --mn-bg-glass:        rgba(20, 17, 30, 0.94);
-  --mn-bg-glass-heavy:  rgba(15, 13, 22, 0.97);
-  --mn-bg-scrim:        rgba(6, 4, 12, 0.72);
+  --mn-bg-glass-heavy:  rgba(14, 12, 21, 0.97);
+  --mn-bg-scrim:        rgba(6, 4, 12, 0.74);
 
   /* --- Borders & Hairlines (Crisp 1px Restrained Lavender-Slate) --- */
-  --mn-border-subtle:   rgba(158, 144, 206, 0.13);
-  --mn-border-default:  rgba(158, 144, 206, 0.23);
-  --mn-border-strong:   rgba(158, 144, 206, 0.36);
-  --mn-border-accent:   rgba(130, 110, 194, 0.52);
+  --mn-border-subtle:   rgba(158, 144, 206, 0.14);
+  --mn-border-default:  rgba(158, 144, 206, 0.25);
+  --mn-border-strong:   rgba(158, 144, 206, 0.38);
+  --mn-border-accent:   rgba(134, 114, 198, 0.56);
 
-  /* --- Primary Accent (Restrained Dark Amethyst — Never Neon, Never Pastel) --- */
-  --mn-accent:          #635296;
-  --mn-accent-hover:    #7562ad;
-  --mn-accent-pressed:  #52437d;
-  --mn-accent-soft:     rgba(116, 97, 178, 0.20);
+  /* --- Primary Accent (Restrained Dark Amethyst — Zero Neon, Zero Pastel) --- */
+  --mn-accent:          #645299;
+  --mn-accent-hover:    #7864b2;
+  --mn-accent-pressed:  #51427d;
+  --mn-accent-soft:     rgba(116, 97, 178, 0.22);
   --mn-accent-softer:   rgba(116, 97, 178, 0.10);
   --mn-accent-text:     #cfc4ea;
 
-  /* --- Button Surfaces (Dignified Dark Slate-Violet) --- */
-  --mn-btn-bg:          #221d33;
-  --mn-btn-hover:       #2c2542;
-  --mn-btn-border:      rgba(158, 144, 206, 0.26);
-  --mn-btn-pri-bg:      #2f264a;
-  --mn-btn-pri-hover:   #3c315e;
-  --mn-btn-pri-border:  #5e4d91;
+  /* --- Restrained Slate-Violet Buttons (Never Plastic Bright Purple) --- */
+  --mn-btn-top:         #252038;
+  --mn-btn-bot:         #1c172b;
+  --mn-btn-hover-top:   #302948;
+  --mn-btn-hover-bot:   #241e38;
+  --mn-btn-border:      rgba(158, 144, 206, 0.28);
+  --mn-btn-pri-top:     #352b54;
+  --mn-btn-pri-bot:     #282042;
+  --mn-btn-pri-hover:   #413566;
+  --mn-btn-pri-border:  #625096;
 
-  /* --- Text Hierarchy (Soft Lavender-White, Zero Harsh #FFF Glare) --- */
-  --mn-text-primary:    #e6e1f4;
-  --mn-text-secondary:  #a79ebc;
-  --mn-text-muted:      #746b8c;
-  --mn-text-disabled:   #514a64;
+  /* --- Text Hierarchy --- */
+  --mn-text-primary:    #e7e2f4;
+  --mn-text-secondary:  #a89fbe;
+  --mn-text-muted:      #756c8e;
+  --mn-text-disabled:   #524b66;
 
-  /* --- Semantic & Game Resource Colors (Harmonized, Calm, Legible) --- */
-  --mn-hp-start:        #9a2f49;
-  --mn-hp-end:          #631b2e;
-  --mn-exp-start:       #56468a;
-  --mn-exp-end:         #7863b8;
+  /* --- Semantic & Resource Colors (Harmonized, Non-Glaring) --- */
+  --mn-hp-top:          #a63550;
+  --mn-hp-bot:          #651c2f;
+  --mn-exp-start:       #5a4991;
+  --mn-exp-end:         #826cc4;
   --mn-mana-start:      #395782;
-  --mn-mana-end:        #5179b0;
+  --mn-mana-end:        #527ab3;
   --mn-energy-start:    #366b70;
-  --mn-energy-end:      #4d9196;
-  --mn-gold:            #d4b26e;
-  --mn-sl:              #b496e0;
+  --mn-energy-end:      #4f9499;
+  --mn-gold:            #d6b470;
+  --mn-sl:              #b698e0;
   --mn-success:         #5fa888;
   --mn-success-bg:      rgba(95, 168, 136, 0.16);
-  --mn-warning:         #cfa96e;
-  --mn-warning-bg:      rgba(207, 169, 110, 0.15);
-  --mn-danger:          #c25c72;
+  --mn-warning:         #d1ab6f;
+  --mn-warning-bg:      rgba(209, 171, 111, 0.15);
+  --mn-danger:          #c76077;
   --mn-danger-bg:       #381c28;
   --mn-danger-border:   #783952;
   --mn-info:            #6d99c9;
 
-  /* --- Margonem Item Rarities (Clear, Instant Recognition) --- */
-  --mn-rarity-common:    #9e96b2;
+  /* --- Margonem Item Rarities --- */
+  --mn-rarity-common:    #9f97b4;
   --mn-rarity-unique:    #dfc06b;
   --mn-rarity-heroic:    #6da4dc;
-  --mn-rarity-upgraded:  #ba7fd6;
-  --mn-rarity-legendary: #df844f;
-  --mn-rarity-artefact:  #d45a6a;
+  --mn-rarity-upgraded:  #be80da;
+  --mn-rarity-legendary: #e0844e;
+  --mn-rarity-artefact:  #d65b6b;
   --mn-rarity-pursuit:   #63ba8c;
 
   /* --- Typography --- */
   --mn-font-sans: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --mn-font-ui:   Arimo, 'Plus Jakarta Sans', Arial, sans-serif;
   --mn-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 
-  /* --- Radii (Uniform Across Native NI & All 17+ Addons) --- */
+  /* --- Geometry & Elevation (Single-Layer, GPU-Friendly) --- */
   --mn-radius-xs:   4px;
   --mn-radius-sm:   5px;
   --mn-radius-md:   8px;
   --mn-radius-lg:   10px;
   --mn-radius-pill: 999px;
-
-  /* --- Elevation (Single-Layer, GPU-Friendly) --- */
-  --mn-shadow-sm:   0 2px 10px rgba(4, 2, 10, 0.42);
-  --mn-shadow-md:   0 10px 28px rgba(4, 2, 10, 0.58);
-  --mn-shadow-lg:   0 16px 42px rgba(3, 1, 9, 0.72);
-
-  /* --- Motion --- */
-  --mn-ease: 120ms cubic-bezier(0.2, 0.7, 0.3, 1);
+  --mn-shadow-sm:   0 2px 8px rgba(4, 2, 10, 0.42);
+  --mn-shadow-md:   0 8px 24px rgba(4, 2, 10, 0.58);
+  --mn-shadow-lg:   0 14px 36px rgba(3, 1, 9, 0.72);
+  --mn-ease:        110ms ease-out;
 }
 
-/* Preset 2: Deep Amethyst (slightly richer violet accent) */
-body.mn-accent-deep {
-  --mn-accent:          #7059b0;
-  --mn-accent-hover:    #8269c7;
-  --mn-btn-pri-bg:      #372b59;
-  --mn-btn-pri-hover:   #45376e;
-  --mn-btn-pri-border:  #7059b0;
-  --mn-border-accent:   rgba(142, 116, 214, 0.58);
-  --mn-accent-text:     #d8ccf5;
+/* Preset 2: Deep Amethyst */
+html.mn-enabled.mn-accent-deep {
+  --mn-accent:          #735cb5;
+  --mn-accent-hover:    #8870cf;
+  --mn-btn-pri-top:     #3f3166;
+  --mn-btn-pri-bot:     #2f244f;
+  --mn-btn-pri-hover:   #4d3c7a;
+  --mn-btn-pri-border:  #755eb8;
+  --mn-border-accent:   rgba(148, 120, 224, 0.60);
+  --mn-accent-text:     #dcd0f8;
 }
 
-/* Preset 3: Midnight Slate (ultra subtle graphite with whisper of violet) */
-body.mn-accent-slate {
-  --mn-bg-deep:         #0e0e13;
+/* Preset 3: Midnight Slate (ultra-subtle graphite + whisper of violet) */
+html.mn-enabled.mn-accent-slate {
+  --mn-bg-deep:         #0d0d12;
   --mn-bg-base:         #14141b;
   --mn-bg-elevated:     #1a1a24;
   --mn-bg-surface:      #22222f;
   --mn-bg-glass:        rgba(20, 20, 27, 0.95);
-  --mn-accent:          #6c658f;
-  --mn-accent-hover:    #7f77a6;
-  --mn-btn-pri-bg:      #272638;
-  --mn-btn-pri-hover:   #323047;
-  --mn-btn-pri-border:  #565178;
-  --mn-border-default:  rgba(160, 158, 188, 0.20);
-  --mn-accent-text:     #cbc8de;
+  --mn-accent:          #6c6690;
+  --mn-accent-hover:    #8079a8;
+  --mn-btn-pri-top:     #2a293d;
+  --mn-btn-pri-bot:     #201f30;
+  --mn-btn-pri-hover:   #35344c;
+  --mn-btn-pri-border:  #59547d;
+  --mn-border-default:  rgba(160, 158, 188, 0.22);
+  --mn-accent-text:     #cdcadd;
 }
 
-/* Ultra-Light Performance Mode (0 shadows, 0 transitions) */
-body.mn-perf,
-body.mn-perf * {
+/* Performance Mode: Zero shadows & zero transitions for max FPS on wars/low-end PCs */
+html.mn-enabled.mn-perf,
+html.mn-enabled.mn-perf * {
   --mn-shadow-sm: none !important;
   --mn-shadow-md: none !important;
   --mn-shadow-lg: none !important;
@@ -131,39 +133,38 @@ body.mn-perf * {
   animation: none !important;
 }
 
-/* Base Font & Tabular Numbers */
-body,
-.game-window-positioner,
-.layer,
-.border-window,
-.tip-wrapper,
-.popup-menu,
-.mAlert,
-.new-chat-window {
+/* Base Font (Preserve Arimo on buttons/tabs/HUD numbers so native NI line-height never shifts) */
+html.mn-enabled body,
+html.mn-enabled .game-window-positioner,
+html.mn-enabled .border-window,
+html.mn-enabled .tip-wrapper,
+html.mn-enabled .popup-menu,
+html.mn-enabled .new-chat-window {
   font-family: var(--mn-font-sans);
   -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
   color: var(--mn-text-primary);
 }
 
-.hp-bar,
-.exp-bar,
-.hero-data,
-.gold,
-.credits,
-.timer,
-.cooldown,
-.battle-turn-timer,
-.auction-price,
-.hp-indicator,
-.exp-bar-wrapper,
-[class*="timer"],
-[class*="counter"],
-[class*="gold"] {
+html.mn-enabled .button,
+html.mn-enabled .widget-button,
+html.mn-enabled .tabs-nav .card,
+html.mn-enabled .hud-container,
+html.mn-enabled .bottom-panel-of-bottom-positioner {
+  font-family: var(--mn-font-ui);
+}
+
+html.mn-enabled .herogold,
+html.mn-enabled .herocredits,
+html.mn-enabled .coords,
+html.mn-enabled .pointer-exp,
+html.mn-enabled .pointer-ttl,
+html.mn-enabled .hpp,
+html.mn-enabled .c-timer__text,
+html.mn-enabled .stats-list .value {
   font-variant-numeric: tabular-nums;
 }
 
-::selection {
+html.mn-enabled ::selection {
   background: var(--mn-accent-soft);
   color: var(--mn-text-primary);
 }

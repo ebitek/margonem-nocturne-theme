@@ -1,11 +1,16 @@
-# Margonem Nocturne v2 — Elegancki motyw Dark Violet (NI + 17+ Dodatków)
+# Margonem Nocturne v3 — Ultra-zoptymalizowany motyw Dark Violet (NI + 17+ Dodatków)
 
 Lekki, minimalistyczny i stonowany motyw w odcieniach **Obsidian-Violet** (*Muted Dark Violet*) dla gry **Margonem.pl** (Nowy Interfejs + fallback SI + lobby `www.margonem.pl`).
 
-W wersji **v2.0.0** motyw został całkowicie przebudowany pod realną grę z dużymi paczkami dodatków:
-- **Zero rozjechanego HUD-a** — 100% reguł paint-only dla górnego i dolnego paska Margonem NI (bez ingerencji w pozycjonowanie pikselowe).
-- **Zero brązu, drewna i plastikowego fioletu** — stonowane przyciski w ciemnym grafitowym ametyście (`#2f264a`), wygaszone ramki `Konfiguracji`, przygaszone checkboxy i stonowana kula HP.
-- **Trójwarstwowy silnik dla dodatków** — automatyczny **Shadow DOM Interceptor** dla **Lootloga** (`Timery`, `Czat`, pasek górny), pilnowanie kolejności `<style>` na końcu `<head>` oraz lekki klasyfikator `data-mn-addon` ujednolicający **Yuuki Pack** (`Quest Window+`, `Sortownik`, `Spalarka`, `Klanowicze online`, `Online`, `Minutnik`, `Okno przelogowywania`), **NI Essentials**, **Tytan Helper**, **Dobijator**, **Auto F**, **Gargonem**, **Maddonz** i **Nerthus**.
+W wersji **v3.0.0** motyw został zbudowany na **100% zweryfikowanych selektorach Margonem NI i dodatków**, ale **bez 197 ciężkich PNG-ów i bez ciężkich skryptów JS**:
+- **100% pokrycia belek i kolumn NI** — górna i dolna belka (`.positioner.top/.bottom > .bg`, `.bg-additional-widget-left/right`, `.bottom-panel-graphic`), pionowe szyny kolumn (`.main-column > .border`), kula HP `100%` idealnie w gnieździe w głębokim winie, paski EXP/Energii/Many, sloty `1–8`, czysta siatka EQ 33×33 px w CSS (0 PNG) oraz `.search-component`.
+- **Wszystkie 40+ pop-upów NI** — w tym `Otchłań` (`.matchmaking-panel`, `.matchmaking-tile`), `Konfiguracja`, dialogi z poprawką przewijania (`transition: none`), sklep (bez czerwonej markizy `.canopy`), aukcje, walka, klan, poczta, crafting, ulepszanie, kalendarze, Battle Pass, dymki i komunikat bezczynności (`.stasis-incoming-overlay__caption`).
+- **Natywna integracja z najpopularniejszymi dodatkami (100% czysty CSS):**
+  - **Lootlog** (`#lootlog-root`, `.ll-theme-boundary`, pełne zmienne Tailwind v4 OKLCH + `--selected` gaszący jaskrawy niebieski w `Timerach`)
+  - **Yuuki Pack** (`--yp-*`, `--yk-*`, `--fe-*`, `Quest Window+`, `Sortownik`, `Spalarka`, `Klanowicze`, `Online`, `Minutnik`, `Okno przelogowywania` + wyłączony ciężki `backdrop-filter`)
+  - **NI Essentials / DAD** (`.dad-popup`, `#dad-tp-bag`, `--margo-addon-*`)
+  - **Maddonz** (`#maddonz`, `--mz-*`, wyłączony ciężki `filter`), **Gargonem**, **Nerthus** + lekki płytki skaner dla niezależnych widgetów (`DOBIJATOR`, `AUTO F`, `Tytan Helper`).
+- **Maksymalna wydajność:** **0 plików PNG**, **0 `backdrop-filter: blur()`**, **0 `MutationObserver` na `subtree: true`**, cały bundel `dist/nocturne.min.css` waży tylko **~10,1 KB po gzipie**!
 
 ---
 

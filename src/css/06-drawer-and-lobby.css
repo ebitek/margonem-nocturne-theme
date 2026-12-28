@@ -1,0 +1,225 @@
+/* ==========================================================================
+   MARGONEM NOCTURNE v3.0 — 06: QUICK-SETTINGS DRAWER, SI FALLBACK & LOBBY
+   ========================================================================== */
+
+/* Subtle crisp stack counts */
+html.mn-enabled .interface-layer .amount,
+html.mn-enabled .item .amount {
+  font-family: var(--mn-font-mono);
+  font-size: 10.5px;
+  font-weight: 700;
+  color: #f4f1fb !important;
+  text-shadow: 0 1px 2px #000, 0 0 3px #000;
+}
+
+/* --- Nocturne v3 Quick-Settings Drawer (Positioned cleanly above bottom-right bar!) --- */
+#mn-launcher-btn {
+  position: fixed;
+  right: 12px;
+  bottom: 54px;
+  z-index: 99998;
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  background-color: #1b1728;
+  border: 1px solid #625096;
+  color: #cfc4ea;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(4, 2, 10, 0.55);
+  opacity: 0.72;
+  transition: opacity 110ms ease-out, background-color 110ms ease-out;
+}
+
+#mn-launcher-btn:hover {
+  opacity: 1;
+  background-color: #2c2542;
+}
+
+#mn-settings-panel {
+  position: fixed;
+  right: 12px;
+  bottom: 90px;
+  z-index: 99999;
+  width: 284px;
+  background-color: #1b1728;
+  border: 1px solid rgba(134, 114, 198, 0.56);
+  border-radius: 8px;
+  box-shadow: 0 14px 36px rgba(3, 1, 9, 0.72);
+  color: #e7e2f4;
+  font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 12px;
+  padding: 12px;
+  display: none;
+}
+
+#mn-settings-panel.open {
+  display: block;
+}
+
+#mn-settings-panel .mn-sp-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 8px;
+  margin-bottom: 10px;
+  border-bottom: 1px solid rgba(158, 144, 206, 0.14);
+}
+
+#mn-settings-panel .mn-sp-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: #e7e2f4;
+}
+
+#mn-settings-panel .mn-sp-ver {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  color: #cfc4ea;
+  background-color: #282042;
+  border: 1px solid #625096;
+  padding: 1px 6px;
+  border-radius: 999px;
+}
+
+#mn-settings-panel .mn-sp-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 0;
+  border-bottom: 1px solid rgba(158, 144, 206, 0.14);
+  cursor: pointer;
+}
+
+#mn-settings-panel .mn-sp-row:last-of-type {
+  border-bottom: none;
+}
+
+#mn-settings-panel .mn-sp-label {
+  color: #e7e2f4;
+  font-weight: 500;
+}
+
+#mn-settings-panel .mn-sp-sub {
+  display: block;
+  font-size: 10.5px;
+  color: #756c8e;
+}
+
+#mn-settings-panel .mn-sp-pills {
+  display: flex;
+  gap: 4px;
+  margin-top: 6px;
+}
+
+#mn-settings-panel .mn-pill {
+  flex: 1;
+  background-color: #231e34;
+  border: 1px solid rgba(158, 144, 206, 0.25);
+  border-radius: 4px;
+  color: #a89fbe;
+  font-size: 11px;
+  font-weight: 500;
+  padding: 4px 6px;
+  cursor: pointer;
+  text-align: center;
+}
+
+#mn-settings-panel .mn-pill.active {
+  background-color: #352b54;
+  border-color: #625096;
+  color: #e7e2f4;
+  font-weight: 600;
+}
+
+#mn-settings-panel .mn-toggle {
+  appearance: none;
+  width: 32px;
+  height: 18px;
+  border-radius: 999px;
+  background-color: #0e0c15;
+  border: 1px solid rgba(158, 144, 206, 0.38);
+  position: relative;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+#mn-settings-panel .mn-toggle::after {
+  content: "";
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: #756c8e;
+  transition: transform 110ms ease-out, background-color 110ms ease-out;
+}
+
+#mn-settings-panel .mn-toggle:checked {
+  background-color: #352b54;
+  border-color: #625096;
+}
+
+#mn-settings-panel .mn-toggle:checked::after {
+  transform: translateX(14px);
+  background-color: #cfc4ea;
+}
+
+#mn-settings-panel .mn-sp-actions {
+  display: flex;
+  gap: 6px;
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px solid rgba(158, 144, 206, 0.14);
+}
+
+#mn-settings-panel .mn-sp-action-btn {
+  flex: 1;
+  background-color: #231e34;
+  border: 1px solid rgba(158, 144, 206, 0.25);
+  border-radius: 4px;
+  color: #a89fbe;
+  font-size: 11px;
+  font-weight: 500;
+  padding: 5px 6px;
+  cursor: pointer;
+  text-align: center;
+}
+
+#mn-settings-panel .mn-sp-action-btn:hover {
+  background-color: #2d2642;
+  border-color: #7864b2;
+  color: #e7e2f4;
+}
+
+/* --- Graceful SI (Stary Interfejs) Fallback --- */
+html.mn-enabled :is(#panel, #chat, #dlgwin, #shop, #mails, #clanbox, #battle, #skills, #addons, #config, #depo, #auctions, #quest-log-window, #lootbox) {
+  background-color: var(--mn-bg-base) !important;
+  border: 1px solid var(--mn-border-default) !important;
+  border-radius: var(--mn-radius-md);
+  color: var(--mn-text-primary) !important;
+}
+
+/* --- www.margonem.pl Lobby & Character Selection --- */
+html.mn-enabled.mn-lobby,
+html.mn-enabled.mn-lobby :is(body, .body-container, .main-content, .c-container) {
+  background-color: var(--mn-bg-deep) !important;
+  color: var(--mn-text-primary) !important;
+}
+
+html.mn-enabled.mn-lobby :is(.c-panel, .character-box, .world-box, .charc, .card, .modal-content, .news-box) {
+  background-color: var(--mn-bg-base) !important;
+  background-image: none !important;
+  border: 1px solid var(--mn-border-default) !important;
+  border-radius: var(--mn-radius-md) !important;
+  color: var(--mn-text-primary) !important;
+}
+
+html.mn-enabled.mn-lobby :is(.c-btn, .enter-game, button.btn-primary) {
+  background-image: linear-gradient(180deg, var(--mn-btn-pri-top) 0%, var(--mn-btn-pri-bot) 100%) !important;
+  border: 1px solid var(--mn-btn-pri-border) !important;
+  color: var(--mn-text-primary) !important;
+}
