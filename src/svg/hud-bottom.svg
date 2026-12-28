@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="664" height="96" viewBox="0 0 664 96">
+  <defs>
+    <linearGradient id="wing" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2c2044"/>
+      <stop offset="38%" stop-color="#1d1530"/>
+      <stop offset="100%" stop-color="#120d1f"/>
+    </linearGradient>
+    <linearGradient id="goldRim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#c9a568" stop-opacity="0.22"/>
+      <stop offset="18%" stop-color="#e0be7c" stop-opacity="0.58"/>
+      <stop offset="44%" stop-color="#f2dab0" stop-opacity="0.86"/>
+      <stop offset="50%" stop-color="#fff0cf" stop-opacity="0.95"/>
+      <stop offset="56%" stop-color="#f2dab0" stop-opacity="0.86"/>
+      <stop offset="82%" stop-color="#e0be7c" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#c9a568" stop-opacity="0.22"/>
+    </linearGradient>
+    <radialGradient id="centerGlow" cx="50%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#c392f5" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#c392f5" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <!-- Sculpted Winged Fantasy Console Silhouette rising smoothly around central HP Medallion -->
+  <path d="M 10 96 L 26 32 Q 30 22 42 22 L 266 22 Q 282 22 292 10 Q 310 -2 332 -2 Q 354 -2 372 10 Q 382 22 398 22 L 622 22 Q 634 22 638 32 L 654 96 Z" fill="url(#wing)"/>
+  <path d="M 10 96 L 26 32 Q 30 22 42 22 L 266 22 Q 282 22 292 10 Q 310 -2 332 -2 Q 354 -2 372 10 Q 382 22 398 22 L 622 22 Q 634 22 638 32 L 654 96 Z" fill="url(#centerGlow)"/>
+  <!-- Recessed Hotbar Trays (Left 1-4 & Right 5-8) -->
+  <rect x="48" y="45" width="194" height="44" rx="7" fill="#0f0a19" fill-opacity="0.56" stroke="#b69ae0" stroke-opacity="0.15" stroke-width="1"/>
+  <rect x="422" y="45" width="194" height="44" rx="7" fill="#0f0a19" fill-opacity="0.56" stroke="#b69ae0" stroke-opacity="0.15" stroke-width="1"/>
+  <!-- Decorative Inner Filigree Line along Wings -->
+  <path d="M 28 36 Q 32 26 44 26 L 264 26 Q 280 26 291 14 Q 308 3 332 3 Q 356 3 373 14 Q 384 26 400 26 L 620 26 Q 632 26 636 36" fill="none" stroke="#cdb6f2" stroke-opacity="0.16" stroke-width="1"/>
+  <!-- Outer Warm Antique-Gold Bevel Trim -->
+  <path d="M 10 96 L 26 32 Q 30 22 42 22 L 266 22 Q 282 22 292 10 Q 310 0 332 0 Q 354 0 372 10 Q 382 22 398 22 L 622 22 Q 634 22 638 32 L 654 96" fill="none" stroke="url(#goldRim)" stroke-width="1.35"/>
+  <!-- Subtle Wing-Tip Gold Diamond Accents -->
+  <polygon points="34,36 37.5,32.5 41,36 37.5,39.5" fill="#e5c687" fill-opacity="0.62"/>
+  <polygon points="623,36 626.5,32.5 630,36 626.5,39.5" fill="#e5c687" fill-opacity="0.62"/>
+  <polygon points="274,22 277,19 280,22 277,25" fill="#f0d5a0" fill-opacity="0.72"/>
+  <polygon points="384,22 387,19 390,22 387,25" fill="#f0d5a0" fill-opacity="0.72"/>
+</svg>

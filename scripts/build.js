@@ -11,8 +11,24 @@ const zlib = require('zlib');
 
 const ROOT = path.resolve(__dirname, '..');
 const SRC_DIR = path.join(ROOT, 'src', 'css');
+const SVG_DIR = path.join(ROOT, 'src', 'svg');
 const DIST_DIR = path.join(ROOT, 'dist');
 const PKG = JSON.parse(fs.readFileSync(path.join(ROOT, 'package.json'), 'utf8'));
+
+function inlineSVGs(css) {
+  return css.replace(/\{\{SVG:([a-z0-9_-]+)\}\}/gi, (_, name) => {
+    const svgPath = path.join(SVG_DIR, `${name}.svg`);
+    const raw = fs.readFileSync(svgPath, 'utf8')
+      .replace(/<!--[\s\S]*?-->/g, '')
+      .replace(/\s+/g, ' ')
+      .replace(/>\s+</g, '><')
+      .trim();
+    const encoded = encodeURIComponent(raw)
+      .replace(/'/g, '%27')
+      .replace(/"/g, '%22');
+    return `url("data:image/svg+xml,${encoded}")`;
+  });
+}
 
 function validateBraces(css, filename) {
   let depth = 0;
@@ -94,7 +110,7 @@ function build() {
   const chunks = [];
   for (const file of files) {
     const fullPath = path.join(SRC_DIR, file);
-    const content = fs.readFileSync(fullPath, 'utf8');
+    const content = inlineSVGs(fs.readFileSync(fullPath, 'utf8'));
     validateBraces(content, file);
     chunks.push(content.trim());
   }

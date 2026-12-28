@@ -108,12 +108,16 @@ html.mn-enabled .mAlert-layer .big-messages .message,
 html.mn-enabled .console-layer .big-messages .message,
 html.mn-enabled .console-and-mAlert-layer .big-messages .message,
 html.mn-enabled .stasis-incoming-overlay__caption {
+  display: table !important;
+  width: fit-content !important;
+  max-width: min(520px, 85vw) !important;
+  margin: 4px auto !important;
   background-color: var(--mn-bg-glass-heavy) !important;
   background-image: none !important;
   border: 1px solid var(--mn-border-gold-hi) !important;
-  border-radius: var(--mn-radius-md) !important;
+  border-radius: var(--mn-radius-pill) !important;
   color: var(--mn-gold-soft) !important;
-  padding: 6px 14px !important;
+  padding: 6px 20px !important;
   box-shadow: var(--mn-shadow-md) !important;
   text-shadow: none !important;
 }

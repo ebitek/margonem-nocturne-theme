@@ -36,13 +36,23 @@ html.mn-enabled .interface-layer > .top.positioner > .bg {
 
 html.mn-enabled .layer.interface-layer .positioner.top .hud-container,
 html.mn-enabled .interface-layer .hud-container {
-  background-color: var(--mn-bg-elevated) !important;
-  background-image: var(--mn-cozy-sheen), linear-gradient(180deg, #291f3e 0%, #191328 100%) !important;
+  background-color: transparent !important;
+  background-image: {{SVG:hud-top}} !important;
+  background-position: 0 0 !important;
+  background-repeat: no-repeat !important;
+  background-size: 342px 65px !important;
   border-image: none !important;
-  border: 1px solid var(--mn-border-gold) !important;
-  border-top: none !important;
-  border-radius: 0 0 12px 12px !important;
-  box-shadow: var(--mn-shadow-sm), inset 0 -1px 0 rgba(223, 190, 127, 0.16) !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  filter: drop-shadow(0 4px 10px rgba(6, 3, 14, 0.55));
+}
+
+/* Refine native PvP map orb without erasing its color/status */
+html.mn-enabled .interface-layer .hud-container .map_ball {
+  border-radius: 50% !important;
+  box-shadow: 0 0 0 1.5px rgba(223, 190, 127, 0.45), 0 1px 4px rgba(0, 0, 0, 0.75) !important;
+  filter: saturate(0.82) brightness(0.95);
 }
 
 html.mn-enabled .interface-layer .hud-container .heroname,
@@ -72,15 +82,19 @@ html.mn-enabled .interface-layer .hud-container .herocredits {
 }
 
 html.mn-enabled .interface-layer .hud-container .btn-min {
-  background-color: var(--mn-btn-top) !important;
+  background-color: rgba(38, 28, 58, 0.92) !important;
   background-image: none !important;
-  border: 1px solid var(--mn-btn-border) !important;
-  border-radius: var(--mn-radius-xs) !important;
+  border: 1px solid rgba(223, 190, 127, 0.40) !important;
+  border-radius: 50% !important;
+  color: var(--mn-gold-soft) !important;
+  transform: scale(0.82);
+  box-shadow: inset 0 1px 0 rgba(255, 236, 200, 0.14) !important;
 }
 
 html.mn-enabled .interface-layer .hud-container .btn-min:hover {
-  background-color: var(--mn-btn-hover-top) !important;
+  background-color: #463469 !important;
   border-color: var(--mn-border-gold-hi) !important;
+  color: #fff6e0 !important;
 }
 
 html.mn-enabled .layer.interface-layer .positioner.top .matchmaking-timer {
@@ -125,38 +139,47 @@ html.mn-enabled .bottom-panel-of-bottom-positioner {
   filter: none !important;
 }
 
-/* Cozy Velvet-Plum Central Console Deck with Soft Candlelight-Gold Rim */
+/* Sculpted Winged Fantasy Console Silhouette (Inline SVG < 2 KB — Zero PNGs!) */
 html.mn-enabled .bottom-panel-of-bottom-positioner::before {
   content: "";
   position: absolute;
-  left: 14px;
-  right: 14px;
+  left: 0;
+  right: 0;
   bottom: 0;
-  height: 76px;
-  background: var(--mn-cozy-sheen), linear-gradient(180deg, #271d3d 0%, #161124 100%);
-  border: 1px solid var(--mn-border-gold);
-  border-bottom: none;
-  border-radius: 14px 14px 0 0;
-  box-shadow: 0 -4px 20px rgba(6, 3, 14, 0.58), inset 0 1px 0 rgba(255, 232, 190, 0.12);
+  height: 96px;
+  background-color: transparent;
+  background-image: {{SVG:hud-bottom}};
+  background-position: center bottom;
+  background-repeat: no-repeat;
+  background-size: 664px 96px;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  filter: drop-shadow(0 -4px 12px rgba(6, 3, 14, 0.58));
   pointer-events: none;
   z-index: 0;
 }
 
-/* HP Potion Orb — Warm Ruby-Berry Velvet framed by Delicate Antique Gold Ring */
+/* HP Potion Orb — Smooth Seamless Velvet Ruby-Berry Sphere (NO pink bottom seam!) */
 html.mn-enabled .bottom-panel-of-bottom-positioner .hp-indicator-wrapper {
   border-radius: 50% !important;
-  background: radial-gradient(circle at 50% 42%, #261834 0%, #100b1a 100%) !important;
+  background: radial-gradient(circle at 50% 42%, #241634 0%, #0e0a18 100%) !important;
   box-shadow:
-    0 0 0 2px #181226,
-    0 0 0 3.5px var(--mn-border-gold-hi),
-    0 4px 18px rgba(184, 61, 91, 0.24) !important;
+    0 0 0 2px #161024,
+    0 0 0 3.5px rgba(229, 198, 135, 0.68),
+    0 0 0 5px rgba(22, 16, 36, 0.85),
+    0 4px 18px rgba(184, 61, 91, 0.28) !important;
   overflow: hidden !important;
   filter: none !important;
 }
 
+/* Pin background-position & no-repeat so NI's sprite-frame animation NEVER creates a horizontal seam! */
 html.mn-enabled .bottom-panel-of-bottom-positioner .hp-indicator .blood {
-  background-image: linear-gradient(180deg, var(--mn-hp-top) 0%, var(--mn-hp-bot) 100%) !important;
-  background-color: var(--mn-hp-bot) !important;
+  background-image: radial-gradient(circle at 36% 28%, #d64f71 0%, #9e2a48 48%, #541326 100%) !important;
+  background-color: #6b1b32 !important;
+  background-position: 0 0 !important;
+  background-size: 100% 100% !important;
+  background-repeat: no-repeat !important;
   filter: none !important;
 }
 
@@ -166,9 +189,9 @@ html.mn-enabled .bottom-panel-of-bottom-positioner .hp-indicator .blood-frame {
 
 html.mn-enabled .bottom-panel-of-bottom-positioner .glass,
 html.mn-enabled .bottom-panel .hp-indicator-wrapper > .glass {
-  background-image: radial-gradient(circle at 34% 24%, rgba(255, 240, 220, 0.22) 0%, rgba(255, 240, 220, 0.04) 36%, rgba(10, 5, 18, 0.34) 100%) !important;
+  background-image: radial-gradient(circle at 32% 22%, rgba(255, 244, 224, 0.26) 0%, rgba(255, 240, 220, 0.05) 34%, rgba(10, 5, 18, 0.36) 100%) !important;
   border-radius: 50% !important;
-  box-shadow: inset 0 1px 4px rgba(255, 236, 200, 0.24), inset 0 -4px 10px rgba(8, 3, 14, 0.56) !important;
+  box-shadow: inset 0 2px 5px rgba(255, 240, 210, 0.26), inset 0 -5px 12px rgba(8, 3, 14, 0.62) !important;
 }
 
 html.mn-enabled .bottom-panel-of-bottom-positioner .hp-indicator .hpp,
@@ -177,7 +200,20 @@ html.mn-enabled .bottom-panel-of-bottom-positioner .hp-indicator .hpp .value {
   z-index: 3;
   color: #faf4ff !important;
   font-weight: 700 !important;
-  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.90) !important;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.92) !important;
+}
+
+/* Cleanly Framed Lagmeter Capsule (No more raw sticking-out speedometer!) */
+html.mn-enabled .bottom-panel-of-bottom-positioner .lagmeter {
+  background-color: #120d1e !important;
+  border: 1px solid rgba(223, 190, 127, 0.28) !important;
+  border-radius: 5px !important;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.72) !important;
+  overflow: hidden !important;
+}
+
+html.mn-enabled .bottom-panel-of-bottom-positioner .lagmeter .lag {
+  filter: saturate(0.76) brightness(0.92);
 }
 
 /* EXP, Energy & Mana Bars */
@@ -220,27 +256,27 @@ html.mn-enabled .battle-bars-wrapper .battle-bar.mana .bar-overflow .inner {
 html.mn-enabled .bottom-panel-of-bottom-positioner .pointer-exp,
 html.mn-enabled .bottom-panel-of-bottom-positioner .pointer-ttl,
 html.mn-enabled .battle-bars-wrapper .battle-bar .values {
-  background-color: var(--mn-bg-deep) !important;
-  border: 1px solid var(--mn-border-gold) !important;
-  border-radius: var(--mn-radius-xs) !important;
+  background-color: rgba(16, 11, 26, 0.84) !important;
+  border: 1px solid rgba(223, 190, 127, 0.26) !important;
+  border-radius: var(--mn-radius-pill) !important;
   color: var(--mn-gold-soft) !important;
-  text-shadow: none !important;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.85) !important;
 }
 
-/* Hotbar Slots 1-8 & Battle Skill Slots */
+/* Sculpted Recessed Beveled Hotbar Slots 1-8 & Battle Skill Slots */
 html.mn-enabled .bottom-panel-of-bottom-positioner .usable-slot,
 html.mn-enabled .bottom-panel-of-bottom-positioner .skill-usable-slot {
-  background-color: var(--mn-bg-deep) !important;
-  background-image: none !important;
-  border: 1px solid var(--mn-border-default) !important;
-  border-radius: var(--mn-radius-sm) !important;
-  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.55) !important;
+  background-color: #130e20 !important;
+  background-image: linear-gradient(180deg, #100b1a 0%, #1b142c 100%) !important;
+  border: 1px solid rgba(186, 162, 232, 0.24) !important;
+  border-radius: 6px !important;
+  box-shadow: inset 0 2px 5px rgba(5, 2, 12, 0.72), 0 1px 0 rgba(223, 190, 127, 0.14) !important;
   transition: border-color var(--mn-ease), background-color var(--mn-ease);
 }
 
 html.mn-enabled .bottom-panel-of-bottom-positioner .usable-slot:hover,
 html.mn-enabled .bottom-panel-of-bottom-positioner .skill-usable-slot:hover {
-  background-color: var(--mn-bg-elevated) !important;
+  background-image: linear-gradient(180deg, #1b142c 0%, #271d3f 100%) !important;
   border-color: var(--mn-border-gold-hi) !important;
 }
 
@@ -365,16 +401,24 @@ html.mn-enabled .extended-stats .stats-section .header {
   border-bottom-color: var(--mn-border-subtle) !important;
 }
 
+/* RESTORED PvP Shield / Crossed-Swords Icon! NEVER strip background-image here! */
 html.mn-enabled .character_wrapper .pvp-btn {
-  background-color: var(--mn-btn-top) !important;
-  background-image: none !important;
-  border: 1px solid var(--mn-btn-border) !important;
-  border-radius: var(--mn-radius-xs) !important;
+  border: 1px solid var(--mn-border-default) !important;
+  border-radius: 5px !important;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.55) !important;
+  filter: saturate(0.85) brightness(0.95);
+  transition: border-color var(--mn-ease), box-shadow var(--mn-ease), filter var(--mn-ease);
+}
+
+html.mn-enabled .character_wrapper .pvp-btn:hover {
+  border-color: var(--mn-border-gold-hi) !important;
+  filter: saturate(1.05) brightness(1.08);
 }
 
 html.mn-enabled .character_wrapper .pvp-btn.fight {
-  background-color: var(--mn-danger-bg) !important;
-  border-color: var(--mn-danger-border) !important;
+  border-color: #d95b74 !important;
+  box-shadow: 0 0 0 1px rgba(217, 91, 116, 0.55), 0 0 10px rgba(217, 91, 116, 0.42) !important;
+  filter: saturate(1.1) brightness(1.05);
 }
 
 /* Right Column — Equipment Slots (8+1) */

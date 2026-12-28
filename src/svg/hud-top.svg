@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="342" height="65" viewBox="0 0 342 65">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2c2044"/>
+      <stop offset="42%" stop-color="#1e1631"/>
+      <stop offset="100%" stop-color="#140e22"/>
+    </linearGradient>
+    <linearGradient id="hdr" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3a2b59" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#211836" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#c9a568" stop-opacity="0.28"/>
+      <stop offset="22%" stop-color="#e5c687" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#f2dab0" stop-opacity="0.82"/>
+      <stop offset="78%" stop-color="#e5c687" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#c9a568" stop-opacity="0.28"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="0%" r="72%">
+      <stop offset="0%" stop-color="#b98cf0" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#b98cf0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <!-- Sculpted Chamfered RPG Crest Shield -->
+  <path d="M 1 0 L 341 0 L 341 18 L 327 54 Q 323 63 311 63.5 L 31 63.5 Q 19 63 15 54 L 1 18 Z" fill="url(#bg)"/>
+  <path d="M 1 0 L 341 0 L 341 18 L 327 54 Q 323 63 311 63.5 L 31 63.5 Q 19 63 15 54 L 1 18 Z" fill="url(#glow)"/>
+  <!-- Top Hero Nameplate Band -->
+  <path d="M 3 1 L 339 1 L 339 17 L 334 21 L 8 21 L 3 17 Z" fill="url(#hdr)"/>
+  <!-- Engraved Gold-Plum Divider below Hero Nick -->
+  <line x1="22" y1="21.5" x2="320" y2="21.5" stroke="url(#rim)" stroke-width="1" stroke-opacity="0.55"/>
+  <!-- Recessed Currency Wells (Gold & SL) -->
+  <rect x="74" y="40" width="94" height="19" rx="5" fill="#100b1a" fill-opacity="0.72" stroke="#b69ae0" stroke-opacity="0.18" stroke-width="1"/>
+  <rect x="190" y="40" width="88" height="19" rx="5" fill="#100b1a" fill-opacity="0.72" stroke="#b69ae0" stroke-opacity="0.18" stroke-width="1"/>
+  <!-- Outer Gold-Bevel Rim -->
+  <path d="M 1 0 L 1 18 L 15 54 Q 19 63 31 63.5 L 311 63.5 Q 323 63 327 54 L 341 18 L 341 0" fill="none" stroke="url(#rim)" stroke-width="1.25"/>
+  <!-- Inner Subtle Bevel -->
+  <path d="M 4 2 L 4 17 L 17.5 52 Q 21 60 32 60.5 L 310 60.5 Q 321 60 324.5 52 L 338 17 L 338 2" fill="none" stroke="#c8b0f0" stroke-opacity="0.14" stroke-width="1"/>
+  <!-- Corner Starlight Diamond Studs -->
+  <polygon points="18,11 21,8 24,11 21,14" fill="#e5c687" fill-opacity="0.65"/>
+  <polygon points="318,11 321,8 324,11 321,14" fill="#e5c687" fill-opacity="0.65"/>
+  <circle cx="171" cy="63.5" r="2.2" fill="#f0d5a0" fill-opacity="0.85"/>
+</svg>
