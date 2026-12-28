@@ -1,63 +1,60 @@
 /* ==========================================================================
-   MARGONEM NOCTURNE v3.0 — 04: LOOTLOG NATIVE TAILWIND v4 OKLCH THEME
-   Directly themes #lootlog-root & .ll-theme-boundary:
-   Top bar, Timery (kills harsh cobalt blue!), Czat, Powiadomienia,
-   Wykryci herosi, Ustawienia & all Radix/shadcn popovers/tooltips.
+   MARGONEM NOCTURNE v4.0 "COZY TWILIGHT" — 04: LOOTLOG NATIVE OKLCH THEME
+   Warm Velvet-Plum + Soft Gold accents synced across Timery, Czat,
+   Powiadomienia, Wykryci herosi, Top Bar & Radix popovers.
    ========================================================================== */
 
 html.mn-enabled:not(.mn-no-addons) #lootlog-root,
 html.mn-enabled:not(.mn-no-addons) .ll-theme-boundary {
-  /* Native Lootlog v4 full-color design tokens (replaces neutral black/gray & cobalt blue) */
-  --background:                   #14111e !important;
-  --foreground:                   #e7e2f4 !important;
-  --card:                         #1b1728 !important;
-  --card-foreground:              #e7e2f4 !important;
-  --popover:                      #1b1728 !important;
-  --popover-foreground:           #e7e2f4 !important;
-  --primary:                      #645299 !important;
-  --primary-foreground:           #f4f1fc !important;
-  --secondary:                    #231e34 !important;
-  --secondary-foreground:         #dcd5ee !important;
-  --muted:                        #1e1a2d !important;
-  --muted-foreground:             #a298bc !important;
-  --accent:                       #2c2542 !important;
-  --accent-foreground:            #e7e2f4 !important;
-  --border:                       rgba(158, 144, 206, 0.24) !important;
-  --input:                        rgba(158, 144, 206, 0.24) !important;
-  --ring:                         #7864b2 !important;
-  --separator:                    rgba(158, 144, 206, 0.26) !important;
-  --separator-subtle:             rgba(158, 144, 206, 0.14) !important;
-  --selected:                     #7864b2 !important;
-  --game-heading:                 #d6ccf0 !important;
-  --destructive:                  #c76077 !important;
-  --warning:                      #d1ab6f !important;
-  --success:                      #5fa888 !important;
-  --link:                         #9d89d6 !important;
-  --gathering:                    rgba(37, 27, 59, 0.94) !important;
-  --gathering-joined:             #1c352a !important;
-  --gathering-muted-foreground:   #b4a9cc !important;
-  --radius:                       8px !important;
+  --background:                   #181226 !important;
+  --foreground:                   #f2ecf9 !important;
+  --card:                         #211933 !important;
+  --card-foreground:              #f2ecf9 !important;
+  --popover:                      #211933 !important;
+  --popover-foreground:           #f2ecf9 !important;
+  --primary:                      #785da8 !important;
+  --primary-foreground:           #faf5ff !important;
+  --secondary:                    #2a2040 !important;
+  --secondary-foreground:         #e5dbf6 !important;
+  --muted:                        #231b36 !important;
+  --muted-foreground:             #b2a2cc !important;
+  --accent:                       #34284e !important;
+  --accent-foreground:            #f2ecf9 !important;
+  --border:                       rgba(178, 154, 224, 0.26) !important;
+  --input:                        rgba(178, 154, 224, 0.26) !important;
+  --ring:                         #9073c4 !important;
+  --separator:                    rgba(223, 190, 127, 0.22) !important;
+  --separator-subtle:             rgba(178, 154, 224, 0.14) !important;
+  --selected:                     #9073c4 !important;
+  --game-heading:                 #e0c082 !important;
+  --destructive:                  #d16980 !important;
+  --warning:                      #deb571 !important;
+  --success:                      #69b594 !important;
+  --link:                         #bfa3ed !important;
+  --gathering:                    rgba(44, 28, 68, 0.94) !important;
+  --gathering-joined:             #1e3b2e !important;
+  --gathering-muted-foreground:   #c4b5db !important;
+  --radius:                       9px !important;
   font-family:                    var(--mn-font-sans) !important;
 }
 
-/* Lootlog Draggable Windows & Command Overlays (Timery, Czat, Powiadomienia, Wykryci herosi) */
 html.mn-enabled:not(.mn-no-addons) #lootlog-root [data-ll-draggable-window] > [class~="ll:relative"][class~="ll:flex-col"],
 html.mn-enabled:not(.mn-no-addons) #lootlog-root [data-ll-command-overlay] > [class~="ll:relative"][class~="ll:flex-col"],
 html.mn-enabled:not(.mn-no-addons) .ll-theme-boundary [data-ll-draggable-window] > [class~="ll:relative"][class~="ll:flex-col"] {
   background-color: var(--mn-bg-glass) !important;
+  background-image: var(--mn-cozy-sheen) !important;
   border: 1px solid var(--mn-border-default) !important;
+  border-top-color: var(--mn-border-gold) !important;
   border-radius: var(--mn-radius-md) !important;
   box-shadow: var(--mn-shadow-md) !important;
   backdrop-filter: none !important;
 }
 
-/* Override pure black Tailwind utility slabs inside Lootlog (Top Bar, Docked Timers, Cards) */
 html.mn-enabled:not(.mn-no-addons) #lootlog-root [class*="ll:bg-black"],
 html.mn-enabled:not(.mn-no-addons) .ll-theme-boundary [class*="ll:bg-black"] {
   background-color: var(--mn-bg-glass) !important;
 }
 
-/* Tame harsh blue highlight tiles inside Lootlog Timers (e.g. pinned/selected bosses) */
 html.mn-enabled:not(.mn-no-addons) #lootlog-root [class*="ll:bg-blue-"],
 html.mn-enabled:not(.mn-no-addons) #lootlog-root [class*="ll:bg-sky-"],
 html.mn-enabled:not(.mn-no-addons) #lootlog-root [class*="ll:bg-indigo-"] {
@@ -65,7 +62,6 @@ html.mn-enabled:not(.mn-no-addons) #lootlog-root [class*="ll:bg-indigo-"] {
   border-color: var(--mn-border-accent) !important;
 }
 
-/* Harmonize white/gray borders inside Lootlog */
 html.mn-enabled:not(.mn-no-addons) #lootlog-root [class*="ll:border-white"],
 html.mn-enabled:not(.mn-no-addons) #lootlog-root [class*="ll:border-gray-"],
 html.mn-enabled:not(.mn-no-addons) #lootlog-root [class*="ll:border-neutral-"],
@@ -73,7 +69,6 @@ html.mn-enabled:not(.mn-no-addons) #lootlog-root [class*="ll:border-zinc-"] {
   border-color: var(--mn-border-default) !important;
 }
 
-/* Radix / shadcn Popovers, Tooltips, Menus & Tabs inside Lootlog */
 html.mn-enabled:not(.mn-no-addons) :is(#lootlog-root, .ll-theme-boundary) :is(
   [data-slot="tooltip-content"],
   [data-slot="popover-content"],
@@ -81,7 +76,7 @@ html.mn-enabled:not(.mn-no-addons) :is(#lootlog-root, .ll-theme-boundary) :is(
   [data-slot="combobox-content"]
 ) {
   background-color: var(--mn-bg-elevated) !important;
-  border: 1px solid var(--mn-border-strong) !important;
+  border: 1px solid var(--mn-border-gold) !important;
   border-radius: var(--mn-radius-md) !important;
   box-shadow: var(--mn-shadow-lg) !important;
   color: var(--mn-text-primary) !important;
@@ -93,8 +88,8 @@ html.mn-enabled:not(.mn-no-addons) :is(#lootlog-root, .ll-theme-boundary) :is(
   [data-slot="toggle-group-item"]
 ):is([data-active], [data-pressed], [aria-selected="true"]) {
   background-color: var(--mn-btn-pri-bot) !important;
-  border-color: var(--mn-btn-pri-border) !important;
-  color: var(--mn-text-primary) !important;
+  border-color: var(--mn-border-gold) !important;
+  color: var(--mn-gold-soft) !important;
 }
 
 html.mn-enabled:not(.mn-no-addons) :is(#lootlog-root, .ll-theme-boundary) input:not([type="checkbox"]):not([type="radio"]),
@@ -105,13 +100,12 @@ html.mn-enabled:not(.mn-no-addons) :is(#lootlog-root, .ll-theme-boundary) select
   color: var(--mn-text-primary) !important;
 }
 
-/* Keep Lootlog timer numbers & chat legible */
 html.mn-enabled:not(.mn-no-addons) #lootlog-root :is(.ll\:text-red-500, .ll\:text-red-400) {
-  color: #cf6e83 !important;
+  color: #d6768c !important;
 }
 html.mn-enabled:not(.mn-no-addons) #lootlog-root :is(.ll\:text-orange-400, .ll\:text-amber-400, .ll\:text-yellow-400) {
-  color: #d6b274 !important;
+  color: #e0be7c !important;
 }
 html.mn-enabled:not(.mn-no-addons) #lootlog-root :is(.ll\:text-green-400, .ll\:text-emerald-400) {
-  color: #6ab594 !important;
+  color: #72bd9c !important;
 }

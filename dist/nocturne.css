@@ -1,130 +1,138 @@
-/*! Margonem Nocturne Theme v3.0.0 | Muted Dark Violet | MIT License */
+/*! Margonem Nocturne Theme v4.0.0 | Muted Dark Violet | MIT License */
 
 /* ==========================================================================
-   MARGONEM NOCTURNE v3.0 — 00: DESIGN TOKENS & TYPOGRAPHY
-   Muted Obsidian-Violet • 0 Heavy PNGs • 0 Backdrop-Filter Lag • 60+ FPS
-   Scoped cleanly to html.mn-enabled for instant, leak-free toggle (Alt+Shift+N)
+   MARGONEM NOCTURNE v4.0 "COZY TWILIGHT" — 00: DESIGN TOKENS & TYPOGRAPHY
+   Warm Velvet Plum • Soft Candlelight Gold • Gentle Lavender • 0 PNGs • 60+ FPS
    ========================================================================== */
 
 html.mn-enabled {
-  /* --- Surfaces (Deep Muted Obsidian-Violet — Calm, Clean, Eye-Friendly) --- */
-  --mn-bg-deep:         #0e0c15;
-  --mn-bg-base:         #14111e;
-  --mn-bg-elevated:     #1b1728;
-  --mn-bg-surface:      #231e34;
-  --mn-bg-hover:        #2d2642;
-  --mn-bg-active:       #362e50;
-  --mn-bg-glass:        rgba(20, 17, 30, 0.94);
-  --mn-bg-glass-heavy:  rgba(14, 12, 21, 0.97);
-  --mn-bg-scrim:        rgba(6, 4, 12, 0.74);
+  /* --- Cozy Warm Velvet-Plum Surfaces (Alive, Inviting, Zero Cold Dead Gray) --- */
+  --mn-bg-deep:         #110d1b;
+  --mn-bg-base:         #181226;
+  --mn-bg-elevated:     #211933;
+  --mn-bg-surface:      #2a2040;
+  --mn-bg-hover:        #34284e;
+  --mn-bg-active:       #3d2f5c;
+  --mn-bg-glass:        rgba(24, 18, 38, 0.95);
+  --mn-bg-glass-heavy:  rgba(17, 13, 27, 0.97);
+  --mn-bg-scrim:        rgba(9, 6, 17, 0.72);
 
-  /* --- Borders & Hairlines (Crisp 1px Restrained Lavender-Slate) --- */
-  --mn-border-subtle:   rgba(158, 144, 206, 0.14);
-  --mn-border-default:  rgba(158, 144, 206, 0.25);
-  --mn-border-strong:   rgba(158, 144, 206, 0.38);
-  --mn-border-accent:   rgba(134, 114, 198, 0.56);
+  /* --- Cozy Ambient Sheen (1 Lightweight Radial Gradient — Zero GPU Cost!) --- */
+  --mn-cozy-sheen:      radial-gradient(ellipse 85% 42% at 50% 0%, rgba(176, 136, 232, 0.11) 0%, transparent 72%);
+  --mn-cozy-header-bg:  linear-gradient(180deg, #2d2244 0%, #201832 100%);
 
-  /* --- Primary Accent (Restrained Dark Amethyst — Zero Neon, Zero Pastel) --- */
-  --mn-accent:          #645299;
-  --mn-accent-hover:    #7864b2;
-  --mn-accent-pressed:  #51427d;
-  --mn-accent-soft:     rgba(116, 97, 178, 0.22);
-  --mn-accent-softer:   rgba(116, 97, 178, 0.10);
-  --mn-accent-text:     #cfc4ea;
+  /* --- Borders (Soft Lavender-Plum + Subtle Warm Candlelight Gold) --- */
+  --mn-border-subtle:   rgba(178, 154, 224, 0.15);
+  --mn-border-default:  rgba(178, 154, 224, 0.26);
+  --mn-border-strong:   rgba(186, 162, 232, 0.40);
+  --mn-border-accent:   rgba(164, 134, 222, 0.56);
+  --mn-border-gold:     rgba(223, 190, 127, 0.34);
+  --mn-border-gold-hi:  rgba(223, 190, 127, 0.55);
 
-  /* --- Restrained Slate-Violet Buttons (Never Plastic Bright Purple) --- */
-  --mn-btn-top:         #252038;
-  --mn-btn-bot:         #1c172b;
-  --mn-btn-hover-top:   #302948;
-  --mn-btn-hover-bot:   #241e38;
-  --mn-btn-border:      rgba(158, 144, 206, 0.28);
-  --mn-btn-pri-top:     #352b54;
-  --mn-btn-pri-bot:     #282042;
-  --mn-btn-pri-hover:   #413566;
-  --mn-btn-pri-border:  #625096;
+  /* --- Primary & Warm Cozy Accents (Never Neon, Never Sterile) --- */
+  --mn-accent:          #785da8;
+  --mn-accent-hover:    #9073c4;
+  --mn-accent-pressed:  #61498c;
+  --mn-accent-soft:     rgba(136, 108, 196, 0.22);
+  --mn-accent-softer:   rgba(136, 108, 196, 0.11);
+  --mn-accent-text:     #e0d0fa;
+  --mn-gold-soft:       #e0c082;
+  --mn-gold-dim:        #bda068;
 
-  /* --- Text Hierarchy --- */
-  --mn-text-primary:    #e7e2f4;
-  --mn-text-secondary:  #a89fbe;
-  --mn-text-muted:      #756c8e;
-  --mn-text-disabled:   #524b66;
+  /* --- Cozy Buttons (Warm Plum-Velvet, Single Crisp Hairline) --- */
+  --mn-btn-top:         #2c2243;
+  --mn-btn-bot:         #211934;
+  --mn-btn-hover-top:   #382b54;
+  --mn-btn-hover-bot:   #291f40;
+  --mn-btn-border:      rgba(178, 154, 224, 0.30);
+  --mn-btn-pri-top:     #3e2f61;
+  --mn-btn-pri-bot:     #2d2247;
+  --mn-btn-pri-hover:   #4b3a73;
+  --mn-btn-pri-border:  rgba(223, 190, 127, 0.42);
 
-  /* --- Semantic & Resource Colors (Harmonized, Non-Glaring) --- */
-  --mn-hp-top:          #a63550;
-  --mn-hp-bot:          #651c2f;
-  --mn-exp-start:       #5a4991;
-  --mn-exp-end:         #826cc4;
-  --mn-mana-start:      #395782;
-  --mn-mana-end:        #527ab3;
-  --mn-energy-start:    #366b70;
-  --mn-energy-end:      #4f9499;
-  --mn-gold:            #d6b470;
-  --mn-sl:              #b698e0;
-  --mn-success:         #5fa888;
-  --mn-success-bg:      rgba(95, 168, 136, 0.16);
-  --mn-warning:         #d1ab6f;
-  --mn-warning-bg:      rgba(209, 171, 111, 0.15);
-  --mn-danger:          #c76077;
-  --mn-danger-bg:       #381c28;
-  --mn-danger-border:   #783952;
-  --mn-info:            #6d99c9;
+  /* --- Warm Cream-Lavender Typography --- */
+  --mn-text-primary:    #f2ecf9;
+  --mn-text-secondary:  #b8aad1;
+  --mn-text-muted:      #82749e;
+  --mn-text-disabled:   #5b5073;
+
+  /* --- Semantic & Resource Colors (Warm Cozy RPG Palette) --- */
+  --mn-hp-top:          #be405e;
+  --mn-hp-bot:          #701d35;
+  --mn-exp-start:       #6d55a6;
+  --mn-exp-end:         #9e82de;
+  --mn-mana-start:      #426496;
+  --mn-mana-end:        #618cc9;
+  --mn-energy-start:    #3f787d;
+  --mn-energy-end:      #5ca3a8;
+  --mn-gold:            #e2c078;
+  --mn-sl:              #c9a6f2;
+  --mn-success:         #69b594;
+  --mn-success-bg:      rgba(105, 181, 148, 0.16);
+  --mn-warning:         #deb571;
+  --mn-warning-bg:      rgba(222, 181, 113, 0.15);
+  --mn-danger:          #d16980;
+  --mn-danger-bg:       #3d1e2e;
+  --mn-danger-border:   #85405c;
+  --mn-info:            #7aa6d6;
 
   /* --- Margonem Item Rarities --- */
-  --mn-rarity-common:    #9f97b4;
-  --mn-rarity-unique:    #dfc06b;
-  --mn-rarity-heroic:    #6da4dc;
-  --mn-rarity-upgraded:  #be80da;
-  --mn-rarity-legendary: #e0844e;
-  --mn-rarity-artefact:  #d65b6b;
-  --mn-rarity-pursuit:   #63ba8c;
+  --mn-rarity-common:    #a79dbc;
+  --mn-rarity-unique:    #e6c670;
+  --mn-rarity-heroic:    #73ace6;
+  --mn-rarity-upgraded:  #c686e3;
+  --mn-rarity-legendary: #e88b54;
+  --mn-rarity-artefact:  #dc6273;
+  --mn-rarity-pursuit:   #6bc294;
 
   /* --- Typography --- */
   --mn-font-sans: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   --mn-font-ui:   Arimo, 'Plus Jakarta Sans', Arial, sans-serif;
   --mn-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 
-  /* --- Geometry & Elevation (Single-Layer, GPU-Friendly) --- */
+  /* --- Geometry & Elevation --- */
   --mn-radius-xs:   4px;
-  --mn-radius-sm:   5px;
-  --mn-radius-md:   8px;
-  --mn-radius-lg:   10px;
+  --mn-radius-sm:   6px;
+  --mn-radius-md:   9px;
+  --mn-radius-lg:   11px;
   --mn-radius-pill: 999px;
-  --mn-shadow-sm:   0 2px 8px rgba(4, 2, 10, 0.42);
-  --mn-shadow-md:   0 8px 24px rgba(4, 2, 10, 0.58);
-  --mn-shadow-lg:   0 14px 36px rgba(3, 1, 9, 0.72);
-  --mn-ease:        110ms ease-out;
+  --mn-shadow-sm:   0 3px 10px rgba(7, 4, 15, 0.44);
+  --mn-shadow-md:   0 10px 28px rgba(6, 3, 14, 0.58);
+  --mn-shadow-lg:   0 16px 40px rgba(5, 2, 12, 0.72);
+  --mn-ease:        120ms ease-out;
 }
 
-/* Preset 2: Deep Amethyst */
+/* Preset 2: Velvet Berry (warmer plum + richer rose-gold glow) */
 html.mn-enabled.mn-accent-deep {
-  --mn-accent:          #735cb5;
-  --mn-accent-hover:    #8870cf;
-  --mn-btn-pri-top:     #3f3166;
-  --mn-btn-pri-bot:     #2f244f;
-  --mn-btn-pri-hover:   #4d3c7a;
-  --mn-btn-pri-border:  #755eb8;
-  --mn-border-accent:   rgba(148, 120, 224, 0.60);
-  --mn-accent-text:     #dcd0f8;
+  --mn-bg-base:         #1c1328;
+  --mn-bg-elevated:     #261a36;
+  --mn-bg-surface:      #312246;
+  --mn-accent:          #8a63b8;
+  --mn-accent-hover:    #a27ad1;
+  --mn-gold-soft:       #ebca8a;
+  --mn-border-gold:     rgba(235, 202, 138, 0.42);
+  --mn-btn-pri-top:     #49326b;
+  --mn-btn-pri-bot:     #362452;
+  --mn-btn-pri-border:  rgba(235, 202, 138, 0.48);
 }
 
-/* Preset 3: Midnight Slate (ultra-subtle graphite + whisper of violet) */
+/* Preset 3: Moonlit Slate (calm muted graphite-plum) */
 html.mn-enabled.mn-accent-slate {
-  --mn-bg-deep:         #0d0d12;
-  --mn-bg-base:         #14141b;
-  --mn-bg-elevated:     #1a1a24;
-  --mn-bg-surface:      #22222f;
-  --mn-bg-glass:        rgba(20, 20, 27, 0.95);
-  --mn-accent:          #6c6690;
-  --mn-accent-hover:    #8079a8;
-  --mn-btn-pri-top:     #2a293d;
-  --mn-btn-pri-bot:     #201f30;
-  --mn-btn-pri-hover:   #35344c;
-  --mn-btn-pri-border:  #59547d;
-  --mn-border-default:  rgba(160, 158, 188, 0.22);
-  --mn-accent-text:     #cdcadd;
+  --mn-bg-deep:         #0f0e15;
+  --mn-bg-base:         #161520;
+  --mn-bg-elevated:     #1e1c2b;
+  --mn-bg-surface:      #272538;
+  --mn-bg-glass:        rgba(22, 21, 32, 0.95);
+  --mn-accent:          #746c9e;
+  --mn-accent-hover:    #8a81ba;
+  --mn-gold-soft:       #d4bc8c;
+  --mn-border-gold:     rgba(212, 188, 140, 0.24);
+  --mn-btn-pri-top:     #302e47;
+  --mn-btn-pri-bot:     #242236;
+  --mn-btn-pri-border:  rgba(178, 168, 214, 0.36);
 }
 
-/* Performance Mode: Zero shadows & zero transitions for max FPS on wars/low-end PCs */
+/* Performance Mode: Zero shadows & zero transitions */
 html.mn-enabled.mn-perf,
 html.mn-enabled.mn-perf * {
   --mn-shadow-sm: none !important;
@@ -135,7 +143,7 @@ html.mn-enabled.mn-perf * {
   animation: none !important;
 }
 
-/* Base Font (Preserve Arimo on buttons/tabs/HUD numbers so native NI line-height never shifts) */
+/* Base Font */
 html.mn-enabled body,
 html.mn-enabled .game-window-positioner,
 html.mn-enabled .border-window,
@@ -172,9 +180,9 @@ html.mn-enabled ::selection {
 }
 
 /* ==========================================================================
-   MARGONEM NOCTURNE v3.0 — 01: ALL MARGONEM NI BARS, COLUMNS, HUD & HP ORB
-   Verified exact Margonem NI selectors — ZERO default brown/metal bars!
-   ZERO filter on parent HUD containers — HP orb stays locked & velvet crimson!
+   MARGONEM NOCTURNE v4.0 "COZY TWILIGHT" — 01: BARS, COLUMNS, HUD, STATS & ORB
+   Warm velvet-plum bars with soft candlelight-gold hairlines, cozy potion orb,
+   sleek Rozwiń/Zwiń button, and solid cozy extended-stats panel!
    ========================================================================== */
 
 /* --- Page & Viewport Backdrop --- */
@@ -194,29 +202,28 @@ html.mn-enabled .game-window-positioner .window-mode-border {
 }
 
 /* ==========================================================================
-   1. TOP BAR & TOP CENTER HUD PLATE (Zero Overlap, Zero Default Metal Bar!)
+   1. TOP BAR & TOP CENTER HUD PLATE (Cozy Twilight Velvet + Soft Gold Rim)
    ========================================================================== */
 
-/* Full-width Top Bar Background Strip */
 html.mn-enabled .layer.interface-layer .positioner.top > .bg,
 html.mn-enabled .interface-layer > .top.positioner > .bg {
   background-color: var(--mn-bg-base) !important;
-  background-image: linear-gradient(180deg, #1b1729 0%, #120f1c 100%) !important;
+  background-image: linear-gradient(180deg, #251b38 0%, #161124 100%) !important;
   border-image: none !important;
-  border-bottom: 1px solid var(--mn-border-default) !important;
-  box-shadow: 0 2px 10px rgba(4, 2, 10, 0.50) !important;
+  border: none !important;
+  border-bottom: 1px solid var(--mn-border-gold) !important;
+  box-shadow: 0 2px 12px rgba(6, 3, 14, 0.52) !important;
 }
 
-/* Top Center Hero/Map/Gold/SŁ Plate (342x65 — paint-only, preserves exact coords!) */
 html.mn-enabled .layer.interface-layer .positioner.top .hud-container,
 html.mn-enabled .interface-layer .hud-container {
-  background-color: var(--mn-bg-base) !important;
-  background-image: linear-gradient(180deg, #201b30 0%, #14111f 100%) !important;
+  background-color: var(--mn-bg-elevated) !important;
+  background-image: var(--mn-cozy-sheen), linear-gradient(180deg, #291f3e 0%, #191328 100%) !important;
   border-image: none !important;
-  border: 1px solid var(--mn-border-default) !important;
+  border: 1px solid var(--mn-border-gold) !important;
   border-top: none !important;
-  border-radius: 0 0 var(--mn-radius-lg) var(--mn-radius-lg) !important;
-  box-shadow: var(--mn-shadow-sm), inset 0 -1px 0 rgba(158, 144, 206, 0.14) !important;
+  border-radius: 0 0 12px 12px !important;
+  box-shadow: var(--mn-shadow-sm), inset 0 -1px 0 rgba(223, 190, 127, 0.16) !important;
 }
 
 html.mn-enabled .interface-layer .hud-container .heroname,
@@ -229,7 +236,7 @@ html.mn-enabled .interface-layer .hud-container .hero-data .heroname {
 html.mn-enabled .interface-layer .hud-container .location,
 html.mn-enabled .interface-layer .hud-container .map-data .location,
 html.mn-enabled .interface-layer .hud-container .world-name {
-  color: var(--mn-accent-text) !important;
+  color: var(--mn-gold-soft) !important;
   text-shadow: 0 1px 2px rgba(0, 0, 0, 0.8) !important;
 }
 
@@ -254,40 +261,38 @@ html.mn-enabled .interface-layer .hud-container .btn-min {
 
 html.mn-enabled .interface-layer .hud-container .btn-min:hover {
   background-color: var(--mn-btn-hover-top) !important;
-  border-color: var(--mn-border-accent) !important;
+  border-color: var(--mn-border-gold-hi) !important;
 }
 
-/* Top Matchmaking Queue Timer Pill */
 html.mn-enabled .layer.interface-layer .positioner.top .matchmaking-timer {
   background-color: var(--mn-bg-elevated) !important;
   background-image: none !important;
-  border: 1px solid var(--mn-border-accent) !important;
+  border: 1px solid var(--mn-border-gold) !important;
   border-radius: var(--mn-radius-sm) !important;
-  color: var(--mn-text-primary) !important;
+  color: var(--mn-gold-soft) !important;
 }
 
 /* ==========================================================================
-   2. BOTTOM BAR, HP ORB (100% LOCKED IN SOCKET), EXP/ENERGY/MANA & HOTBAR 1-8
+   2. BOTTOM BAR, COZY POTION HP ORB, EXP/ENERGY/MANA & HOTBAR 1-8
    ========================================================================== */
 
-/* Full-width Bottom Bar Background Strip + Side Widget Wing Extensions */
 html.mn-enabled .layer.interface-layer .positioner.bottom > .bg,
 html.mn-enabled .interface-layer > .bottom.positioner > .bg {
   background-color: var(--mn-bg-base) !important;
-  background-image: linear-gradient(180deg, #191526 0%, #100d19 100%) !important;
+  background-image: linear-gradient(180deg, #211834 0%, #130e20 100%) !important;
   border-image: none !important;
-  border-top: 1px solid var(--mn-border-default) !important;
-  box-shadow: 0 -2px 12px rgba(4, 2, 10, 0.55) !important;
+  border: none !important;
+  border-top: 1px solid var(--mn-border-gold) !important;
+  box-shadow: 0 -2px 14px rgba(6, 3, 14, 0.56) !important;
 }
 
 html.mn-enabled .layer.interface-layer .positioner.bottom .bg-additional-widget-left,
 html.mn-enabled .layer.interface-layer .positioner.bottom .bg-additional-widget-right {
   background-color: var(--mn-bg-base) !important;
-  background-image: linear-gradient(180deg, #1a1628 0%, #110e1a 100%) !important;
+  background-image: linear-gradient(180deg, #221936 0%, #140f22 100%) !important;
   border-top: 1px solid var(--mn-border-default) !important;
 }
 
-/* Central Bottom Panel Plate — replaces bulky silver/brown chrome wings cleanly! */
 html.mn-enabled .bottom-panel-of-bottom-positioner .bottom-panel-graphic,
 html.mn-enabled .interface-layer .bottom-panel-graphic {
   background-image: none !important;
@@ -296,41 +301,40 @@ html.mn-enabled .interface-layer .bottom-panel-graphic {
   pointer-events: none !important;
 }
 
-/* Clean Obsidian-Violet Central Console Deck behind slots & bars (never shifts orb!) */
 html.mn-enabled .bottom-panel-of-bottom-positioner {
   background-image: none !important;
   filter: none !important;
 }
 
+/* Cozy Velvet-Plum Central Console Deck with Soft Candlelight-Gold Rim */
 html.mn-enabled .bottom-panel-of-bottom-positioner::before {
   content: "";
   position: absolute;
-  left: 16px;
-  right: 16px;
+  left: 14px;
+  right: 14px;
   bottom: 0;
   height: 76px;
-  background: linear-gradient(180deg, #1d182c 0%, #13101d 100%);
-  border: 1px solid var(--mn-border-default);
+  background: var(--mn-cozy-sheen), linear-gradient(180deg, #271d3d 0%, #161124 100%);
+  border: 1px solid var(--mn-border-gold);
   border-bottom: none;
-  border-radius: 12px 12px 0 0;
-  box-shadow: 0 -4px 18px rgba(4, 2, 10, 0.55), inset 0 1px 0 rgba(190, 175, 230, 0.08);
+  border-radius: 14px 14px 0 0;
+  box-shadow: 0 -4px 20px rgba(6, 3, 14, 0.58), inset 0 1px 0 rgba(255, 232, 190, 0.12);
   pointer-events: none;
   z-index: 0;
 }
 
-/* HP Orb (100%): ZERO filter on parent! Exact native geometry preserved! */
+/* HP Potion Orb — Warm Ruby-Berry Velvet framed by Delicate Antique Gold Ring */
 html.mn-enabled .bottom-panel-of-bottom-positioner .hp-indicator-wrapper {
   border-radius: 50% !important;
-  background: radial-gradient(circle at 50% 42%, #1d1528 0%, #0d0a14 100%) !important;
+  background: radial-gradient(circle at 50% 42%, #261834 0%, #100b1a 100%) !important;
   box-shadow:
-    0 0 0 2px #14111e,
-    0 0 0 3px var(--mn-border-accent),
-    0 4px 16px rgba(4, 2, 10, 0.72) !important;
+    0 0 0 2px #181226,
+    0 0 0 3.5px var(--mn-border-gold-hi),
+    0 4px 18px rgba(184, 61, 91, 0.24) !important;
   overflow: hidden !important;
   filter: none !important;
 }
 
-/* Keep native inline height (real HP%) intact, refine blood to rich velvet wine-crimson */
 html.mn-enabled .bottom-panel-of-bottom-positioner .hp-indicator .blood {
   background-image: linear-gradient(180deg, var(--mn-hp-top) 0%, var(--mn-hp-bot) 100%) !important;
   background-color: var(--mn-hp-bot) !important;
@@ -343,21 +347,21 @@ html.mn-enabled .bottom-panel-of-bottom-positioner .hp-indicator .blood-frame {
 
 html.mn-enabled .bottom-panel-of-bottom-positioner .glass,
 html.mn-enabled .bottom-panel .hp-indicator-wrapper > .glass {
-  background-image: radial-gradient(circle at 36% 26%, rgba(255, 255, 255, 0.16) 0%, rgba(255, 255, 255, 0.03) 38%, rgba(8, 5, 16, 0.36) 100%) !important;
+  background-image: radial-gradient(circle at 34% 24%, rgba(255, 240, 220, 0.22) 0%, rgba(255, 240, 220, 0.04) 36%, rgba(10, 5, 18, 0.34) 100%) !important;
   border-radius: 50% !important;
-  box-shadow: inset 0 1px 3px rgba(255, 255, 255, 0.18), inset 0 -4px 10px rgba(6, 3, 12, 0.6) !important;
+  box-shadow: inset 0 1px 4px rgba(255, 236, 200, 0.24), inset 0 -4px 10px rgba(8, 3, 14, 0.56) !important;
 }
 
 html.mn-enabled .bottom-panel-of-bottom-positioner .hp-indicator .hpp,
 html.mn-enabled .bottom-panel-of-bottom-positioner .hp-indicator .hpp .value {
   position: relative;
   z-index: 3;
-  color: #f4eefc !important;
+  color: #faf4ff !important;
   font-weight: 700 !important;
-  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.92) !important;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.90) !important;
 }
 
-/* EXP Bars & Battle Energy/Mana Bars */
+/* EXP, Energy & Mana Bars */
 html.mn-enabled .interface-layer .exp-bar-wrapper .exp-progress .overlay,
 html.mn-enabled .bottom-panel .exp-progress > .overlay,
 html.mn-enabled .battle-bars-wrapper .battle-bar .background,
@@ -383,7 +387,7 @@ html.mn-enabled .interface-layer .exp-bar-wrapper .exp-progress .progress .inner
 }
 
 html.mn-enabled .interface-layer .exp-bar-wrapper .exp-progress .progress.noexp .inner {
-  background-image: linear-gradient(90deg, #3c364d, #524b69) !important;
+  background-image: linear-gradient(90deg, #433a59, #5c5078) !important;
 }
 
 html.mn-enabled .battle-bars-wrapper .battle-bar.energy .bar-overflow .inner {
@@ -394,18 +398,17 @@ html.mn-enabled .battle-bars-wrapper .battle-bar.mana .bar-overflow .inner {
   background-image: linear-gradient(90deg, var(--mn-mana-start), var(--mn-mana-end)) !important;
 }
 
-/* EXP % & TTL Capsules */
 html.mn-enabled .bottom-panel-of-bottom-positioner .pointer-exp,
 html.mn-enabled .bottom-panel-of-bottom-positioner .pointer-ttl,
 html.mn-enabled .battle-bars-wrapper .battle-bar .values {
   background-color: var(--mn-bg-deep) !important;
-  border: 1px solid var(--mn-border-default) !important;
+  border: 1px solid var(--mn-border-gold) !important;
   border-radius: var(--mn-radius-xs) !important;
-  color: var(--mn-accent-text) !important;
+  color: var(--mn-gold-soft) !important;
   text-shadow: none !important;
 }
 
-/* Hotbar Slots 1-8 & Battle Skill Slots 0-7 */
+/* Hotbar Slots 1-8 & Battle Skill Slots */
 html.mn-enabled .bottom-panel-of-bottom-positioner .usable-slot,
 html.mn-enabled .bottom-panel-of-bottom-positioner .skill-usable-slot {
   background-color: var(--mn-bg-deep) !important;
@@ -419,17 +422,17 @@ html.mn-enabled .bottom-panel-of-bottom-positioner .skill-usable-slot {
 html.mn-enabled .bottom-panel-of-bottom-positioner .usable-slot:hover,
 html.mn-enabled .bottom-panel-of-bottom-positioner .skill-usable-slot:hover {
   background-color: var(--mn-bg-elevated) !important;
-  border-color: var(--mn-border-accent) !important;
+  border-color: var(--mn-border-gold-hi) !important;
 }
 
 html.mn-enabled .bottom-panel-of-bottom-positioner .usable-slot::before {
-  color: var(--mn-text-muted) !important;
+  color: var(--mn-gold-dim) !important;
   font-family: var(--mn-font-mono);
   text-shadow: 0 1px 2px #000 !important;
 }
 
 /* ==========================================================================
-   3. LEFT & RIGHT COLUMNS (Chat, Stats, EQ, Bags, Pure-CSS 33x33 Inventory Grid)
+   3. LEFT & RIGHT COLUMNS, EXTENDED STATS PANEL, EQ, BAGS & 33x33 GRID
    ========================================================================== */
 
 html.mn-enabled .layer.interface-layer .main-column,
@@ -438,19 +441,19 @@ html.mn-enabled .layer.interface-layer .main-column.right-column,
 html.mn-enabled .chat-size-1 .layer.interface-layer .main-column.left-column,
 html.mn-enabled .chat-size-2 .layer.interface-layer .main-column.left-column {
   background-color: var(--mn-bg-base) !important;
-  background-image: linear-gradient(180deg, #171324 0%, #120f1b 100%) !important;
+  background-image: linear-gradient(180deg, #1d162e 0%, #151022 100%) !important;
   border-image: none !important;
   color: var(--mn-text-primary);
 }
 
-/* Replace 10px default brown/metal vertical side-column divider rails */
+/* Clean Cozy Vertical Column Rails */
 html.mn-enabled .interface-layer .left-column.main-column > .border,
 html.mn-enabled .layer.interface-layer .main-column.left-column > .border {
   background-color: var(--mn-bg-elevated) !important;
   background-image: none !important;
   border-image: none !important;
-  border-right: 1px solid var(--mn-border-default) !important;
-  border-left: 1px solid var(--mn-border-subtle) !important;
+  border: none !important;
+  border-right: 1px solid var(--mn-border-gold) !important;
 }
 
 html.mn-enabled .interface-layer .right-column.main-column > .border,
@@ -458,34 +461,89 @@ html.mn-enabled .layer.interface-layer .main-column.right-column > .border {
   background-color: var(--mn-bg-elevated) !important;
   background-image: none !important;
   border-image: none !important;
-  border-left: 1px solid var(--mn-border-default) !important;
-  border-right: 1px solid var(--mn-border-subtle) !important;
+  border: none !important;
+  border-left: 1px solid var(--mn-border-gold) !important;
 }
 
-/* Right Column — Stats Panel ("STATYSTYKI") */
+/* Right Column — STATYSTYKI & Sleek Compact Rozwiń / Zwiń Button (No Double Border!) */
 html.mn-enabled .game-window-positioner .character_wrapper .stats-wrapper,
 html.mn-enabled .interface-layer .stats-wrapper,
 html.mn-enabled .game-window-positioner .character_wrapper .stats-light-mode {
   background-color: var(--mn-bg-elevated) !important;
-  background-image: none !important;
+  background-image: var(--mn-cozy-sheen) !important;
   border-image: none !important;
-  border: 1px solid var(--mn-border-subtle) !important;
+  border: 1px solid var(--mn-border-default) !important;
   border-radius: var(--mn-radius-sm) !important;
 }
 
+html.mn-enabled .interface-layer .stats-wrapper .header-title-wrapper,
 html.mn-enabled .interface-layer .stats-wrapper .header-title-wrapper .interface-element-active-card-background-stretch,
 html.mn-enabled .interface-layer .stats-wrapper .header-title {
   background-color: var(--mn-bg-surface) !important;
   background-image: none !important;
   border-image: none !important;
-  border-color: transparent !important;
-  color: var(--mn-accent-text) !important;
+  border: none !important;
+  border-bottom: 1px solid var(--mn-border-subtle) !important;
+  color: var(--mn-gold-soft) !important;
+  letter-spacing: 0.04em;
   text-shadow: none !important;
 }
 
 html.mn-enabled .interface-layer .stats-wrapper .stats-list li:not(.resists) .value,
 html.mn-enabled .interface-layer .stats-wrapper .stats-list li:not(.resists) .value .stat {
   color: var(--mn-text-primary) !important;
+}
+
+/* Fix bulky double-bordered Rozwiń / Zwiń button! */
+html.mn-enabled .character_wrapper .stats-wrapper .stats-button {
+  background: transparent !important;
+  background-image: none !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+html.mn-enabled .character_wrapper .stats-wrapper .stats-button .button,
+html.mn-enabled .character_wrapper .stats-wrapper .button {
+  background-image: linear-gradient(180deg, var(--mn-btn-top) 0%, var(--mn-btn-bot) 100%) !important;
+  border: 1px solid var(--mn-border-gold) !important;
+  border-radius: var(--mn-radius-xs) !important;
+  color: var(--mn-gold-soft) !important;
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  box-shadow: none !important;
+}
+
+html.mn-enabled .character_wrapper .stats-wrapper .button:hover {
+  background-image: linear-gradient(180deg, var(--mn-btn-hover-top) 0%, var(--mn-btn-hover-bot) 100%) !important;
+  border-color: var(--mn-border-gold-hi) !important;
+  color: #fff6e0 !important;
+}
+
+/* FIX: Expanded Extended-Stats Drawer (Solid Warm Velvet-Plum, No Metallic Left Rail!) */
+html.mn-enabled .extended-stats,
+html.mn-enabled .extended-stats .scroll-pane,
+html.mn-enabled .extended-stats .scroll-wrapper {
+  background-color: var(--mn-bg-glass) !important;
+  background-image: var(--mn-cozy-sheen) !important;
+  border-image: none !important;
+  border-left: 1px solid var(--mn-border-gold) !important;
+  box-shadow: -6px 0 24px rgba(5, 2, 12, 0.62) !important;
+  color: var(--mn-text-primary) !important;
+}
+
+html.mn-enabled .extended-stats .border,
+html.mn-enabled .extended-stats > .border {
+  background-color: var(--mn-bg-elevated) !important;
+  background-image: none !important;
+  border-image: none !important;
+  border-left: 1px solid var(--mn-border-gold) !important;
+}
+
+html.mn-enabled .extended-stats .stats-section .section-header,
+html.mn-enabled .extended-stats .stats-section h3,
+html.mn-enabled .extended-stats .stats-section .header {
+  color: var(--mn-gold-soft) !important;
+  border-bottom-color: var(--mn-border-subtle) !important;
 }
 
 html.mn-enabled .character_wrapper .pvp-btn {
@@ -500,7 +558,7 @@ html.mn-enabled .character_wrapper .pvp-btn.fight {
   border-color: var(--mn-danger-border) !important;
 }
 
-/* Right Column — Equipment Slots (8+1) & Outlines */
+/* Right Column — Equipment Slots (8+1) */
 html.mn-enabled .interface-layer .equipment-wrapper,
 html.mn-enabled .interface-element-equipment,
 html.mn-enabled .interface-element-equipment-with-additional-bag {
@@ -528,7 +586,7 @@ html.mn-enabled .interface-element-equipment .eq-slot {
   box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.5) !important;
 }
 
-/* Right Column — Bag Tabs & Pure-CSS 33x33px Inventory Grid (ZERO PNG!) */
+/* Right Column — Bag Tabs & Pure-CSS 33x33px Inventory Grid */
 html.mn-enabled .interface-layer .bags-navigation-bg,
 html.mn-enabled .game-window-positioner .inventory_wrapper .bags-navigation-bg {
   background-color: var(--mn-bg-elevated) !important;
@@ -546,17 +604,16 @@ html.mn-enabled .interface-layer .bags-navigation-bg .bag-slot-wrapper {
 }
 
 html.mn-enabled .interface-layer .bags-navigation .item.bag.active {
-  box-shadow: inset 0 0 0 1.5px var(--mn-accent-hover) !important;
+  box-shadow: inset 0 0 0 1.5px var(--mn-gold-soft) !important;
   border-radius: var(--mn-radius-xs);
 }
 
-/* Exact 33px x 33px Pure-CSS Inventory & Shop Grid (Replaces heavy slot PNGs!) */
 html.mn-enabled .game-window-positioner .inventory_wrapper .inventory-grid-bg,
 html.mn-enabled .interface-element-item-slot-grid-stretch {
   background-color: var(--mn-bg-deep) !important;
   background-image:
-    repeating-linear-gradient(0deg, rgba(158, 144, 206, 0.14) 0 1px, transparent 1px 33px),
-    repeating-linear-gradient(90deg, rgba(158, 144, 206, 0.14) 0 1px, transparent 1px 33px) !important;
+    repeating-linear-gradient(0deg, rgba(178, 154, 224, 0.14) 0 1px, transparent 1px 33px),
+    repeating-linear-gradient(90deg, rgba(178, 154, 224, 0.14) 0 1px, transparent 1px 33px) !important;
   background-size: 33px 33px !important;
   border-image: none !important;
   border: 1px solid var(--mn-border-default) !important;
@@ -582,7 +639,7 @@ html.mn-enabled .interface-element-grid-border-light {
   border: 1px solid var(--mn-border-subtle) !important;
 }
 
-/* Global Search Bar (.search-component has height:0 + border-width area!) */
+/* Search Bar (.search-component) */
 html.mn-enabled .search-component {
   background-color: var(--mn-bg-deep) !important;
   background-image: none !important;
@@ -596,7 +653,7 @@ html.mn-enabled .search-component {
 }
 
 html.mn-enabled .search-component:focus-within {
-  outline-color: var(--mn-accent-hover) !important;
+  outline-color: var(--mn-border-gold-hi) !important;
 }
 
 html.mn-enabled .search-component input {
@@ -636,7 +693,7 @@ html.mn-enabled .new-chat-window .chat-channel-card:hover {
 
 html.mn-enabled .new-chat-window .chat-channel-card.active {
   background-color: var(--mn-btn-pri-top) !important;
-  border-color: var(--mn-btn-pri-border) !important;
+  border-color: var(--mn-border-gold) !important;
 }
 
 html.mn-enabled .new-chat-window .chat-channel-not-read-counter {
@@ -668,7 +725,7 @@ html.mn-enabled .new-chat-window .magic-input-wrapper {
 }
 
 html.mn-enabled .new-chat-window .magic-input-wrapper:focus-within {
-  border-color: var(--mn-accent-hover) !important;
+  border-color: var(--mn-border-gold-hi) !important;
 }
 
 html.mn-enabled .new-chat-window .magic-input {
@@ -680,7 +737,7 @@ html.mn-enabled .new-chat-window .magic-input-placeholder {
 }
 
 /* ==========================================================================
-   5. WIDGET BUTTONS & SLIM DARK-VIOLET SCROLLBARS
+   5. WIDGET BUTTONS & SLIM COZY SCROLLBARS
    ========================================================================== */
 
 html.mn-enabled .widget-button,
@@ -690,7 +747,7 @@ html.mn-enabled .main-buttons-container .widget-button {
   border-image: none !important;
   border: 1px solid var(--mn-btn-border) !important;
   border-radius: var(--mn-radius-sm) !important;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 236, 200, 0.06) !important;
 }
 
 html.mn-enabled .widget-button::before,
@@ -702,7 +759,7 @@ html.mn-enabled .widget-button .background {
 
 html.mn-enabled .widget-button:hover {
   background-image: linear-gradient(180deg, var(--mn-btn-hover-top) 0%, var(--mn-btn-hover-bot) 100%) !important;
-  border-color: var(--mn-border-accent) !important;
+  border-color: var(--mn-border-gold) !important;
 }
 
 html.mn-enabled .widget-button.window-is-open,
@@ -710,7 +767,7 @@ html.mn-enabled .widget-button.active,
 html.mn-enabled .widget-button.violet,
 html.mn-enabled .widget-button.blink-violet {
   background-image: linear-gradient(180deg, var(--mn-btn-pri-top) 0%, var(--mn-btn-pri-bot) 100%) !important;
-  border-color: var(--mn-btn-pri-border) !important;
+  border-color: var(--mn-border-gold-hi) !important;
 }
 
 html.mn-enabled .widget-button.red {
@@ -726,23 +783,22 @@ html.mn-enabled .widget-button .amount {
   border-radius: var(--mn-radius-pill) !important;
 }
 
-/* Slim Scrollbars Everywhere */
 html.mn-enabled * {
   scrollbar-width: thin;
-  scrollbar-color: rgba(152, 136, 200, 0.32) transparent;
+  scrollbar-color: rgba(178, 154, 224, 0.32) transparent;
 }
 
 html.mn-enabled ::-webkit-scrollbar { width: 5px; height: 5px; }
 html.mn-enabled ::-webkit-scrollbar-track { background: transparent; }
 html.mn-enabled ::-webkit-scrollbar-thumb {
-  background: rgba(152, 136, 200, 0.30);
+  background: rgba(178, 154, 224, 0.30);
   border-radius: var(--mn-radius-pill);
 }
-html.mn-enabled ::-webkit-scrollbar-thumb:hover { background: rgba(152, 136, 200, 0.52); }
+html.mn-enabled ::-webkit-scrollbar-thumb:hover { background: rgba(223, 190, 127, 0.55); }
 
 html.mn-enabled .scroll-wrapper .scrollbar-wrapper,
 html.mn-enabled .scrollbar-wrapper {
-  background: rgba(12, 10, 18, 0.55) !important;
+  background: rgba(14, 10, 22, 0.52) !important;
   background-image: none !important;
   border: none !important;
   border-radius: var(--mn-radius-pill) !important;
@@ -750,63 +806,88 @@ html.mn-enabled .scrollbar-wrapper {
 
 html.mn-enabled .scrollbar-wrapper .background,
 html.mn-enabled .scrollbar-wrapper .arrow-up,
-html.mn-enabled .scrollbar-wrapper .arrow-down {
+html.mn-enabled .scrollbar-wrapper .arrow-down,
+html.mn-enabled .scrollbar-wrapper .track {
   background: transparent !important;
   background-image: none !important;
   border: none !important;
 }
 
-html.mn-enabled .scrollbar-wrapper .track,
 html.mn-enabled .scrollbar-wrapper .track .handle,
 html.mn-enabled .scrollbar-wrapper .handle {
+  background-color: rgba(178, 154, 224, 0.38) !important;
   background-image: none !important;
   border: none !important;
-}
-
-html.mn-enabled .scrollbar-wrapper .track .handle,
-html.mn-enabled .scrollbar-wrapper .handle {
-  background-color: rgba(152, 136, 200, 0.38) !important;
   border-radius: var(--mn-radius-pill) !important;
 }
 
 html.mn-enabled .scrollbar-wrapper .track .handle:hover,
 html.mn-enabled .scrollbar-wrapper .handle:hover {
-  background-color: var(--mn-accent-hover) !important;
+  background-color: var(--mn-gold-soft) !important;
 }
 
 /* ==========================================================================
-   MARGONEM NOCTURNE v3.0 — 02: WINDOW CHROME, INTERFACE-ELEMENT-* & CONTROLS
-   Kills 100% of native NI brown wood, parchment, gothic spikes, neon-green
-   checkboxes, and loud buttons across EVERY current & future NI window!
+   MARGONEM NOCTURNE v4.0 "COZY TWILIGHT" — 02: WINDOW CHROME & CONTROLS
+   FIXES ALL VISUAL DEFECTS FROM SCREENSHOTS:
+   1. Eliminates bright white 20px bottom-corner blocks & white tab outlines
+      by explicitly zeroing legacy border-width on all interface-element-*!
+   2. Adds a seamless solid Cozy Twilight titlebar behind .header-label & [×]
+      so NOTHING floats over a transparent map gap!
+   3. Warm candlelight-gold filigree (✦) + single-border sleek buttons!
    ========================================================================== */
 
 /* ==========================================================================
-   1. OPAQUE & TRANSPARENT .border-window / .c-window FRAMES
+   1. SEAMLESS COZY OPAQUE WINDOWS (Preserves NI border-width, Zero Gaps!)
    ========================================================================== */
 
 html.mn-enabled .border-window:not(.transparent):not(.tip-window),
 html.mn-enabled .c-window:not(.transparent).border-window {
-  background-color: var(--mn-bg-base) !important;
+  background-color: transparent !important;
   background-image: none !important;
   border-image: none !important;
-  border: 1px solid var(--mn-border-default) !important;
-  border-radius: var(--mn-radius-md) !important;
-  box-shadow: var(--mn-shadow-md), inset 0 1px 0 rgba(190, 175, 230, 0.08) !important;
+  border-image-source: none !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
   color: var(--mn-text-primary) !important;
+  isolation: isolate;
+  overflow: visible !important;
 }
 
-html.mn-enabled .c-window.window-on-peak:not(.transparent),
-html.mn-enabled .border-window.window-on-peak:not(.transparent) {
-  border-color: var(--mn-border-accent) !important;
-  box-shadow: var(--mn-shadow-lg), inset 0 1px 0 rgba(205, 190, 245, 0.12) !important;
+/* Single Unified Cozy Twilight Frame behind content, title, [×] AND bottom bar!
+   Covers native header zone & side margins seamlessly — ZERO floating title,
+   ZERO transparent corner gaps, ZERO white/black 20px bottom-corner strips! */
+html.mn-enabled .border-window:not(.transparent):not(.tip-window)::before,
+html.mn-enabled .c-window:not(.transparent).border-window::before {
+  content: "";
+  position: absolute;
+  top: -32px;
+  left: -10px;
+  right: -10px;
+  bottom: -10px;
+  background-color: var(--mn-bg-base);
+  background-image:
+    linear-gradient(180deg, #2e2246 0%, #221936 33px, rgba(223, 190, 127, 0.22) 33px, rgba(223, 190, 127, 0.22) 34px, transparent 34px),
+    var(--mn-cozy-sheen);
+  border: 1px solid var(--mn-border-gold);
+  border-radius: var(--mn-radius-lg);
+  box-shadow: var(--mn-shadow-lg), inset 0 1px 0 rgba(255, 236, 200, 0.16);
+  pointer-events: none;
+  z-index: -1;
+}
+
+html.mn-enabled .c-window.window-on-peak:not(.transparent)::before,
+html.mn-enabled .border-window.window-on-peak:not(.transparent)::before {
+  border-color: var(--mn-border-gold-hi);
+  box-shadow: var(--mn-shadow-lg), 0 0 0 1px rgba(223, 190, 127, 0.16), inset 0 1px 0 rgba(255, 236, 200, 0.20);
 }
 
 html.mn-enabled .border-window:not(.transparent) > .content,
 html.mn-enabled .c-window:not(.transparent) > .content,
 html.mn-enabled .border-window:not(.transparent) .inner-content {
-  background-color: var(--mn-bg-base) !important;
+  background-color: transparent !important;
   background-image: none !important;
   border-image: none !important;
+  border-color: transparent !important;
   color: var(--mn-text-primary);
 }
 
@@ -820,7 +901,7 @@ html.mn-enabled .border-window.transparent .border-image {
   box-shadow: var(--mn-shadow-sm) !important;
 }
 
-/* Strip Gothic Corner Spikes, Wooden Header Caps & Frame Overlays */
+/* Strip Gothic Spikes & Legacy Wood Frame Overlays */
 html.mn-enabled .border-window .header-label-positioner .header-label .left-decor,
 html.mn-enabled .border-window .header-label-positioner .header-label .right-decor,
 html.mn-enabled .border-window .close-button-corner-decor,
@@ -830,36 +911,52 @@ html.mn-enabled .border-window .corner-decor {
   background-image: none !important;
   background-color: transparent !important;
   border-image: none !important;
+  border: none !important;
   box-shadow: none !important;
 }
 
-/* Clean Window Header Plaque (No transform:scale blur, crisp 4-stop gradient!) */
+/* Window Title sits cleanly centered INSIDE the seamless Cozy Titlebar! */
 html.mn-enabled .border-window .header-label-positioner {
   z-index: 3;
 }
 
 html.mn-enabled .border-window:not(.transparent) .header-label-positioner .header-label,
 html.mn-enabled .interface-element-border-window-header-middle {
-  background-color: var(--mn-bg-elevated) !important;
-  background-image: linear-gradient(180deg, #241f36 0%, #191526 100%) !important;
+  background: transparent !important;
+  background-image: none !important;
   border-image: none !important;
-  border: 1px solid var(--mn-border-default) !important;
-  border-radius: var(--mn-radius-sm) !important;
-  box-shadow: 0 2px 8px rgba(4, 2, 10, 0.45), inset 0 1px 0 rgba(205, 190, 245, 0.10) !important;
+  border: none !important;
+  box-shadow: none !important;
 }
 
 html.mn-enabled .border-window .header-label-positioner .header-label .text,
 html.mn-enabled .border-window.transparent .header-label .text {
-  color: var(--mn-text-primary) !important;
+  color: var(--mn-gold-soft) !important;
   font-weight: 600 !important;
-  letter-spacing: 0.02em;
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.75) !important;
+  font-size: 12.5px !important;
+  letter-spacing: 0.03em;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.78) !important;
 }
 
-/* Clean Close Button (X) & Header Utility Buttons */
+/* Delicate Candlelight-Gold Star Filigree Flanking Opaque Window Titles (0 PNG!) */
+html.mn-enabled .border-window:not(.transparent) .header-label-positioner .header-label .text::before {
+  content: "✦ ";
+  color: rgba(224, 192, 130, 0.58);
+  font-size: 9.5px;
+  vertical-align: 1px;
+}
+
+html.mn-enabled .border-window:not(.transparent) .header-label-positioner .header-label .text::after {
+  content: " ✦";
+  color: rgba(224, 192, 130, 0.58);
+  font-size: 9.5px;
+  vertical-align: 1px;
+}
+
+/* Cozy Close Button tucked neatly into top-right of Titlebar */
 html.mn-enabled .border-window .close-button-corner-decor .close-button,
 html.mn-enabled .border-window .close-button {
-  background-color: var(--mn-bg-surface) !important;
+  background-color: rgba(42, 32, 64, 0.85) !important;
   background-image: none !important;
   border: 1px solid var(--mn-border-default) !important;
   border-radius: var(--mn-radius-xs) !important;
@@ -886,12 +983,13 @@ html.mn-enabled .border-window .close-button:hover {
 }
 
 html.mn-enabled .border-window .close-button:hover::after {
-  color: #f4d0dc;
+  color: #f6d4e0;
 }
 
 /* ==========================================================================
-   2. ALL NATIVE interface-element-* WOOD / BROWN / PARCHMENT PRIMITIVES
-   (This single block eliminates 95% of native brown wood across ALL 40+ pop-ups!)
+   2. ALL NATIVE interface-element-* PRIMITIVES
+   CRITICAL FIX: border-width: 0 !important eliminates ALL bright white
+   20px bottom-corner blocks and white outlines around tabs/headers!
    ========================================================================== */
 
 html.mn-enabled .interface-element-middle-1-background,
@@ -910,7 +1008,8 @@ html.mn-enabled .interface-element-one-gray-tile {
   background-color: var(--mn-bg-base) !important;
   background-image: none !important;
   border-image: none !important;
-  border-color: var(--mn-border-subtle) !important;
+  border: none !important;
+  border-width: 0 !important;
 }
 
 html.mn-enabled .interface-element-middle-2-background,
@@ -920,7 +1019,7 @@ html.mn-enabled .interface-element-middle-3-background-stretch {
   background-color: var(--mn-bg-elevated) !important;
 }
 
-/* Section Headers, Quest Bars & Wooden Table Headers (Nieznajomi, Klan, Grupa...) */
+/* Section Headers & Table Headers (Nieznajomi, Klan, Grupa -> Warm Gold on Cozy Plum!) */
 html.mn-enabled .interface-element-header-1-background,
 html.mn-enabled .interface-element-header-1-background-stretch,
 html.mn-enabled .interface-element-header-2-background,
@@ -937,10 +1036,12 @@ html.mn-enabled .c-window td.table-header,
 html.mn-enabled .c-window th.table-header,
 html.mn-enabled .c-window div.table-header {
   background-color: var(--mn-bg-surface) !important;
-  background-image: linear-gradient(180deg, #252038 0%, #1c182b 100%) !important;
+  background-image: linear-gradient(180deg, #2d2244 0%, #221a35 100%) !important;
   border-image: none !important;
-  border-color: var(--mn-border-subtle) !important;
-  color: var(--mn-accent-text) !important;
+  border: none !important;
+  border-width: 0 !important;
+  border-bottom: 1px solid var(--mn-border-subtle) !important;
+  color: var(--mn-gold-soft) !important;
   text-shadow: none !important;
 }
 
@@ -950,31 +1051,38 @@ html.mn-enabled .c-window .table-header::before,
 html.mn-enabled .c-window .table-header::after {
   background-image: none !important;
   background-color: transparent !important;
+  border: none !important;
 }
 
-/* Wooden Footers / Bottom Bars inside Windows (e.g. Konfiguracja bottom wood bar) */
+/* Window Footers (Flush edge-to-edge, transparent border-color kills ALL 20px white/black corner blocks!) */
 html.mn-enabled .interface-element-bottom-bar-background,
 html.mn-enabled .interface-element-bottom-bar-background-stretch,
 html.mn-enabled .c-window__bottom-bar,
+html.mn-enabled .loot-window .bottom-bar-wrapper .bottom-bar,
 html.mn-enabled .border-window :is(.bottom-bar, .bottom-wrapper, .bottom-part, .bottom-row-panel, .bottom-change-outfit-panel, .premium-bottom-panel, .console-bottom-panel-wrapper, .bottom-mail-panel, .bottom-friend-panel, .bottom-panel-graphics) {
   background-color: var(--mn-bg-elevated) !important;
   background-image: none !important;
+  background-clip: border-box !important;
   border-image: none !important;
+  border-image-source: none !important;
+  border-color: transparent !important;
   border-top: 1px solid var(--mn-border-subtle) !important;
+  border-radius: 0 0 var(--mn-radius-md) var(--mn-radius-md) !important;
 }
 
-/* Wooden Beams & Horizontal Dividers */
-html.mn-enabled .interface-element-line-1-background {
-  background-color: var(--mn-border-subtle) !important;
-  background-image: none !important;
-  border-image: none !important;
+html.mn-enabled .loot-window .bottom-bar-wrapper .bottom-bar {
+  left: -10px !important;
+  right: -10px !important;
+  width: auto !important;
 }
 
+html.mn-enabled .interface-element-line-1-background,
 html.mn-enabled .interface-element-vertical-wood,
 html.mn-enabled .divide-wood {
   background-color: var(--mn-border-subtle) !important;
   background-image: none !important;
   border-image: none !important;
+  border: none !important;
 }
 
 html.mn-enabled .interface-element-green-box-background,
@@ -988,14 +1096,18 @@ html.mn-enabled .border-window:not(.transparent) .info-box {
 }
 
 /* ==========================================================================
-   3. TABS & CARDS (.tabs-nav, .cards-header, .interface-element-card-*)
+   3. TABS & CARDS (Fixes Bright White Outline Around Konfiguracja Tabs!)
    ========================================================================== */
 
+html.mn-enabled .tabs-nav,
 html.mn-enabled .tabs-nav::before,
+html.mn-enabled .cards-header-wrapper,
 html.mn-enabled .cards-header-wrapper .header-background-graphic {
   background-color: var(--mn-bg-deep) !important;
   background-image: none !important;
   border-image: none !important;
+  border: none !important;
+  border-width: 0 !important;
   border-bottom: 1px solid var(--mn-border-subtle) !important;
 }
 
@@ -1004,10 +1116,12 @@ html.mn-enabled .interface-element-card-background-stretch,
 html.mn-enabled .tabs-nav .card,
 html.mn-enabled .cards-header .card,
 html.mn-enabled .border-window .card {
-  background-color: var(--mn-bg-elevated) !important;
+  background-color: transparent !important;
   background-image: none !important;
   border-image: none !important;
-  border-color: transparent !important;
+  border: none !important;
+  border-width: 0 !important;
+  border-bottom: 2px solid transparent !important;
   color: var(--mn-text-secondary) !important;
   text-shadow: none !important;
 }
@@ -1016,12 +1130,13 @@ html.mn-enabled .tabs-nav .card .bck,
 html.mn-enabled .tabs-nav .card .bck-wrapper {
   background: transparent !important;
   background-image: none !important;
+  border: none !important;
 }
 
 html.mn-enabled .tabs-nav .card:hover,
 html.mn-enabled .cards-header .card:hover,
 html.mn-enabled .border-window .card:hover {
-  background-color: var(--mn-bg-surface) !important;
+  background-color: var(--mn-bg-elevated) !important;
   color: var(--mn-text-primary) !important;
 }
 
@@ -1031,17 +1146,18 @@ html.mn-enabled .interface-element-active-card-border-image,
 html.mn-enabled .tabs-nav .card.active,
 html.mn-enabled .cards-header .card.active,
 html.mn-enabled .border-window .card.active {
-  background-color: var(--mn-btn-pri-bot) !important;
+  background-color: var(--mn-bg-surface) !important;
   background-image: none !important;
   border-image: none !important;
-  border-color: transparent !important;
-  border-bottom: 2px solid var(--mn-accent-hover) !important;
-  color: var(--mn-text-primary) !important;
+  border: none !important;
+  border-width: 0 !important;
+  border-bottom: 2px solid var(--mn-gold-soft) !important;
+  color: var(--mn-gold-soft) !important;
   font-weight: 600 !important;
 }
 
 /* ==========================================================================
-   4. BUTTONS (Dignified Slate-Violet — Zero Plastic Bright Pastel!)
+   4. SLEEK SINGLE-BORDER COZY BUTTONS (Fixes Double-Outlined STARY INTERFEJS!)
    ========================================================================== */
 
 html.mn-enabled :is(.button, .auction-but) {
@@ -1052,21 +1168,45 @@ html.mn-enabled :is(.button, .auction-but) {
   border-radius: var(--mn-radius-sm) !important;
   color: var(--mn-text-primary) !important;
   text-shadow: none !important;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 236, 200, 0.07) !important;
 }
 
-html.mn-enabled :is(.button, .auction-but)::before,
+/* Remove ALL nested double borders / native highlight pseudo-overlays on every .button variant! */
+html.mn-enabled .button::before,
+html.mn-enabled .button::after,
+html.mn-enabled .button.green::before,
+html.mn-enabled .button.purple::before,
+html.mn-enabled .button.violet::before,
+html.mn-enabled .button.red::before,
+html.mn-enabled .button.blue::before,
+html.mn-enabled .button.small::before,
+html.mn-enabled .button.black::before,
+html.mn-enabled .button.active::before,
+html.mn-enabled .button.window-is-open::before,
+html.mn-enabled .auction-but::before,
+html.mn-enabled .auction-but::after,
 html.mn-enabled .button .background,
 html.mn-enabled .button .label-wrapper,
-html.mn-enabled .button .click-area {
-  background: transparent !important;
+html.mn-enabled .button .click-area,
+html.mn-enabled .button .label {
+  background-color: transparent !important;
   background-image: none !important;
+  border: none !important;
+  border-image: none !important;
   box-shadow: none !important;
+  outline: none !important;
+}
+
+/* Preserve checkmark/cross icons inside Loot Window Need/Pass buttons */
+html.mn-enabled .loot-window .loot-item-wrapper .button .label.want,
+html.mn-enabled .loot-window .loot-item-wrapper .button .label.not,
+html.mn-enabled .loot-window .loot-item-wrapper .button .label.must {
+  background-image: revert !important;
 }
 
 html.mn-enabled :is(.button, .auction-but):hover:not(.disabled):not(.disable) {
   background-image: linear-gradient(180deg, var(--mn-btn-hover-top) 0%, var(--mn-btn-hover-bot) 100%) !important;
-  border-color: var(--mn-border-accent) !important;
+  border-color: var(--mn-border-gold-hi) !important;
 }
 
 html.mn-enabled .button:is(.green, .purple, .violet, .primary):not(.background-gold):not(.background-draconite) {
@@ -1078,31 +1218,31 @@ html.mn-enabled .button:is(.green, .purple, .violet, .primary):not(.background-g
 html.mn-enabled .button:is(.green, .purple, .violet, .primary):not(.background-gold):not(.background-draconite):hover {
   background-color: var(--mn-btn-pri-hover) !important;
   background-image: none !important;
-  border-color: var(--mn-accent-hover) !important;
-  color: #ffffff !important;
+  border-color: var(--mn-border-gold-hi) !important;
+  color: #fff8eb !important;
 }
 
 html.mn-enabled .button:is(.red, .danger) {
   background-color: var(--mn-danger-bg) !important;
   background-image: none !important;
   border-color: var(--mn-danger-border) !important;
-  color: #f0ccd8 !important;
+  color: #f4d0dc !important;
 }
 
 html.mn-enabled .button:is(.red, .danger):hover {
-  background-color: #4a2335 !important;
-  border-color: #964765 !important;
+  background-color: #4f2539 !important;
+  border-color: #a34d6e !important;
 }
 
 html.mn-enabled .button:is(.blue) {
-  background-color: #1f2b3d !important;
+  background-color: #212e42 !important;
   background-image: none !important;
-  border-color: #3f5d85 !important;
-  color: #cddff5 !important;
+  border-color: #486996 !important;
+  color: #d2e3f8 !important;
 }
 
 html.mn-enabled .button:is(.disabled, .disable, .inactive, .black) {
-  background-color: rgba(20, 17, 30, 0.72) !important;
+  background-color: rgba(24, 18, 38, 0.72) !important;
   background-image: none !important;
   border-color: var(--mn-border-subtle) !important;
   color: var(--mn-text-disabled) !important;
@@ -1115,7 +1255,7 @@ html.mn-enabled .button .label {
 }
 
 /* ==========================================================================
-   5. INPUTS, CHECKBOXES, RADIOS, SLIDERS, DROPDOWNS, DIVIDED LISTS & TABLES
+   5. INPUTS, CHECKBOXES, RADIOS, SLIDERS, DROPDOWNS, LISTS & TABLES
    ========================================================================== */
 
 html.mn-enabled .ni-input input.default,
@@ -1137,10 +1277,9 @@ html.mn-enabled .ni-input input.default:focus,
 html.mn-enabled .border-window input:focus,
 html.mn-enabled .border-window textarea:focus,
 html.mn-enabled .border-window select:focus {
-  border-color: var(--mn-accent-hover) !important;
+  border-color: var(--mn-border-gold-hi) !important;
 }
 
-/* Native Checkboxes (Konfiguracja & all NI pop-ups — kills neon green!) */
 html.mn-enabled .c-checkbox__label::before,
 html.mn-enabled .checkbox-custom [type="checkbox"] + label::before,
 html.mn-enabled .radio-custom [type="radio"] + label::before {
@@ -1159,24 +1298,21 @@ html.mn-enabled .checkbox-custom [type="checkbox"]:checked + label::before,
 html.mn-enabled .checkbox.active,
 html.mn-enabled .check-box.active {
   background-color: var(--mn-accent) !important;
-  border-color: var(--mn-accent-hover) !important;
+  border-color: var(--mn-border-gold-hi) !important;
 }
 
-/* Tone down any sprite-based legacy checkmark icons without hiding the tick */
 html.mn-enabled .c-checkbox__label::after,
 html.mn-enabled .checkbox-custom [type="checkbox"] + label::after {
-  filter: hue-rotate(138deg) saturate(0.65) brightness(1.05);
+  filter: hue-rotate(142deg) saturate(0.65) brightness(1.08);
 }
 
-/* Sliders */
 html.mn-enabled .c-slider__input {
-  accent-color: var(--mn-accent-hover);
+  accent-color: var(--mn-gold-soft);
   background: var(--mn-bg-deep) !important;
   border: 1px solid var(--mn-border-default) !important;
   border-radius: var(--mn-radius-pill);
 }
 
-/* Dropdowns & Autocomplete */
 html.mn-enabled .dropdown-menu,
 html.mn-enabled .drop-down-menu,
 html.mn-enabled .drop-down-menu-section .type-header {
@@ -1192,7 +1328,7 @@ html.mn-enabled .myAutoComplete,
 html.mn-enabled .drop-down-menu .menu-wrapper {
   background-color: var(--mn-bg-elevated) !important;
   background-image: none !important;
-  border: 1px solid var(--mn-border-strong) !important;
+  border: 1px solid var(--mn-border-gold) !important;
   border-radius: var(--mn-radius-sm) !important;
   box-shadow: var(--mn-shadow-lg) !important;
 }
@@ -1204,7 +1340,6 @@ html.mn-enabled .drop-down-menu-item.selected {
   color: var(--mn-text-primary) !important;
 }
 
-/* Divided Lists (Konfiguracja Sidebar, Crafting, Addons) */
 html.mn-enabled .one-item-on-divide-list,
 html.mn-enabled .divide-list-group {
   background-color: transparent !important;
@@ -1219,16 +1354,15 @@ html.mn-enabled .one-item-on-divide-list:hover {
 
 html.mn-enabled .one-item-on-divide-list.active {
   background-color: var(--mn-accent-soft) !important;
-  border-left: 2px solid var(--mn-accent-hover) !important;
+  border-left: 2px solid var(--mn-gold-soft) !important;
   color: var(--mn-text-primary) !important;
 }
 
-/* Data Tables (.c-table & .table-content) */
 html.mn-enabled .c-table table th,
 html.mn-enabled .c-window table.table-content th {
   background-color: var(--mn-bg-surface) !important;
   background-image: none !important;
-  color: var(--mn-accent-text) !important;
+  color: var(--mn-gold-soft) !important;
   border-bottom: 1px solid var(--mn-border-default) !important;
 }
 
@@ -1243,7 +1377,6 @@ html.mn-enabled .c-window table.table-content tr:hover td {
   background-color: var(--mn-accent-softer) !important;
 }
 
-/* Shared Progress Bars (excluding in-battle warrior HP bars) */
 html.mn-enabled :is(.interface-element-progress-bar-0, .interface-element-progress-bar-1):not(.one-warrior *),
 html.mn-enabled .progress-bar-wrapper .background {
   background-color: var(--mn-bg-deep) !important;
@@ -1258,14 +1391,12 @@ html.mn-enabled :is(.interface-element-progress-bar-0, .interface-element-progre
 }
 
 /* ==========================================================================
-   MARGONEM NOCTURNE v3.0 — 03: ALL 40+ NATIVE POP-UPS, MODALS & OVERLAYS
-   Includes: Otchłań/Matchmaking, Konfiguracja, Dialogue (scroll-safe!),
-   Shop, Auctions, Battle, Loot, Trade, Depo, Clan, Mail, Crafting, Enhance,
-   Calendars, Battle Pass, Premium, Tooltips, Menus, Alerts & Stasis Toast
+   MARGONEM NOCTURNE v4.0 "COZY TWILIGHT" — 03: ALL 40+ NATIVE POP-UPS
+   Warm plum-velvet cards, soft candlelight-gold accents, zero white corners!
    ========================================================================== */
 
 /* ==========================================================================
-   1. OTCHŁAŃ / MATCHMAKING (.matchmaking-panel — Kills Brown Box & Cards!)
+   1. OTCHŁAŃ / MATCHMAKING (Cozy Velvet Cards with Warm Gold Hover!)
    ========================================================================== */
 
 html.mn-enabled .matchmaking-panel,
@@ -1276,7 +1407,7 @@ html.mn-enabled .matchmaking-panel .choose-eq,
 html.mn-enabled .matchmaking-summary,
 html.mn-enabled .season-reward-main,
 html.mn-enabled .stats-and-history {
-  background-color: var(--mn-bg-base) !important;
+  background-color: transparent !important;
   background-image: none !important;
   border-image: none !important;
   color: var(--mn-text-primary);
@@ -1284,35 +1415,36 @@ html.mn-enabled .stats-and-history {
 
 html.mn-enabled .matchmaking-tile {
   background-color: var(--mn-bg-elevated) !important;
-  background-image: linear-gradient(180deg, #211c33 0%, #151222 100%) !important;
+  background-image: var(--mn-cozy-sheen), linear-gradient(180deg, #291f3e 0%, #191328 100%) !important;
   border-image: none !important;
   border: 1px solid var(--mn-border-default) !important;
   border-radius: var(--mn-radius-md) !important;
-  box-shadow: var(--mn-shadow-sm) !important;
-  transition: border-color var(--mn-ease), background-color var(--mn-ease);
+  box-shadow: var(--mn-shadow-sm), inset 0 1px 0 rgba(255, 236, 200, 0.08) !important;
+  transition: border-color var(--mn-ease), background-color var(--mn-ease), transform var(--mn-ease);
 }
 
 html.mn-enabled .matchmaking-tile:hover,
 html.mn-enabled .matchmaking-tile.active {
-  background-image: linear-gradient(180deg, #2b2442 0%, #1c172d 100%) !important;
-  border-color: var(--mn-border-accent) !important;
+  background-image: var(--mn-cozy-sheen), linear-gradient(180deg, #34274f 0%, #211834 100%) !important;
+  border-color: var(--mn-border-gold-hi) !important;
+  box-shadow: var(--mn-shadow-md), 0 0 16px rgba(223, 190, 127, 0.12) !important;
 }
 
-/* Tone down orange-brown card artwork inside Otchłań tiles cleanly */
 html.mn-enabled .matchmaking-tile .matchmaking-tile-img {
-  filter: sepia(0.20) hue-rotate(228deg) saturate(0.72) brightness(0.92);
+  filter: sepia(0.18) hue-rotate(230deg) saturate(0.76) brightness(0.95);
 }
 
 html.mn-enabled .matchmaking-tile .matchmaking-tile-header {
-  color: var(--mn-text-primary) !important;
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.7) !important;
+  color: var(--mn-gold-soft) !important;
+  font-weight: 600 !important;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.72) !important;
 }
 
 html.mn-enabled .matchmaking-panel .warning-points {
   background-color: var(--mn-danger-bg) !important;
   border: 1px solid var(--mn-danger-border) !important;
   border-radius: var(--mn-radius-pill) !important;
-  color: #f0ccd8 !important;
+  color: #f4d0dc !important;
 }
 
 html.mn-enabled .matchmaking-progress-stage .bar-and-item-side .background-bar {
@@ -1325,12 +1457,12 @@ html.mn-enabled .matchmaking-progress-stage .bar-and-item-side .progress-bar {
 }
 
 /* ==========================================================================
-   2. KONFIGURACJA (SETTINGS) & ADDONS PANEL
+   2. KONFIGURACJA & ADDONS PANEL
    ========================================================================== */
 
 html.mn-enabled .settings-window,
 html.mn-enabled .addons-panel {
-  background-color: var(--mn-bg-base) !important;
+  background-color: transparent !important;
   background-image: none !important;
 }
 
@@ -1359,10 +1491,10 @@ html.mn-enabled .border-window.mAlert-mobile-layer .paper-background {
   background-color: var(--mn-bg-elevated) !important;
   background-image: none !important;
   border-image: none !important;
+  border: none !important;
   color: var(--mn-text-primary) !important;
 }
 
-/* Big Messages & Stasis Inactivity Warning ("Za 23s wejdziesz w stan nieaktywności") */
 html.mn-enabled .alerts-layer .big-messages .message,
 html.mn-enabled .mAlert-layer .big-messages .message,
 html.mn-enabled .console-layer .big-messages .message,
@@ -1370,9 +1502,9 @@ html.mn-enabled .console-and-mAlert-layer .big-messages .message,
 html.mn-enabled .stasis-incoming-overlay__caption {
   background-color: var(--mn-bg-glass-heavy) !important;
   background-image: none !important;
-  border: 1px solid rgba(209, 171, 111, 0.44) !important;
+  border: 1px solid var(--mn-border-gold-hi) !important;
   border-radius: var(--mn-radius-md) !important;
-  color: #e6cca0 !important;
+  color: var(--mn-gold-soft) !important;
   padding: 6px 14px !important;
   box-shadow: var(--mn-shadow-md) !important;
   text-shadow: none !important;
@@ -1380,17 +1512,17 @@ html.mn-enabled .stasis-incoming-overlay__caption {
 
 html.mn-enabled .map-overlay.dead-overlay,
 html.mn-enabled .map-overlay.map-reloader-splash {
-  background-color: rgba(10, 8, 18, 0.88) !important;
+  background-color: rgba(13, 9, 22, 0.88) !important;
   color: var(--mn-text-primary) !important;
 }
 
 html.mn-enabled .layer.loader-layer {
-  background: radial-gradient(circle at 50% 42%, #1d172d 0%, var(--mn-bg-deep) 74%) !important;
+  background: radial-gradient(circle at 50% 42%, #281d40 0%, var(--mn-bg-deep) 74%) !important;
 }
 
 html.mn-enabled .layer.loader-layer .progress-bar .inner-wrapper {
   background-color: var(--mn-bg-deep) !important;
-  border: 1px solid var(--mn-border-default) !important;
+  border: 1px solid var(--mn-border-gold) !important;
   border-radius: var(--mn-radius-pill) !important;
 }
 
@@ -1399,7 +1531,7 @@ html.mn-enabled .layer.loader-layer .progress-bar .inner-wrapper .inner {
 }
 
 /* ==========================================================================
-   4. CONTEXT MENUS (.popup-menu) & TOOLTIPS (.tip-wrapper)
+   4. CONTEXT MENUS & TOOLTIPS
    ========================================================================== */
 
 html.mn-enabled .popup-menu,
@@ -1407,14 +1539,14 @@ html.mn-enabled .popup-menu-layer .popup-menu {
   background-color: var(--mn-bg-elevated) !important;
   background-image: none !important;
   border-image: none !important;
-  border: 1px solid var(--mn-border-strong) !important;
+  border: 1px solid var(--mn-border-gold) !important;
   border-radius: var(--mn-radius-md) !important;
   box-shadow: var(--mn-shadow-lg) !important;
   padding: 4px !important;
 }
 
 html.mn-enabled .popup-menu .popup-menu__header {
-  color: var(--mn-accent-text) !important;
+  color: var(--mn-gold-soft) !important;
   border-bottom: 1px solid var(--mn-border-subtle) !important;
 }
 
@@ -1435,15 +1567,14 @@ html.mn-enabled .popup-menu .one-option:hover {
 
 html.mn-enabled .popup-menu .menu-item--red:hover {
   background-color: var(--mn-danger-bg) !important;
-  color: #f0ccd8 !important;
+  color: #f4d0dc !important;
 }
 
-/* Tooltips (.tip-wrapper) */
 html.mn-enabled .tip-wrapper,
 html.mn-enabled .tip-wrapper.normal-tip,
 html.mn-enabled #cloud-tip {
   background-color: var(--mn-bg-glass-heavy) !important;
-  background-image: none !important;
+  background-image: var(--mn-cozy-sheen) !important;
   border-image: none !important;
   border: 1px solid var(--mn-border-strong) !important;
   border-radius: var(--mn-radius-md) !important;
@@ -1465,37 +1596,37 @@ html.mn-enabled .tip-wrapper .item-tip-section:not(.no-border):not(:last-child) 
 html.mn-enabled .tip-wrapper[data-item-type="unique"],
 html.mn-enabled .tip-wrapper[data-item-type="t-uniupg"],
 html.mn-enabled .tip-wrapper[data-item-type="t-uni"] {
-  border-color: rgba(223, 192, 107, 0.50) !important;
+  border-color: rgba(230, 198, 112, 0.52) !important;
   border-top: 2px solid var(--mn-rarity-unique) !important;
 }
 
 html.mn-enabled .tip-wrapper[data-item-type="heroic"],
 html.mn-enabled .tip-wrapper[data-item-type="t-her"] {
-  border-color: rgba(109, 164, 220, 0.54) !important;
+  border-color: rgba(115, 172, 230, 0.55) !important;
   border-top: 2px solid var(--mn-rarity-heroic) !important;
 }
 
 html.mn-enabled .tip-wrapper[data-item-type="upgraded"],
 html.mn-enabled .tip-wrapper[data-item-type="t-upg"],
 html.mn-enabled .tip-wrapper[data-item-type="t-upgraded"] {
-  border-color: rgba(190, 128, 218, 0.54) !important;
+  border-color: rgba(198, 134, 227, 0.55) !important;
   border-top: 2px solid var(--mn-rarity-upgraded) !important;
 }
 
 html.mn-enabled .tip-wrapper[data-item-type="legendary"],
 html.mn-enabled .tip-wrapper[data-item-type="t-leg"] {
-  border-color: rgba(224, 132, 78, 0.65) !important;
+  border-color: rgba(232, 139, 84, 0.65) !important;
   border-top: 2px solid var(--mn-rarity-legendary) !important;
 }
 
 html.mn-enabled .tip-wrapper[data-item-type="artefact"],
 html.mn-enabled .tip-wrapper[data-item-type="t-art"] {
-  border-color: rgba(214, 91, 107, 0.65) !important;
+  border-color: rgba(220, 98, 115, 0.65) !important;
   border-top: 2px solid var(--mn-rarity-artefact) !important;
 }
 
 /* ==========================================================================
-   5. DIALOGUE (WITH CRITICAL SCROLL-BUG FIX!), BUBBLES, LOOT, TRADE, BATTLE
+   5. DIALOGUE (SCROLL-SAFE!), BUBBLES, LOOT, TRADE, BATTLE, SHOP & ALL POP-UPS
    ========================================================================== */
 
 html.mn-enabled .dialogue-window .border-image,
@@ -1507,13 +1638,11 @@ html.mn-enabled .dialogue-window .content {
 }
 
 html.mn-enabled .dialogue-window .border-image {
-  border: 1px solid var(--mn-border-accent) !important;
-  border-radius: var(--mn-radius-md) !important;
+  border: 1px solid var(--mn-border-gold) !important;
+  border-radius: var(--mn-radius-lg) !important;
   box-shadow: var(--mn-shadow-lg) !important;
 }
 
-/* CRITICAL NI FIX: Disable transitions inside .dialogue-window so NI's
-   transitionend listener never resets scroll position on hover! */
 html.mn-enabled .dialogue-window .content,
 html.mn-enabled .dialogue-window .content *,
 html.mn-enabled .dialogue-window .content *::before,
@@ -1538,18 +1667,17 @@ html.mn-enabled .dialogue-window .content .answers li {
 
 html.mn-enabled .dialogue-window .content .answers li:hover {
   background-color: var(--mn-accent-soft) !important;
-  border-color: var(--mn-border-accent) !important;
-  color: var(--mn-accent-text) !important;
+  border-color: var(--mn-border-gold) !important;
+  color: var(--mn-gold-soft) !important;
 }
 
 html.mn-enabled .bubbledialog .content-layer .inner .container {
   background-color: var(--mn-bg-glass-heavy) !important;
-  border: 1px solid var(--mn-border-default) !important;
+  border: 1px solid var(--mn-border-gold) !important;
   border-radius: var(--mn-radius-md) !important;
   color: var(--mn-text-primary) !important;
 }
 
-/* Battle Controller & Extra Skill Bar */
 html.mn-enabled .battle-controller .battle-border,
 html.mn-enabled .battle-controller .middle-graphic,
 html.mn-enabled .battle-controller .graphics,
@@ -1562,7 +1690,7 @@ html.mn-enabled .additional-skill-panel .graphics .additional-skill-panel-border
 
 html.mn-enabled .battle-controller .battle-border,
 html.mn-enabled .additional-skill-panel .graphics .additional-skill-panel-border {
-  border: 1px solid var(--mn-border-default) !important;
+  border: 1px solid var(--mn-border-gold) !important;
   border-radius: var(--mn-radius-md) !important;
   box-shadow: var(--mn-shadow-lg) !important;
 }
@@ -1573,7 +1701,6 @@ html.mn-enabled .battle-controller .battlelog {
   border-radius: var(--mn-radius-xs) !important;
 }
 
-/* Loot & Trade */
 html.mn-enabled .loot-window .items-wrapper,
 html.mn-enabled .loot-window .one-item-on-loot {
   background-color: var(--mn-bg-elevated) !important;
@@ -1590,16 +1717,11 @@ html.mn-enabled .trade-window .content {
 }
 
 html.mn-enabled .trade-window {
-  border: 1px solid var(--mn-border-default) !important;
+  border: 1px solid var(--mn-border-gold) !important;
   border-radius: var(--mn-radius-md) !important;
   box-shadow: var(--mn-shadow-lg) !important;
 }
 
-/* ==========================================================================
-   6. SHOP, AUCTIONS, CLAN, MAIL, CRAFTING, ENHANCE, CALENDARS & BATTLE PASS
-   ========================================================================== */
-
-/* Shop (Removes legacy red canopy!) */
 html.mn-enabled .shop-wrapper .shop-background .canopy {
   display: none !important;
 }
@@ -1613,7 +1735,6 @@ html.mn-enabled .shop-wrapper .shop-info-wrapper {
   border-radius: var(--mn-radius-sm) !important;
 }
 
-/* Auctions */
 html.mn-enabled .auction-window .one-category-auction {
   background-color: var(--mn-bg-elevated) !important;
   border-bottom: 1px solid var(--mn-border-subtle) !important;
@@ -1621,10 +1742,9 @@ html.mn-enabled .auction-window .one-category-auction {
 
 html.mn-enabled .auction-window .one-category-auction.selected {
   background-color: var(--mn-accent-soft) !important;
-  border-left: 2px solid var(--mn-accent-hover) !important;
+  border-left: 2px solid var(--mn-gold-soft) !important;
 }
 
-/* Mail (Fixes NEW badge overlap cleanly) */
 html.mn-enabled .mails-window .one-mail-wraper {
   background-color: var(--mn-bg-elevated) !important;
   border: 1px solid var(--mn-border-subtle) !important;
@@ -1635,7 +1755,6 @@ html.mn-enabled .mails-window .one-mail-wraper:has(> .mail-is-new) .one-mail-hea
   padding-left: 56px;
 }
 
-/* Clan, Crafting, Enhancement, Depo, Calendars, Battle Pass, Premium, Console */
 html.mn-enabled .clan .card-content > div:not(.clan-official-page-content):not(.clan-priv-page-content),
 html.mn-enabled .depo,
 html.mn-enabled .enhance__item,
@@ -1663,101 +1782,98 @@ html.mn-enabled .who-is-here .one-other {
 html.mn-enabled .rewards-calendar .day-wrapper .today,
 html.mn-enabled .battle-pass-mission-tile:hover,
 html.mn-enabled .premium-panel .product-kind .premium-item:hover {
-  border-color: var(--mn-border-accent) !important;
+  border-color: var(--mn-border-gold-hi) !important;
   background-color: var(--mn-bg-surface) !important;
 }
 
 /* Item Rarity Subtle Highlights */
 html.mn-enabled:not(.mn-no-rarity) .item[data-item-type="unique"],
 html.mn-enabled:not(.mn-no-rarity) .item.t-uniupg {
-  box-shadow: inset 0 0 0 1px rgba(223, 192, 107, 0.50);
+  box-shadow: inset 0 0 0 1px rgba(230, 198, 112, 0.52);
   border-radius: var(--mn-radius-xs);
 }
 
 html.mn-enabled:not(.mn-no-rarity) .item[data-item-type="heroic"],
 html.mn-enabled:not(.mn-no-rarity) .item.t-her {
-  box-shadow: inset 0 0 0 1px rgba(109, 164, 220, 0.60);
+  box-shadow: inset 0 0 0 1px rgba(115, 172, 230, 0.62);
   border-radius: var(--mn-radius-xs);
 }
 
 html.mn-enabled:not(.mn-no-rarity) .item[data-item-type="upgraded"],
 html.mn-enabled:not(.mn-no-rarity) .item.t-upg {
-  box-shadow: inset 0 0 0 1px rgba(190, 128, 218, 0.58);
+  box-shadow: inset 0 0 0 1px rgba(198, 134, 227, 0.60);
   border-radius: var(--mn-radius-xs);
 }
 
 html.mn-enabled:not(.mn-no-rarity) .item[data-item-type="legendary"],
 html.mn-enabled:not(.mn-no-rarity) .item.t-leg {
-  box-shadow: inset 0 0 0 1.5px rgba(224, 132, 78, 0.78);
+  box-shadow: inset 0 0 0 1.5px rgba(232, 139, 84, 0.80);
   border-radius: var(--mn-radius-xs);
 }
 
 html.mn-enabled:not(.mn-no-rarity) .item[data-item-type="artefact"],
 html.mn-enabled:not(.mn-no-rarity) .item.t-art {
-  box-shadow: inset 0 0 0 1.5px rgba(214, 91, 107, 0.78);
+  box-shadow: inset 0 0 0 1.5px rgba(220, 98, 115, 0.80);
   border-radius: var(--mn-radius-xs);
 }
 
 /* ==========================================================================
-   MARGONEM NOCTURNE v3.0 — 04: LOOTLOG NATIVE TAILWIND v4 OKLCH THEME
-   Directly themes #lootlog-root & .ll-theme-boundary:
-   Top bar, Timery (kills harsh cobalt blue!), Czat, Powiadomienia,
-   Wykryci herosi, Ustawienia & all Radix/shadcn popovers/tooltips.
+   MARGONEM NOCTURNE v4.0 "COZY TWILIGHT" — 04: LOOTLOG NATIVE OKLCH THEME
+   Warm Velvet-Plum + Soft Gold accents synced across Timery, Czat,
+   Powiadomienia, Wykryci herosi, Top Bar & Radix popovers.
    ========================================================================== */
 
 html.mn-enabled:not(.mn-no-addons) #lootlog-root,
 html.mn-enabled:not(.mn-no-addons) .ll-theme-boundary {
-  /* Native Lootlog v4 full-color design tokens (replaces neutral black/gray & cobalt blue) */
-  --background:                   #14111e !important;
-  --foreground:                   #e7e2f4 !important;
-  --card:                         #1b1728 !important;
-  --card-foreground:              #e7e2f4 !important;
-  --popover:                      #1b1728 !important;
-  --popover-foreground:           #e7e2f4 !important;
-  --primary:                      #645299 !important;
-  --primary-foreground:           #f4f1fc !important;
-  --secondary:                    #231e34 !important;
-  --secondary-foreground:         #dcd5ee !important;
-  --muted:                        #1e1a2d !important;
-  --muted-foreground:             #a298bc !important;
-  --accent:                       #2c2542 !important;
-  --accent-foreground:            #e7e2f4 !important;
-  --border:                       rgba(158, 144, 206, 0.24) !important;
-  --input:                        rgba(158, 144, 206, 0.24) !important;
-  --ring:                         #7864b2 !important;
-  --separator:                    rgba(158, 144, 206, 0.26) !important;
-  --separator-subtle:             rgba(158, 144, 206, 0.14) !important;
-  --selected:                     #7864b2 !important;
-  --game-heading:                 #d6ccf0 !important;
-  --destructive:                  #c76077 !important;
-  --warning:                      #d1ab6f !important;
-  --success:                      #5fa888 !important;
-  --link:                         #9d89d6 !important;
-  --gathering:                    rgba(37, 27, 59, 0.94) !important;
-  --gathering-joined:             #1c352a !important;
-  --gathering-muted-foreground:   #b4a9cc !important;
-  --radius:                       8px !important;
+  --background:                   #181226 !important;
+  --foreground:                   #f2ecf9 !important;
+  --card:                         #211933 !important;
+  --card-foreground:              #f2ecf9 !important;
+  --popover:                      #211933 !important;
+  --popover-foreground:           #f2ecf9 !important;
+  --primary:                      #785da8 !important;
+  --primary-foreground:           #faf5ff !important;
+  --secondary:                    #2a2040 !important;
+  --secondary-foreground:         #e5dbf6 !important;
+  --muted:                        #231b36 !important;
+  --muted-foreground:             #b2a2cc !important;
+  --accent:                       #34284e !important;
+  --accent-foreground:            #f2ecf9 !important;
+  --border:                       rgba(178, 154, 224, 0.26) !important;
+  --input:                        rgba(178, 154, 224, 0.26) !important;
+  --ring:                         #9073c4 !important;
+  --separator:                    rgba(223, 190, 127, 0.22) !important;
+  --separator-subtle:             rgba(178, 154, 224, 0.14) !important;
+  --selected:                     #9073c4 !important;
+  --game-heading:                 #e0c082 !important;
+  --destructive:                  #d16980 !important;
+  --warning:                      #deb571 !important;
+  --success:                      #69b594 !important;
+  --link:                         #bfa3ed !important;
+  --gathering:                    rgba(44, 28, 68, 0.94) !important;
+  --gathering-joined:             #1e3b2e !important;
+  --gathering-muted-foreground:   #c4b5db !important;
+  --radius:                       9px !important;
   font-family:                    var(--mn-font-sans) !important;
 }
 
-/* Lootlog Draggable Windows & Command Overlays (Timery, Czat, Powiadomienia, Wykryci herosi) */
 html.mn-enabled:not(.mn-no-addons) #lootlog-root [data-ll-draggable-window] > [class~="ll:relative"][class~="ll:flex-col"],
 html.mn-enabled:not(.mn-no-addons) #lootlog-root [data-ll-command-overlay] > [class~="ll:relative"][class~="ll:flex-col"],
 html.mn-enabled:not(.mn-no-addons) .ll-theme-boundary [data-ll-draggable-window] > [class~="ll:relative"][class~="ll:flex-col"] {
   background-color: var(--mn-bg-glass) !important;
+  background-image: var(--mn-cozy-sheen) !important;
   border: 1px solid var(--mn-border-default) !important;
+  border-top-color: var(--mn-border-gold) !important;
   border-radius: var(--mn-radius-md) !important;
   box-shadow: var(--mn-shadow-md) !important;
   backdrop-filter: none !important;
 }
 
-/* Override pure black Tailwind utility slabs inside Lootlog (Top Bar, Docked Timers, Cards) */
 html.mn-enabled:not(.mn-no-addons) #lootlog-root [class*="ll:bg-black"],
 html.mn-enabled:not(.mn-no-addons) .ll-theme-boundary [class*="ll:bg-black"] {
   background-color: var(--mn-bg-glass) !important;
 }
 
-/* Tame harsh blue highlight tiles inside Lootlog Timers (e.g. pinned/selected bosses) */
 html.mn-enabled:not(.mn-no-addons) #lootlog-root [class*="ll:bg-blue-"],
 html.mn-enabled:not(.mn-no-addons) #lootlog-root [class*="ll:bg-sky-"],
 html.mn-enabled:not(.mn-no-addons) #lootlog-root [class*="ll:bg-indigo-"] {
@@ -1765,7 +1881,6 @@ html.mn-enabled:not(.mn-no-addons) #lootlog-root [class*="ll:bg-indigo-"] {
   border-color: var(--mn-border-accent) !important;
 }
 
-/* Harmonize white/gray borders inside Lootlog */
 html.mn-enabled:not(.mn-no-addons) #lootlog-root [class*="ll:border-white"],
 html.mn-enabled:not(.mn-no-addons) #lootlog-root [class*="ll:border-gray-"],
 html.mn-enabled:not(.mn-no-addons) #lootlog-root [class*="ll:border-neutral-"],
@@ -1773,7 +1888,6 @@ html.mn-enabled:not(.mn-no-addons) #lootlog-root [class*="ll:border-zinc-"] {
   border-color: var(--mn-border-default) !important;
 }
 
-/* Radix / shadcn Popovers, Tooltips, Menus & Tabs inside Lootlog */
 html.mn-enabled:not(.mn-no-addons) :is(#lootlog-root, .ll-theme-boundary) :is(
   [data-slot="tooltip-content"],
   [data-slot="popover-content"],
@@ -1781,7 +1895,7 @@ html.mn-enabled:not(.mn-no-addons) :is(#lootlog-root, .ll-theme-boundary) :is(
   [data-slot="combobox-content"]
 ) {
   background-color: var(--mn-bg-elevated) !important;
-  border: 1px solid var(--mn-border-strong) !important;
+  border: 1px solid var(--mn-border-gold) !important;
   border-radius: var(--mn-radius-md) !important;
   box-shadow: var(--mn-shadow-lg) !important;
   color: var(--mn-text-primary) !important;
@@ -1793,8 +1907,8 @@ html.mn-enabled:not(.mn-no-addons) :is(#lootlog-root, .ll-theme-boundary) :is(
   [data-slot="toggle-group-item"]
 ):is([data-active], [data-pressed], [aria-selected="true"]) {
   background-color: var(--mn-btn-pri-bot) !important;
-  border-color: var(--mn-btn-pri-border) !important;
-  color: var(--mn-text-primary) !important;
+  border-color: var(--mn-border-gold) !important;
+  color: var(--mn-gold-soft) !important;
 }
 
 html.mn-enabled:not(.mn-no-addons) :is(#lootlog-root, .ll-theme-boundary) input:not([type="checkbox"]):not([type="radio"]),
@@ -1805,62 +1919,53 @@ html.mn-enabled:not(.mn-no-addons) :is(#lootlog-root, .ll-theme-boundary) select
   color: var(--mn-text-primary) !important;
 }
 
-/* Keep Lootlog timer numbers & chat legible */
 html.mn-enabled:not(.mn-no-addons) #lootlog-root :is(.ll\:text-red-500, .ll\:text-red-400) {
-  color: #cf6e83 !important;
+  color: #d6768c !important;
 }
 html.mn-enabled:not(.mn-no-addons) #lootlog-root :is(.ll\:text-orange-400, .ll\:text-amber-400, .ll\:text-yellow-400) {
-  color: #d6b274 !important;
+  color: #e0be7c !important;
 }
 html.mn-enabled:not(.mn-no-addons) #lootlog-root :is(.ll\:text-green-400, .ll\:text-emerald-400) {
-  color: #6ab594 !important;
+  color: #72bd9c !important;
 }
 
 /* ==========================================================================
-   MARGONEM NOCTURNE v3.0 — 05: YUUKI PACK, NI ESSENTIALS / DAD, MADDONZ,
-   GARGONEM, NERTHUS & STANDALONE WIDGETS (DOBIJATOR, AUTO F, TYTAN HELPER)
-   100% Pure CSS Variables & Verified Selectors — Zero MutationObserver Lag!
+   MARGONEM NOCTURNE v4.0 "COZY TWILIGHT" — 05: ALL ADDON SUITES
+   Yuuki Pack, NI Essentials/DAD, Maddonz, Gargonem, Nerthus & Standalone Widgets
    ========================================================================== */
 
-/* ==========================================================================
-   1. YUUKI PACK (Quest Window+, Sortownik, Spalarka, Klanowicze, Online,
-      Minutnik, Okno przelogowywania, Manager Pill)
-   ========================================================================== */
-
+/* --- 1. YUUKI PACK --- */
 html.mn-enabled:not(.mn-no-addons) :is(#yuuki-pack-wrapper, .yuuki-window, #yuuki-pack, .ar-minimalist-window, .yk-qw, .yk-qw-settings, .yk-fe, .yk-fe-tipinfo) {
-  /* Native Yuuki Pack Bootstrap & Module Variables */
-  --yp-body-bg:                #14111e !important;
-  --yp-body-color:             #e7e2f4 !important;
-  --yp-emphasis-color:         #f3effc !important;
-  --yp-secondary-color:        #a89fbe !important;
-  --yp-secondary-bg:           #1b1728 !important;
-  --yp-tertiary-bg:            #231e34 !important;
-  --yp-border-color:           rgba(158, 144, 206, 0.24) !important;
-  --yp-link-color:             #b8a5e6 !important;
-  --yp-primary:                #645299 !important;
-  --yp-danger-bg-subtle:       #381c28 !important;
-  --yp-success-bg-subtle:      rgba(95, 168, 136, 0.16) !important;
-  --yp-warning-bg-subtle:      rgba(209, 171, 111, 0.15) !important;
-  --yk-bg:                     #14111e !important;
-  --yk-surface:                #1b1728 !important;
-  --yk-border:                 rgba(158, 144, 206, 0.24) !important;
-  --yk-accent:                 #7864b2 !important;
-  --fe-bg:                     #14111e !important;
-  --fe-surface:                #1b1728 !important;
-  --fe-border:                 rgba(158, 144, 206, 0.24) !important;
-  --fe-accent:                 #7864b2 !important;
-  font-family:                 var(--mn-font-sans) !important;
+  --yp-body-bg:           #181226 !important;
+  --yp-body-color:        #f2ecf9 !important;
+  --yp-emphasis-color:    #faf5ff !important;
+  --yp-secondary-color:   #b8aad1 !important;
+  --yp-secondary-bg:      #211933 !important;
+  --yp-tertiary-bg:       #2a2040 !important;
+  --yp-border-color:      rgba(178, 154, 224, 0.26) !important;
+  --yp-link-color:        #e0c082 !important;
+  --yp-primary:           #785da8 !important;
+  --yp-danger-bg-subtle:  #3d1e2e !important;
+  --yk-bg:                #181226 !important;
+  --yk-surface:           #211933 !important;
+  --yk-border:            rgba(178, 154, 224, 0.26) !important;
+  --yk-accent:            #e0c082 !important;
+  --fe-bg:                #181226 !important;
+  --fe-surface:           #211933 !important;
+  --fe-border:            rgba(178, 154, 224, 0.26) !important;
+  --fe-accent:            #e0c082 !important;
+  font-family:            var(--mn-font-sans) !important;
 }
 
-/* Explicit FPS Win: disable Chromium blur over live Margonem canvas */
 html.mn-enabled:not(.mn-no-addons) #yuuki-pack {
   backdrop-filter: none !important;
 }
 
 html.mn-enabled:not(.mn-no-addons) :is(.yuuki-window, #yuuki-pack, .ar-minimalist-window, .yk-fe-tipinfo, .ydropdown-menu, .ymodal-content, .ypopover, .yk-dark-tooltip, .yk-dr-layout-menu, .yk-eqr-layout-menu) {
   background-color: var(--mn-bg-glass) !important;
-  background-image: none !important;
+  background-image: var(--mn-cozy-sheen) !important;
   border: 1px solid var(--mn-border-default) !important;
+  border-top-color: var(--mn-border-gold) !important;
   border-radius: var(--mn-radius-md) !important;
   box-shadow: var(--mn-shadow-md) !important;
   color: var(--mn-text-primary) !important;
@@ -1868,9 +1973,9 @@ html.mn-enabled:not(.mn-no-addons) :is(.yuuki-window, #yuuki-pack, .ar-minimalis
 
 html.mn-enabled:not(.mn-no-addons) :is(.yuuki-window-header, #yuuki-pack .draggable-header, #yuuki-pack .content-header, #yuuki-pack .content-footer) {
   background-color: var(--mn-bg-elevated) !important;
-  background-image: none !important;
+  background-image: var(--mn-cozy-header-bg) !important;
   border-color: var(--mn-border-subtle) !important;
-  color: var(--mn-text-primary) !important;
+  color: var(--mn-gold-soft) !important;
 }
 
 html.mn-enabled:not(.mn-no-addons) :is(.ycard, .ylist-group-item, .addon, .yk-ps-section, .yk-set-group, .yk-ar-set-section, .yk-dr-settings-section, .yk-eqr-settings section) {
@@ -1889,27 +1994,25 @@ html.mn-enabled:not(.mn-no-addons) :is(.yk-btn, .ybtn, #yuuki-pack .btn, #theme-
 
 html.mn-enabled:not(.mn-no-addons) :is(.yk-btn, .ybtn, #yuuki-pack .btn, .yk-dr-eq-merge-btn):hover {
   background-image: linear-gradient(180deg, var(--mn-btn-hover-top) 0%, var(--mn-btn-hover-bot) 100%) !important;
-  border-color: var(--mn-border-accent) !important;
+  border-color: var(--mn-border-gold-hi) !important;
 }
 
-/* Spalarka "Ulepsz z EQ" button -> Dignified Wine-Burgundy instead of loud crimson */
 html.mn-enabled:not(.mn-no-addons) :is(.yk-fe-tray-go, .ykfe-up-go) {
   background-color: var(--mn-danger-bg) !important;
   background-image: none !important;
   border: 1px solid var(--mn-danger-border) !important;
-  color: #f0ccd8 !important;
+  color: #f4d0dc !important;
 }
 
 html.mn-enabled:not(.mn-no-addons) :is(.yk-fe-tray-go, .ykfe-up-go):hover {
-  background-color: #4a2335 !important;
-  border-color: #964765 !important;
+  background-color: #4f2539 !important;
+  border-color: #a34d6e !important;
 }
 
-/* Quest Window+ tabs (replaces bright yellow active underline with calm amethyst) */
 html.mn-enabled:not(.mn-no-addons) .yuuki-window .tabs .tab.active,
 html.mn-enabled:not(.mn-no-addons) .yk-qw .tabs .tab.active {
-  border-bottom-color: var(--mn-accent-hover) !important;
-  color: var(--mn-text-primary) !important;
+  border-bottom-color: var(--mn-gold-soft) !important;
+  color: var(--mn-gold-soft) !important;
 }
 
 html.mn-enabled:not(.mn-no-addons) :is(.yk-input, .yk-select, .yform-control, .yform-select, .yk-pack-input, .yk-qw-search) {
@@ -1925,20 +2028,18 @@ html.mn-enabled:not(.mn-no-addons) :is(.yk-fe-slot, .ykfe-up-icon, .ykfe-up-ingr
   border-radius: var(--mn-radius-xs) !important;
 }
 
-/* ==========================================================================
-   2. NI ESSENTIALS / DAD (.dad-popup, #dad-tp-bag, .dad-*)
-   ========================================================================== */
-
+/* --- 2. NI ESSENTIALS / DAD --- */
 html.mn-enabled:not(.mn-no-addons) :is(.dad-popup, #dad-tp-bag, .dad-market-bar, .dad-first-run, .dad-emots-panel, .dad-pets-popup, .dad-quests-popup, .dad-mail, .dad-market, .dad-staff, .dad-guide, [id^="dad-popup-"]) {
-  --margo-addon-bg:       #14111e;
-  --margo-addon-surface:  #1b1728;
-  --margo-addon-border:   rgba(158, 144, 206, 0.25);
-  --margo-addon-accent:   #7864b2;
-  --margo-addon-text:     #e7e2f4;
+  --margo-addon-bg:       #181226;
+  --margo-addon-surface:  #211933;
+  --margo-addon-border:   rgba(178, 154, 224, 0.26);
+  --margo-addon-accent:   #e0c082;
+  --margo-addon-text:     #f2ecf9;
   background-color:       var(--mn-bg-glass) !important;
-  background-image:       none !important;
+  background-image:       var(--mn-cozy-sheen) !important;
   border-image:           none !important;
   border:                 1px solid var(--mn-border-default) !important;
+  border-top-color:       var(--mn-border-gold) !important;
   border-radius:          var(--mn-radius-md) !important;
   box-shadow:             var(--mn-shadow-md) !important;
   color:                  var(--mn-text-primary) !important;
@@ -1959,18 +2060,15 @@ html.mn-enabled:not(.mn-no-addons) :is(.dad-slot, .dad-eq-slot, .dad-tp-slot) {
   border-radius: var(--mn-radius-xs) !important;
 }
 
-/* ==========================================================================
-   3. MADDONZ (#maddonz, .maddonz) & GARGONEM (.gargonem-*) & NERTHUS
-   ========================================================================== */
-
+/* --- 3. MADDONZ, GARGONEM & NERTHUS --- */
 html.mn-enabled:not(.mn-no-addons) :is(#maddonz, .maddonz) {
-  --mz-color-dark-gray: #14111e !important;
-  --mz-color-gray:      #231e34 !important;
-  --mz-color-blue:      #645299 !important;
-  --mz-color-green:     #5fa888 !important;
-  --mz-color-red:       #c76077 !important;
-  --mz-color-teal:      #7864b2 !important;
-  --mz-font-color:      #e7e2f4 !important;
+  --mz-color-dark-gray: #181226 !important;
+  --mz-color-gray:      #2a2040 !important;
+  --mz-color-blue:      #785da8 !important;
+  --mz-color-green:     #69b594 !important;
+  --mz-color-red:       #d16980 !important;
+  --mz-color-teal:      #e0c082 !important;
+  --mz-font-color:      #f2ecf9 !important;
 }
 
 html.mn-enabled:not(.mn-no-addons) .mz-window,
@@ -1994,8 +2092,9 @@ html.mn-enabled:not(.mn-no-addons) .mz-button {
 
 html.mn-enabled:not(.mn-no-addons) :is(.gargonem-window, .gargonem-dock, .gargonem-command-palette, .priw8-window, .priw8-panel, .nerthus-window, .nerthus-panel, .chat-plus-plus-window) {
   background-color: var(--mn-bg-glass) !important;
-  background-image: none !important;
+  background-image: var(--mn-cozy-sheen) !important;
   border: 1px solid var(--mn-border-default) !important;
+  border-top-color: var(--mn-border-gold) !important;
   border-radius: var(--mn-radius-md) !important;
   box-shadow: var(--mn-shadow-md) !important;
   color: var(--mn-text-primary) !important;
@@ -2015,14 +2114,12 @@ html.mn-enabled:not(.mn-no-addons) .gargonem-button {
   border-radius: var(--mn-radius-sm) !important;
 }
 
-/* ==========================================================================
-   4. STANDALONE FLOATING WIDGETS (DOBIJATOR, AUTO F, TYTAN HELPER, ETC.)
-   Tagged lightly by Nocturne v3 shallow scanner (zero subtree overhead)
-   ========================================================================== */
-
+/* --- 4. STANDALONE MICRO-WIDGETS (DOBIJATOR, AUTO F, TYTAN HELPER) --- */
 html.mn-enabled:not(.mn-no-addons) [data-mn-addon="panel"] {
   background-color: var(--mn-bg-glass) !important;
+  background-image: var(--mn-cozy-sheen) !important;
   border-color: var(--mn-border-default) !important;
+  border-top-color: var(--mn-border-gold) !important;
   border-radius: var(--mn-radius-md) !important;
   box-shadow: var(--mn-shadow-md) !important;
   color: var(--mn-text-primary);
@@ -2044,7 +2141,7 @@ html.mn-enabled:not(.mn-no-addons) [data-mn-addon="btn"] {
 
 html.mn-enabled:not(.mn-no-addons) [data-mn-addon="btn"]:hover {
   background-image: linear-gradient(180deg, var(--mn-btn-hover-top) 0%, var(--mn-btn-hover-bot) 100%) !important;
-  border-color: var(--mn-border-accent) !important;
+  border-color: var(--mn-border-gold-hi) !important;
 }
 
 html.mn-enabled:not(.mn-no-addons) [data-mn-addon="btn-primary"] {
@@ -2060,10 +2157,9 @@ html.mn-enabled:not(.mn-no-addons) [data-mn-addon="btn-danger"] {
   background-image: none !important;
   border: 1px solid var(--mn-danger-border) !important;
   border-radius: var(--mn-radius-sm) !important;
-  color: #f0ccd8 !important;
+  color: #f4d0dc !important;
 }
 
-/* Safety Shields */
 .priw8-item-overlay,
 .priw8-item-small-icon {
   background: transparent !important;
@@ -2077,56 +2173,55 @@ canvas {
 }
 
 /* ==========================================================================
-   MARGONEM NOCTURNE v3.0 — 06: QUICK-SETTINGS DRAWER, SI FALLBACK & LOBBY
+   MARGONEM NOCTURNE v4.0 "COZY TWILIGHT" — 06: DRAWER, SI FALLBACK & LOBBY
    ========================================================================== */
 
-/* Subtle crisp stack counts */
 html.mn-enabled .interface-layer .amount,
 html.mn-enabled .item .amount {
   font-family: var(--mn-font-mono);
   font-size: 10.5px;
   font-weight: 700;
-  color: #f4f1fb !important;
+  color: #faf4ff !important;
   text-shadow: 0 1px 2px #000, 0 0 3px #000;
 }
 
-/* --- Nocturne v3 Quick-Settings Drawer (Positioned cleanly above bottom-right bar!) --- */
+/* --- Cozy Moon Button tucked cleanly onto the empty bottom bar (NEVER overlaps SPALARKA!) --- */
 #mn-launcher-btn {
   position: fixed;
-  right: 12px;
-  bottom: 54px;
+  right: 272px;
+  bottom: 7px;
   z-index: 99998;
-  width: 28px;
-  height: 28px;
-  border-radius: 6px;
-  background-color: #1b1728;
-  border: 1px solid #625096;
-  color: #cfc4ea;
+  width: 26px;
+  height: 26px;
+  border-radius: 7px;
+  background: linear-gradient(180deg, #2d2244 0%, #1e172f 100%);
+  border: 1px solid rgba(223, 190, 127, 0.42);
+  color: #e0c082;
   display: flex;
   align-items: center;
   justify-content: center;
   cursor: pointer;
-  box-shadow: 0 4px 14px rgba(4, 2, 10, 0.55);
-  opacity: 0.72;
-  transition: opacity 110ms ease-out, background-color 110ms ease-out;
+  box-shadow: 0 3px 10px rgba(6, 3, 14, 0.55);
+  opacity: 0.78;
+  transition: opacity 120ms ease-out, border-color 120ms ease-out;
 }
 
 #mn-launcher-btn:hover {
   opacity: 1;
-  background-color: #2c2542;
+  border-color: rgba(223, 190, 127, 0.72);
 }
 
 #mn-settings-panel {
   position: fixed;
-  right: 12px;
-  bottom: 90px;
+  right: 272px;
+  bottom: 42px;
   z-index: 99999;
-  width: 284px;
-  background-color: #1b1728;
-  border: 1px solid rgba(134, 114, 198, 0.56);
-  border-radius: 8px;
-  box-shadow: 0 14px 36px rgba(3, 1, 9, 0.72);
-  color: #e7e2f4;
+  width: 286px;
+  background: radial-gradient(ellipse 85% 42% at 50% 0%, rgba(176, 136, 232, 0.12) 0%, transparent 72%), #211933;
+  border: 1px solid rgba(223, 190, 127, 0.38);
+  border-radius: 10px;
+  box-shadow: 0 16px 40px rgba(5, 2, 12, 0.75);
+  color: #f2ecf9;
   font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   font-size: 12px;
   padding: 12px;
@@ -2143,22 +2238,22 @@ html.mn-enabled .item .amount {
   justify-content: space-between;
   padding-bottom: 8px;
   margin-bottom: 10px;
-  border-bottom: 1px solid rgba(158, 144, 206, 0.14);
+  border-bottom: 1px solid rgba(178, 154, 224, 0.16);
 }
 
 #mn-settings-panel .mn-sp-title {
   font-size: 13px;
   font-weight: 600;
-  color: #e7e2f4;
+  color: #e0c082;
 }
 
 #mn-settings-panel .mn-sp-ver {
   font-family: 'JetBrains Mono', monospace;
   font-size: 10px;
-  color: #cfc4ea;
-  background-color: #282042;
-  border: 1px solid #625096;
-  padding: 1px 6px;
+  color: #e0c082;
+  background-color: #2d2247;
+  border: 1px solid rgba(223, 190, 127, 0.40);
+  padding: 1px 7px;
   border-radius: 999px;
 }
 
@@ -2167,7 +2262,7 @@ html.mn-enabled .item .amount {
   align-items: center;
   justify-content: space-between;
   padding: 6px 0;
-  border-bottom: 1px solid rgba(158, 144, 206, 0.14);
+  border-bottom: 1px solid rgba(178, 154, 224, 0.14);
   cursor: pointer;
 }
 
@@ -2176,28 +2271,28 @@ html.mn-enabled .item .amount {
 }
 
 #mn-settings-panel .mn-sp-label {
-  color: #e7e2f4;
+  color: #f2ecf9;
   font-weight: 500;
 }
 
 #mn-settings-panel .mn-sp-sub {
   display: block;
   font-size: 10.5px;
-  color: #756c8e;
+  color: #82749e;
 }
 
 #mn-settings-panel .mn-sp-pills {
   display: flex;
-  gap: 4px;
+  gap: 5px;
   margin-top: 6px;
 }
 
 #mn-settings-panel .mn-pill {
   flex: 1;
-  background-color: #231e34;
-  border: 1px solid rgba(158, 144, 206, 0.25);
-  border-radius: 4px;
-  color: #a89fbe;
+  background-color: #2a2040;
+  border: 1px solid rgba(178, 154, 224, 0.26);
+  border-radius: 5px;
+  color: #b8aad1;
   font-size: 11px;
   font-weight: 500;
   padding: 4px 6px;
@@ -2206,9 +2301,9 @@ html.mn-enabled .item .amount {
 }
 
 #mn-settings-panel .mn-pill.active {
-  background-color: #352b54;
-  border-color: #625096;
-  color: #e7e2f4;
+  background-color: #3e2f61;
+  border-color: rgba(223, 190, 127, 0.55);
+  color: #e0c082;
   font-weight: 600;
 }
 
@@ -2217,8 +2312,8 @@ html.mn-enabled .item .amount {
   width: 32px;
   height: 18px;
   border-radius: 999px;
-  background-color: #0e0c15;
-  border: 1px solid rgba(158, 144, 206, 0.38);
+  background-color: #110d1b;
+  border: 1px solid rgba(178, 154, 224, 0.38);
   position: relative;
   cursor: pointer;
   flex-shrink: 0;
@@ -2232,18 +2327,18 @@ html.mn-enabled .item .amount {
   width: 12px;
   height: 12px;
   border-radius: 50%;
-  background-color: #756c8e;
-  transition: transform 110ms ease-out, background-color 110ms ease-out;
+  background-color: #82749e;
+  transition: transform 120ms ease-out, background-color 120ms ease-out;
 }
 
 #mn-settings-panel .mn-toggle:checked {
-  background-color: #352b54;
-  border-color: #625096;
+  background-color: #3e2f61;
+  border-color: rgba(223, 190, 127, 0.50);
 }
 
 #mn-settings-panel .mn-toggle:checked::after {
   transform: translateX(14px);
-  background-color: #cfc4ea;
+  background-color: #e0c082;
 }
 
 #mn-settings-panel .mn-sp-actions {
@@ -2251,15 +2346,15 @@ html.mn-enabled .item .amount {
   gap: 6px;
   margin-top: 10px;
   padding-top: 8px;
-  border-top: 1px solid rgba(158, 144, 206, 0.14);
+  border-top: 1px solid rgba(178, 154, 224, 0.14);
 }
 
 #mn-settings-panel .mn-sp-action-btn {
   flex: 1;
-  background-color: #231e34;
-  border: 1px solid rgba(158, 144, 206, 0.25);
-  border-radius: 4px;
-  color: #a89fbe;
+  background-color: #2a2040;
+  border: 1px solid rgba(178, 154, 224, 0.28);
+  border-radius: 5px;
+  color: #e0c082;
   font-size: 11px;
   font-weight: 500;
   padding: 5px 6px;
@@ -2268,12 +2363,12 @@ html.mn-enabled .item .amount {
 }
 
 #mn-settings-panel .mn-sp-action-btn:hover {
-  background-color: #2d2642;
-  border-color: #7864b2;
-  color: #e7e2f4;
+  background-color: #34284e;
+  border-color: rgba(223, 190, 127, 0.58);
+  color: #fff6e0;
 }
 
-/* --- Graceful SI (Stary Interfejs) Fallback --- */
+/* --- Graceful SI Fallback & Lobby --- */
 html.mn-enabled :is(#panel, #chat, #dlgwin, #shop, #mails, #clanbox, #battle, #skills, #addons, #config, #depo, #auctions, #quest-log-window, #lootbox) {
   background-color: var(--mn-bg-base) !important;
   border: 1px solid var(--mn-border-default) !important;
@@ -2281,7 +2376,6 @@ html.mn-enabled :is(#panel, #chat, #dlgwin, #shop, #mails, #clanbox, #battle, #s
   color: var(--mn-text-primary) !important;
 }
 
-/* --- www.margonem.pl Lobby & Character Selection --- */
 html.mn-enabled.mn-lobby,
 html.mn-enabled.mn-lobby :is(body, .body-container, .main-content, .c-container) {
   background-color: var(--mn-bg-deep) !important;
@@ -2290,7 +2384,7 @@ html.mn-enabled.mn-lobby :is(body, .body-container, .main-content, .c-container)
 
 html.mn-enabled.mn-lobby :is(.c-panel, .character-box, .world-box, .charc, .card, .modal-content, .news-box) {
   background-color: var(--mn-bg-base) !important;
-  background-image: none !important;
+  background-image: var(--mn-cozy-sheen) !important;
   border: 1px solid var(--mn-border-default) !important;
   border-radius: var(--mn-radius-md) !important;
   color: var(--mn-text-primary) !important;

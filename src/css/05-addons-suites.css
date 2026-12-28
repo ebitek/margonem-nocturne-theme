@@ -1,48 +1,40 @@
 /* ==========================================================================
-   MARGONEM NOCTURNE v3.0 — 05: YUUKI PACK, NI ESSENTIALS / DAD, MADDONZ,
-   GARGONEM, NERTHUS & STANDALONE WIDGETS (DOBIJATOR, AUTO F, TYTAN HELPER)
-   100% Pure CSS Variables & Verified Selectors — Zero MutationObserver Lag!
+   MARGONEM NOCTURNE v4.0 "COZY TWILIGHT" — 05: ALL ADDON SUITES
+   Yuuki Pack, NI Essentials/DAD, Maddonz, Gargonem, Nerthus & Standalone Widgets
    ========================================================================== */
 
-/* ==========================================================================
-   1. YUUKI PACK (Quest Window+, Sortownik, Spalarka, Klanowicze, Online,
-      Minutnik, Okno przelogowywania, Manager Pill)
-   ========================================================================== */
-
+/* --- 1. YUUKI PACK --- */
 html.mn-enabled:not(.mn-no-addons) :is(#yuuki-pack-wrapper, .yuuki-window, #yuuki-pack, .ar-minimalist-window, .yk-qw, .yk-qw-settings, .yk-fe, .yk-fe-tipinfo) {
-  /* Native Yuuki Pack Bootstrap & Module Variables */
-  --yp-body-bg:                #14111e !important;
-  --yp-body-color:             #e7e2f4 !important;
-  --yp-emphasis-color:         #f3effc !important;
-  --yp-secondary-color:        #a89fbe !important;
-  --yp-secondary-bg:           #1b1728 !important;
-  --yp-tertiary-bg:            #231e34 !important;
-  --yp-border-color:           rgba(158, 144, 206, 0.24) !important;
-  --yp-link-color:             #b8a5e6 !important;
-  --yp-primary:                #645299 !important;
-  --yp-danger-bg-subtle:       #381c28 !important;
-  --yp-success-bg-subtle:      rgba(95, 168, 136, 0.16) !important;
-  --yp-warning-bg-subtle:      rgba(209, 171, 111, 0.15) !important;
-  --yk-bg:                     #14111e !important;
-  --yk-surface:                #1b1728 !important;
-  --yk-border:                 rgba(158, 144, 206, 0.24) !important;
-  --yk-accent:                 #7864b2 !important;
-  --fe-bg:                     #14111e !important;
-  --fe-surface:                #1b1728 !important;
-  --fe-border:                 rgba(158, 144, 206, 0.24) !important;
-  --fe-accent:                 #7864b2 !important;
-  font-family:                 var(--mn-font-sans) !important;
+  --yp-body-bg:           #181226 !important;
+  --yp-body-color:        #f2ecf9 !important;
+  --yp-emphasis-color:    #faf5ff !important;
+  --yp-secondary-color:   #b8aad1 !important;
+  --yp-secondary-bg:      #211933 !important;
+  --yp-tertiary-bg:       #2a2040 !important;
+  --yp-border-color:      rgba(178, 154, 224, 0.26) !important;
+  --yp-link-color:        #e0c082 !important;
+  --yp-primary:           #785da8 !important;
+  --yp-danger-bg-subtle:  #3d1e2e !important;
+  --yk-bg:                #181226 !important;
+  --yk-surface:           #211933 !important;
+  --yk-border:            rgba(178, 154, 224, 0.26) !important;
+  --yk-accent:            #e0c082 !important;
+  --fe-bg:                #181226 !important;
+  --fe-surface:           #211933 !important;
+  --fe-border:            rgba(178, 154, 224, 0.26) !important;
+  --fe-accent:            #e0c082 !important;
+  font-family:            var(--mn-font-sans) !important;
 }
 
-/* Explicit FPS Win: disable Chromium blur over live Margonem canvas */
 html.mn-enabled:not(.mn-no-addons) #yuuki-pack {
   backdrop-filter: none !important;
 }
 
 html.mn-enabled:not(.mn-no-addons) :is(.yuuki-window, #yuuki-pack, .ar-minimalist-window, .yk-fe-tipinfo, .ydropdown-menu, .ymodal-content, .ypopover, .yk-dark-tooltip, .yk-dr-layout-menu, .yk-eqr-layout-menu) {
   background-color: var(--mn-bg-glass) !important;
-  background-image: none !important;
+  background-image: var(--mn-cozy-sheen) !important;
   border: 1px solid var(--mn-border-default) !important;
+  border-top-color: var(--mn-border-gold) !important;
   border-radius: var(--mn-radius-md) !important;
   box-shadow: var(--mn-shadow-md) !important;
   color: var(--mn-text-primary) !important;
@@ -50,9 +42,9 @@ html.mn-enabled:not(.mn-no-addons) :is(.yuuki-window, #yuuki-pack, .ar-minimalis
 
 html.mn-enabled:not(.mn-no-addons) :is(.yuuki-window-header, #yuuki-pack .draggable-header, #yuuki-pack .content-header, #yuuki-pack .content-footer) {
   background-color: var(--mn-bg-elevated) !important;
-  background-image: none !important;
+  background-image: var(--mn-cozy-header-bg) !important;
   border-color: var(--mn-border-subtle) !important;
-  color: var(--mn-text-primary) !important;
+  color: var(--mn-gold-soft) !important;
 }
 
 html.mn-enabled:not(.mn-no-addons) :is(.ycard, .ylist-group-item, .addon, .yk-ps-section, .yk-set-group, .yk-ar-set-section, .yk-dr-settings-section, .yk-eqr-settings section) {
@@ -71,27 +63,25 @@ html.mn-enabled:not(.mn-no-addons) :is(.yk-btn, .ybtn, #yuuki-pack .btn, #theme-
 
 html.mn-enabled:not(.mn-no-addons) :is(.yk-btn, .ybtn, #yuuki-pack .btn, .yk-dr-eq-merge-btn):hover {
   background-image: linear-gradient(180deg, var(--mn-btn-hover-top) 0%, var(--mn-btn-hover-bot) 100%) !important;
-  border-color: var(--mn-border-accent) !important;
+  border-color: var(--mn-border-gold-hi) !important;
 }
 
-/* Spalarka "Ulepsz z EQ" button -> Dignified Wine-Burgundy instead of loud crimson */
 html.mn-enabled:not(.mn-no-addons) :is(.yk-fe-tray-go, .ykfe-up-go) {
   background-color: var(--mn-danger-bg) !important;
   background-image: none !important;
   border: 1px solid var(--mn-danger-border) !important;
-  color: #f0ccd8 !important;
+  color: #f4d0dc !important;
 }
 
 html.mn-enabled:not(.mn-no-addons) :is(.yk-fe-tray-go, .ykfe-up-go):hover {
-  background-color: #4a2335 !important;
-  border-color: #964765 !important;
+  background-color: #4f2539 !important;
+  border-color: #a34d6e !important;
 }
 
-/* Quest Window+ tabs (replaces bright yellow active underline with calm amethyst) */
 html.mn-enabled:not(.mn-no-addons) .yuuki-window .tabs .tab.active,
 html.mn-enabled:not(.mn-no-addons) .yk-qw .tabs .tab.active {
-  border-bottom-color: var(--mn-accent-hover) !important;
-  color: var(--mn-text-primary) !important;
+  border-bottom-color: var(--mn-gold-soft) !important;
+  color: var(--mn-gold-soft) !important;
 }
 
 html.mn-enabled:not(.mn-no-addons) :is(.yk-input, .yk-select, .yform-control, .yform-select, .yk-pack-input, .yk-qw-search) {
@@ -107,20 +97,18 @@ html.mn-enabled:not(.mn-no-addons) :is(.yk-fe-slot, .ykfe-up-icon, .ykfe-up-ingr
   border-radius: var(--mn-radius-xs) !important;
 }
 
-/* ==========================================================================
-   2. NI ESSENTIALS / DAD (.dad-popup, #dad-tp-bag, .dad-*)
-   ========================================================================== */
-
+/* --- 2. NI ESSENTIALS / DAD --- */
 html.mn-enabled:not(.mn-no-addons) :is(.dad-popup, #dad-tp-bag, .dad-market-bar, .dad-first-run, .dad-emots-panel, .dad-pets-popup, .dad-quests-popup, .dad-mail, .dad-market, .dad-staff, .dad-guide, [id^="dad-popup-"]) {
-  --margo-addon-bg:       #14111e;
-  --margo-addon-surface:  #1b1728;
-  --margo-addon-border:   rgba(158, 144, 206, 0.25);
-  --margo-addon-accent:   #7864b2;
-  --margo-addon-text:     #e7e2f4;
+  --margo-addon-bg:       #181226;
+  --margo-addon-surface:  #211933;
+  --margo-addon-border:   rgba(178, 154, 224, 0.26);
+  --margo-addon-accent:   #e0c082;
+  --margo-addon-text:     #f2ecf9;
   background-color:       var(--mn-bg-glass) !important;
-  background-image:       none !important;
+  background-image:       var(--mn-cozy-sheen) !important;
   border-image:           none !important;
   border:                 1px solid var(--mn-border-default) !important;
+  border-top-color:       var(--mn-border-gold) !important;
   border-radius:          var(--mn-radius-md) !important;
   box-shadow:             var(--mn-shadow-md) !important;
   color:                  var(--mn-text-primary) !important;
@@ -141,18 +129,15 @@ html.mn-enabled:not(.mn-no-addons) :is(.dad-slot, .dad-eq-slot, .dad-tp-slot) {
   border-radius: var(--mn-radius-xs) !important;
 }
 
-/* ==========================================================================
-   3. MADDONZ (#maddonz, .maddonz) & GARGONEM (.gargonem-*) & NERTHUS
-   ========================================================================== */
-
+/* --- 3. MADDONZ, GARGONEM & NERTHUS --- */
 html.mn-enabled:not(.mn-no-addons) :is(#maddonz, .maddonz) {
-  --mz-color-dark-gray: #14111e !important;
-  --mz-color-gray:      #231e34 !important;
-  --mz-color-blue:      #645299 !important;
-  --mz-color-green:     #5fa888 !important;
-  --mz-color-red:       #c76077 !important;
-  --mz-color-teal:      #7864b2 !important;
-  --mz-font-color:      #e7e2f4 !important;
+  --mz-color-dark-gray: #181226 !important;
+  --mz-color-gray:      #2a2040 !important;
+  --mz-color-blue:      #785da8 !important;
+  --mz-color-green:     #69b594 !important;
+  --mz-color-red:       #d16980 !important;
+  --mz-color-teal:      #e0c082 !important;
+  --mz-font-color:      #f2ecf9 !important;
 }
 
 html.mn-enabled:not(.mn-no-addons) .mz-window,
@@ -176,8 +161,9 @@ html.mn-enabled:not(.mn-no-addons) .mz-button {
 
 html.mn-enabled:not(.mn-no-addons) :is(.gargonem-window, .gargonem-dock, .gargonem-command-palette, .priw8-window, .priw8-panel, .nerthus-window, .nerthus-panel, .chat-plus-plus-window) {
   background-color: var(--mn-bg-glass) !important;
-  background-image: none !important;
+  background-image: var(--mn-cozy-sheen) !important;
   border: 1px solid var(--mn-border-default) !important;
+  border-top-color: var(--mn-border-gold) !important;
   border-radius: var(--mn-radius-md) !important;
   box-shadow: var(--mn-shadow-md) !important;
   color: var(--mn-text-primary) !important;
@@ -197,14 +183,12 @@ html.mn-enabled:not(.mn-no-addons) .gargonem-button {
   border-radius: var(--mn-radius-sm) !important;
 }
 
-/* ==========================================================================
-   4. STANDALONE FLOATING WIDGETS (DOBIJATOR, AUTO F, TYTAN HELPER, ETC.)
-   Tagged lightly by Nocturne v3 shallow scanner (zero subtree overhead)
-   ========================================================================== */
-
+/* --- 4. STANDALONE MICRO-WIDGETS (DOBIJATOR, AUTO F, TYTAN HELPER) --- */
 html.mn-enabled:not(.mn-no-addons) [data-mn-addon="panel"] {
   background-color: var(--mn-bg-glass) !important;
+  background-image: var(--mn-cozy-sheen) !important;
   border-color: var(--mn-border-default) !important;
+  border-top-color: var(--mn-border-gold) !important;
   border-radius: var(--mn-radius-md) !important;
   box-shadow: var(--mn-shadow-md) !important;
   color: var(--mn-text-primary);
@@ -226,7 +210,7 @@ html.mn-enabled:not(.mn-no-addons) [data-mn-addon="btn"] {
 
 html.mn-enabled:not(.mn-no-addons) [data-mn-addon="btn"]:hover {
   background-image: linear-gradient(180deg, var(--mn-btn-hover-top) 0%, var(--mn-btn-hover-bot) 100%) !important;
-  border-color: var(--mn-border-accent) !important;
+  border-color: var(--mn-border-gold-hi) !important;
 }
 
 html.mn-enabled:not(.mn-no-addons) [data-mn-addon="btn-primary"] {
@@ -242,10 +226,9 @@ html.mn-enabled:not(.mn-no-addons) [data-mn-addon="btn-danger"] {
   background-image: none !important;
   border: 1px solid var(--mn-danger-border) !important;
   border-radius: var(--mn-radius-sm) !important;
-  color: #f0ccd8 !important;
+  color: #f4d0dc !important;
 }
 
-/* Safety Shields */
 .priw8-item-overlay,
 .priw8-item-small-icon {
   background: transparent !important;

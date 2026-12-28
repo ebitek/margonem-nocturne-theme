@@ -1,128 +1,136 @@
 /* ==========================================================================
-   MARGONEM NOCTURNE v3.0 — 00: DESIGN TOKENS & TYPOGRAPHY
-   Muted Obsidian-Violet • 0 Heavy PNGs • 0 Backdrop-Filter Lag • 60+ FPS
-   Scoped cleanly to html.mn-enabled for instant, leak-free toggle (Alt+Shift+N)
+   MARGONEM NOCTURNE v4.0 "COZY TWILIGHT" — 00: DESIGN TOKENS & TYPOGRAPHY
+   Warm Velvet Plum • Soft Candlelight Gold • Gentle Lavender • 0 PNGs • 60+ FPS
    ========================================================================== */
 
 html.mn-enabled {
-  /* --- Surfaces (Deep Muted Obsidian-Violet — Calm, Clean, Eye-Friendly) --- */
-  --mn-bg-deep:         #0e0c15;
-  --mn-bg-base:         #14111e;
-  --mn-bg-elevated:     #1b1728;
-  --mn-bg-surface:      #231e34;
-  --mn-bg-hover:        #2d2642;
-  --mn-bg-active:       #362e50;
-  --mn-bg-glass:        rgba(20, 17, 30, 0.94);
-  --mn-bg-glass-heavy:  rgba(14, 12, 21, 0.97);
-  --mn-bg-scrim:        rgba(6, 4, 12, 0.74);
+  /* --- Cozy Warm Velvet-Plum Surfaces (Alive, Inviting, Zero Cold Dead Gray) --- */
+  --mn-bg-deep:         #110d1b;
+  --mn-bg-base:         #181226;
+  --mn-bg-elevated:     #211933;
+  --mn-bg-surface:      #2a2040;
+  --mn-bg-hover:        #34284e;
+  --mn-bg-active:       #3d2f5c;
+  --mn-bg-glass:        rgba(24, 18, 38, 0.95);
+  --mn-bg-glass-heavy:  rgba(17, 13, 27, 0.97);
+  --mn-bg-scrim:        rgba(9, 6, 17, 0.72);
 
-  /* --- Borders & Hairlines (Crisp 1px Restrained Lavender-Slate) --- */
-  --mn-border-subtle:   rgba(158, 144, 206, 0.14);
-  --mn-border-default:  rgba(158, 144, 206, 0.25);
-  --mn-border-strong:   rgba(158, 144, 206, 0.38);
-  --mn-border-accent:   rgba(134, 114, 198, 0.56);
+  /* --- Cozy Ambient Sheen (1 Lightweight Radial Gradient — Zero GPU Cost!) --- */
+  --mn-cozy-sheen:      radial-gradient(ellipse 85% 42% at 50% 0%, rgba(176, 136, 232, 0.11) 0%, transparent 72%);
+  --mn-cozy-header-bg:  linear-gradient(180deg, #2d2244 0%, #201832 100%);
 
-  /* --- Primary Accent (Restrained Dark Amethyst — Zero Neon, Zero Pastel) --- */
-  --mn-accent:          #645299;
-  --mn-accent-hover:    #7864b2;
-  --mn-accent-pressed:  #51427d;
-  --mn-accent-soft:     rgba(116, 97, 178, 0.22);
-  --mn-accent-softer:   rgba(116, 97, 178, 0.10);
-  --mn-accent-text:     #cfc4ea;
+  /* --- Borders (Soft Lavender-Plum + Subtle Warm Candlelight Gold) --- */
+  --mn-border-subtle:   rgba(178, 154, 224, 0.15);
+  --mn-border-default:  rgba(178, 154, 224, 0.26);
+  --mn-border-strong:   rgba(186, 162, 232, 0.40);
+  --mn-border-accent:   rgba(164, 134, 222, 0.56);
+  --mn-border-gold:     rgba(223, 190, 127, 0.34);
+  --mn-border-gold-hi:  rgba(223, 190, 127, 0.55);
 
-  /* --- Restrained Slate-Violet Buttons (Never Plastic Bright Purple) --- */
-  --mn-btn-top:         #252038;
-  --mn-btn-bot:         #1c172b;
-  --mn-btn-hover-top:   #302948;
-  --mn-btn-hover-bot:   #241e38;
-  --mn-btn-border:      rgba(158, 144, 206, 0.28);
-  --mn-btn-pri-top:     #352b54;
-  --mn-btn-pri-bot:     #282042;
-  --mn-btn-pri-hover:   #413566;
-  --mn-btn-pri-border:  #625096;
+  /* --- Primary & Warm Cozy Accents (Never Neon, Never Sterile) --- */
+  --mn-accent:          #785da8;
+  --mn-accent-hover:    #9073c4;
+  --mn-accent-pressed:  #61498c;
+  --mn-accent-soft:     rgba(136, 108, 196, 0.22);
+  --mn-accent-softer:   rgba(136, 108, 196, 0.11);
+  --mn-accent-text:     #e0d0fa;
+  --mn-gold-soft:       #e0c082;
+  --mn-gold-dim:        #bda068;
 
-  /* --- Text Hierarchy --- */
-  --mn-text-primary:    #e7e2f4;
-  --mn-text-secondary:  #a89fbe;
-  --mn-text-muted:      #756c8e;
-  --mn-text-disabled:   #524b66;
+  /* --- Cozy Buttons (Warm Plum-Velvet, Single Crisp Hairline) --- */
+  --mn-btn-top:         #2c2243;
+  --mn-btn-bot:         #211934;
+  --mn-btn-hover-top:   #382b54;
+  --mn-btn-hover-bot:   #291f40;
+  --mn-btn-border:      rgba(178, 154, 224, 0.30);
+  --mn-btn-pri-top:     #3e2f61;
+  --mn-btn-pri-bot:     #2d2247;
+  --mn-btn-pri-hover:   #4b3a73;
+  --mn-btn-pri-border:  rgba(223, 190, 127, 0.42);
 
-  /* --- Semantic & Resource Colors (Harmonized, Non-Glaring) --- */
-  --mn-hp-top:          #a63550;
-  --mn-hp-bot:          #651c2f;
-  --mn-exp-start:       #5a4991;
-  --mn-exp-end:         #826cc4;
-  --mn-mana-start:      #395782;
-  --mn-mana-end:        #527ab3;
-  --mn-energy-start:    #366b70;
-  --mn-energy-end:      #4f9499;
-  --mn-gold:            #d6b470;
-  --mn-sl:              #b698e0;
-  --mn-success:         #5fa888;
-  --mn-success-bg:      rgba(95, 168, 136, 0.16);
-  --mn-warning:         #d1ab6f;
-  --mn-warning-bg:      rgba(209, 171, 111, 0.15);
-  --mn-danger:          #c76077;
-  --mn-danger-bg:       #381c28;
-  --mn-danger-border:   #783952;
-  --mn-info:            #6d99c9;
+  /* --- Warm Cream-Lavender Typography --- */
+  --mn-text-primary:    #f2ecf9;
+  --mn-text-secondary:  #b8aad1;
+  --mn-text-muted:      #82749e;
+  --mn-text-disabled:   #5b5073;
+
+  /* --- Semantic & Resource Colors (Warm Cozy RPG Palette) --- */
+  --mn-hp-top:          #be405e;
+  --mn-hp-bot:          #701d35;
+  --mn-exp-start:       #6d55a6;
+  --mn-exp-end:         #9e82de;
+  --mn-mana-start:      #426496;
+  --mn-mana-end:        #618cc9;
+  --mn-energy-start:    #3f787d;
+  --mn-energy-end:      #5ca3a8;
+  --mn-gold:            #e2c078;
+  --mn-sl:              #c9a6f2;
+  --mn-success:         #69b594;
+  --mn-success-bg:      rgba(105, 181, 148, 0.16);
+  --mn-warning:         #deb571;
+  --mn-warning-bg:      rgba(222, 181, 113, 0.15);
+  --mn-danger:          #d16980;
+  --mn-danger-bg:       #3d1e2e;
+  --mn-danger-border:   #85405c;
+  --mn-info:            #7aa6d6;
 
   /* --- Margonem Item Rarities --- */
-  --mn-rarity-common:    #9f97b4;
-  --mn-rarity-unique:    #dfc06b;
-  --mn-rarity-heroic:    #6da4dc;
-  --mn-rarity-upgraded:  #be80da;
-  --mn-rarity-legendary: #e0844e;
-  --mn-rarity-artefact:  #d65b6b;
-  --mn-rarity-pursuit:   #63ba8c;
+  --mn-rarity-common:    #a79dbc;
+  --mn-rarity-unique:    #e6c670;
+  --mn-rarity-heroic:    #73ace6;
+  --mn-rarity-upgraded:  #c686e3;
+  --mn-rarity-legendary: #e88b54;
+  --mn-rarity-artefact:  #dc6273;
+  --mn-rarity-pursuit:   #6bc294;
 
   /* --- Typography --- */
   --mn-font-sans: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   --mn-font-ui:   Arimo, 'Plus Jakarta Sans', Arial, sans-serif;
   --mn-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 
-  /* --- Geometry & Elevation (Single-Layer, GPU-Friendly) --- */
+  /* --- Geometry & Elevation --- */
   --mn-radius-xs:   4px;
-  --mn-radius-sm:   5px;
-  --mn-radius-md:   8px;
-  --mn-radius-lg:   10px;
+  --mn-radius-sm:   6px;
+  --mn-radius-md:   9px;
+  --mn-radius-lg:   11px;
   --mn-radius-pill: 999px;
-  --mn-shadow-sm:   0 2px 8px rgba(4, 2, 10, 0.42);
-  --mn-shadow-md:   0 8px 24px rgba(4, 2, 10, 0.58);
-  --mn-shadow-lg:   0 14px 36px rgba(3, 1, 9, 0.72);
-  --mn-ease:        110ms ease-out;
+  --mn-shadow-sm:   0 3px 10px rgba(7, 4, 15, 0.44);
+  --mn-shadow-md:   0 10px 28px rgba(6, 3, 14, 0.58);
+  --mn-shadow-lg:   0 16px 40px rgba(5, 2, 12, 0.72);
+  --mn-ease:        120ms ease-out;
 }
 
-/* Preset 2: Deep Amethyst */
+/* Preset 2: Velvet Berry (warmer plum + richer rose-gold glow) */
 html.mn-enabled.mn-accent-deep {
-  --mn-accent:          #735cb5;
-  --mn-accent-hover:    #8870cf;
-  --mn-btn-pri-top:     #3f3166;
-  --mn-btn-pri-bot:     #2f244f;
-  --mn-btn-pri-hover:   #4d3c7a;
-  --mn-btn-pri-border:  #755eb8;
-  --mn-border-accent:   rgba(148, 120, 224, 0.60);
-  --mn-accent-text:     #dcd0f8;
+  --mn-bg-base:         #1c1328;
+  --mn-bg-elevated:     #261a36;
+  --mn-bg-surface:      #312246;
+  --mn-accent:          #8a63b8;
+  --mn-accent-hover:    #a27ad1;
+  --mn-gold-soft:       #ebca8a;
+  --mn-border-gold:     rgba(235, 202, 138, 0.42);
+  --mn-btn-pri-top:     #49326b;
+  --mn-btn-pri-bot:     #362452;
+  --mn-btn-pri-border:  rgba(235, 202, 138, 0.48);
 }
 
-/* Preset 3: Midnight Slate (ultra-subtle graphite + whisper of violet) */
+/* Preset 3: Moonlit Slate (calm muted graphite-plum) */
 html.mn-enabled.mn-accent-slate {
-  --mn-bg-deep:         #0d0d12;
-  --mn-bg-base:         #14141b;
-  --mn-bg-elevated:     #1a1a24;
-  --mn-bg-surface:      #22222f;
-  --mn-bg-glass:        rgba(20, 20, 27, 0.95);
-  --mn-accent:          #6c6690;
-  --mn-accent-hover:    #8079a8;
-  --mn-btn-pri-top:     #2a293d;
-  --mn-btn-pri-bot:     #201f30;
-  --mn-btn-pri-hover:   #35344c;
-  --mn-btn-pri-border:  #59547d;
-  --mn-border-default:  rgba(160, 158, 188, 0.22);
-  --mn-accent-text:     #cdcadd;
+  --mn-bg-deep:         #0f0e15;
+  --mn-bg-base:         #161520;
+  --mn-bg-elevated:     #1e1c2b;
+  --mn-bg-surface:      #272538;
+  --mn-bg-glass:        rgba(22, 21, 32, 0.95);
+  --mn-accent:          #746c9e;
+  --mn-accent-hover:    #8a81ba;
+  --mn-gold-soft:       #d4bc8c;
+  --mn-border-gold:     rgba(212, 188, 140, 0.24);
+  --mn-btn-pri-top:     #302e47;
+  --mn-btn-pri-bot:     #242236;
+  --mn-btn-pri-border:  rgba(178, 168, 214, 0.36);
 }
 
-/* Performance Mode: Zero shadows & zero transitions for max FPS on wars/low-end PCs */
+/* Performance Mode: Zero shadows & zero transitions */
 html.mn-enabled.mn-perf,
 html.mn-enabled.mn-perf * {
   --mn-shadow-sm: none !important;
@@ -133,7 +141,7 @@ html.mn-enabled.mn-perf * {
   animation: none !important;
 }
 
-/* Base Font (Preserve Arimo on buttons/tabs/HUD numbers so native NI line-height never shifts) */
+/* Base Font */
 html.mn-enabled body,
 html.mn-enabled .game-window-positioner,
 html.mn-enabled .border-window,

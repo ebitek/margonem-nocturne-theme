@@ -1,8 +1,8 @@
 // ==UserScript==
 // @name         Margonem Nocturne — Dark Violet Clean Theme
 // @namespace    https://github.com/ebitek/margonem-nocturne-theme
-// @version      3.0.0
-// @description  Ultra-zoptymalizowany motyw Dark Violet do Margonem.pl (0 ciężkich PNG, 100% belek i 40+ pop-upów NI, natywny Lootlog v4 OKLCH, Yuuki Pack, NI Essentials, Maddonz, Gargonem, Nerthus, Dobijator, Auto F, Tytan Helper).
+// @version      4.0.0
+// @description  Cozy Twilight Dark Violet do Margonem.pl — ciepły aksamitny fiolet ze złotymi detalami, 0 PNG, 0 blur, 100% belek i 40+ pop-upów NI + Lootlog, Yuuki Pack, NI Essentials, Maddonz, Gargonem, Nerthus.
 // @author       ebitek / Nocturne Theme
 // @match        https://*.margonem.pl/*
 // @match        https://margonem.pl/*
@@ -19,8 +19,8 @@
 (function () {
   'use strict';
 
-  const VERSION = '3.0.0';
-  const STORAGE_KEY = 'mn_nocturne_cfg_v3';
+  const VERSION = '4.0.0';
+  const STORAGE_KEY = 'mn_nocturne_cfg_v4';
   const RAW_CSS_URL =
     'https://raw.githubusercontent.com/ebitek/margonem-nocturne-theme/main/dist/nocturne.min.css';
 
@@ -172,7 +172,7 @@
     const btn = document.createElement('button');
     btn.id = 'mn-launcher-btn';
     btn.type = 'button';
-    btn.title = 'Nocturne Theme v3 — Ustawienia (Alt+Shift+N)';
+    btn.title = 'Nocturne Cozy Twilight v4 — Ustawienia (Alt+Shift+N)';
     btn.innerHTML =
       '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
 
@@ -180,15 +180,15 @@
     panel.id = 'mn-settings-panel';
     panel.innerHTML = `
       <div class="mn-sp-head">
-        <span class="mn-sp-title">Nocturne Theme</span>
+        <span class="mn-sp-title">✦ Nocturne Cozy</span>
         <span class="mn-sp-ver">v${VERSION}</span>
       </div>
       <div style="margin-bottom:8px;">
-        <span class="mn-sp-label">Odcień fioletu</span>
+        <span class="mn-sp-label">Klimat motywu</span>
         <div class="mn-sp-pills">
-          <button type="button" class="mn-pill" data-accent="dusk">Dusk</button>
-          <button type="button" class="mn-pill" data-accent="deep">Amethyst</button>
-          <button type="button" class="mn-pill" data-accent="slate">Slate</button>
+          <button type="button" class="mn-pill" data-accent="dusk">Twilight</button>
+          <button type="button" class="mn-pill" data-accent="deep">Berry</button>
+          <button type="button" class="mn-pill" data-accent="slate">Moonlit</button>
         </div>
       </div>
       <label class="mn-sp-row">

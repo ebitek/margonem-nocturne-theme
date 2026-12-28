@@ -1,7 +1,7 @@
 /* ==========================================================================
-   MARGONEM NOCTURNE v3.0 — 01: ALL MARGONEM NI BARS, COLUMNS, HUD & HP ORB
-   Verified exact Margonem NI selectors — ZERO default brown/metal bars!
-   ZERO filter on parent HUD containers — HP orb stays locked & velvet crimson!
+   MARGONEM NOCTURNE v4.0 "COZY TWILIGHT" — 01: BARS, COLUMNS, HUD, STATS & ORB
+   Warm velvet-plum bars with soft candlelight-gold hairlines, cozy potion orb,
+   sleek Rozwiń/Zwiń button, and solid cozy extended-stats panel!
    ========================================================================== */
 
 /* --- Page & Viewport Backdrop --- */
@@ -21,29 +21,28 @@ html.mn-enabled .game-window-positioner .window-mode-border {
 }
 
 /* ==========================================================================
-   1. TOP BAR & TOP CENTER HUD PLATE (Zero Overlap, Zero Default Metal Bar!)
+   1. TOP BAR & TOP CENTER HUD PLATE (Cozy Twilight Velvet + Soft Gold Rim)
    ========================================================================== */
 
-/* Full-width Top Bar Background Strip */
 html.mn-enabled .layer.interface-layer .positioner.top > .bg,
 html.mn-enabled .interface-layer > .top.positioner > .bg {
   background-color: var(--mn-bg-base) !important;
-  background-image: linear-gradient(180deg, #1b1729 0%, #120f1c 100%) !important;
+  background-image: linear-gradient(180deg, #251b38 0%, #161124 100%) !important;
   border-image: none !important;
-  border-bottom: 1px solid var(--mn-border-default) !important;
-  box-shadow: 0 2px 10px rgba(4, 2, 10, 0.50) !important;
+  border: none !important;
+  border-bottom: 1px solid var(--mn-border-gold) !important;
+  box-shadow: 0 2px 12px rgba(6, 3, 14, 0.52) !important;
 }
 
-/* Top Center Hero/Map/Gold/SŁ Plate (342x65 — paint-only, preserves exact coords!) */
 html.mn-enabled .layer.interface-layer .positioner.top .hud-container,
 html.mn-enabled .interface-layer .hud-container {
-  background-color: var(--mn-bg-base) !important;
-  background-image: linear-gradient(180deg, #201b30 0%, #14111f 100%) !important;
+  background-color: var(--mn-bg-elevated) !important;
+  background-image: var(--mn-cozy-sheen), linear-gradient(180deg, #291f3e 0%, #191328 100%) !important;
   border-image: none !important;
-  border: 1px solid var(--mn-border-default) !important;
+  border: 1px solid var(--mn-border-gold) !important;
   border-top: none !important;
-  border-radius: 0 0 var(--mn-radius-lg) var(--mn-radius-lg) !important;
-  box-shadow: var(--mn-shadow-sm), inset 0 -1px 0 rgba(158, 144, 206, 0.14) !important;
+  border-radius: 0 0 12px 12px !important;
+  box-shadow: var(--mn-shadow-sm), inset 0 -1px 0 rgba(223, 190, 127, 0.16) !important;
 }
 
 html.mn-enabled .interface-layer .hud-container .heroname,
@@ -56,7 +55,7 @@ html.mn-enabled .interface-layer .hud-container .hero-data .heroname {
 html.mn-enabled .interface-layer .hud-container .location,
 html.mn-enabled .interface-layer .hud-container .map-data .location,
 html.mn-enabled .interface-layer .hud-container .world-name {
-  color: var(--mn-accent-text) !important;
+  color: var(--mn-gold-soft) !important;
   text-shadow: 0 1px 2px rgba(0, 0, 0, 0.8) !important;
 }
 
@@ -81,40 +80,38 @@ html.mn-enabled .interface-layer .hud-container .btn-min {
 
 html.mn-enabled .interface-layer .hud-container .btn-min:hover {
   background-color: var(--mn-btn-hover-top) !important;
-  border-color: var(--mn-border-accent) !important;
+  border-color: var(--mn-border-gold-hi) !important;
 }
 
-/* Top Matchmaking Queue Timer Pill */
 html.mn-enabled .layer.interface-layer .positioner.top .matchmaking-timer {
   background-color: var(--mn-bg-elevated) !important;
   background-image: none !important;
-  border: 1px solid var(--mn-border-accent) !important;
+  border: 1px solid var(--mn-border-gold) !important;
   border-radius: var(--mn-radius-sm) !important;
-  color: var(--mn-text-primary) !important;
+  color: var(--mn-gold-soft) !important;
 }
 
 /* ==========================================================================
-   2. BOTTOM BAR, HP ORB (100% LOCKED IN SOCKET), EXP/ENERGY/MANA & HOTBAR 1-8
+   2. BOTTOM BAR, COZY POTION HP ORB, EXP/ENERGY/MANA & HOTBAR 1-8
    ========================================================================== */
 
-/* Full-width Bottom Bar Background Strip + Side Widget Wing Extensions */
 html.mn-enabled .layer.interface-layer .positioner.bottom > .bg,
 html.mn-enabled .interface-layer > .bottom.positioner > .bg {
   background-color: var(--mn-bg-base) !important;
-  background-image: linear-gradient(180deg, #191526 0%, #100d19 100%) !important;
+  background-image: linear-gradient(180deg, #211834 0%, #130e20 100%) !important;
   border-image: none !important;
-  border-top: 1px solid var(--mn-border-default) !important;
-  box-shadow: 0 -2px 12px rgba(4, 2, 10, 0.55) !important;
+  border: none !important;
+  border-top: 1px solid var(--mn-border-gold) !important;
+  box-shadow: 0 -2px 14px rgba(6, 3, 14, 0.56) !important;
 }
 
 html.mn-enabled .layer.interface-layer .positioner.bottom .bg-additional-widget-left,
 html.mn-enabled .layer.interface-layer .positioner.bottom .bg-additional-widget-right {
   background-color: var(--mn-bg-base) !important;
-  background-image: linear-gradient(180deg, #1a1628 0%, #110e1a 100%) !important;
+  background-image: linear-gradient(180deg, #221936 0%, #140f22 100%) !important;
   border-top: 1px solid var(--mn-border-default) !important;
 }
 
-/* Central Bottom Panel Plate — replaces bulky silver/brown chrome wings cleanly! */
 html.mn-enabled .bottom-panel-of-bottom-positioner .bottom-panel-graphic,
 html.mn-enabled .interface-layer .bottom-panel-graphic {
   background-image: none !important;
@@ -123,41 +120,40 @@ html.mn-enabled .interface-layer .bottom-panel-graphic {
   pointer-events: none !important;
 }
 
-/* Clean Obsidian-Violet Central Console Deck behind slots & bars (never shifts orb!) */
 html.mn-enabled .bottom-panel-of-bottom-positioner {
   background-image: none !important;
   filter: none !important;
 }
 
+/* Cozy Velvet-Plum Central Console Deck with Soft Candlelight-Gold Rim */
 html.mn-enabled .bottom-panel-of-bottom-positioner::before {
   content: "";
   position: absolute;
-  left: 16px;
-  right: 16px;
+  left: 14px;
+  right: 14px;
   bottom: 0;
   height: 76px;
-  background: linear-gradient(180deg, #1d182c 0%, #13101d 100%);
-  border: 1px solid var(--mn-border-default);
+  background: var(--mn-cozy-sheen), linear-gradient(180deg, #271d3d 0%, #161124 100%);
+  border: 1px solid var(--mn-border-gold);
   border-bottom: none;
-  border-radius: 12px 12px 0 0;
-  box-shadow: 0 -4px 18px rgba(4, 2, 10, 0.55), inset 0 1px 0 rgba(190, 175, 230, 0.08);
+  border-radius: 14px 14px 0 0;
+  box-shadow: 0 -4px 20px rgba(6, 3, 14, 0.58), inset 0 1px 0 rgba(255, 232, 190, 0.12);
   pointer-events: none;
   z-index: 0;
 }
 
-/* HP Orb (100%): ZERO filter on parent! Exact native geometry preserved! */
+/* HP Potion Orb — Warm Ruby-Berry Velvet framed by Delicate Antique Gold Ring */
 html.mn-enabled .bottom-panel-of-bottom-positioner .hp-indicator-wrapper {
   border-radius: 50% !important;
-  background: radial-gradient(circle at 50% 42%, #1d1528 0%, #0d0a14 100%) !important;
+  background: radial-gradient(circle at 50% 42%, #261834 0%, #100b1a 100%) !important;
   box-shadow:
-    0 0 0 2px #14111e,
-    0 0 0 3px var(--mn-border-accent),
-    0 4px 16px rgba(4, 2, 10, 0.72) !important;
+    0 0 0 2px #181226,
+    0 0 0 3.5px var(--mn-border-gold-hi),
+    0 4px 18px rgba(184, 61, 91, 0.24) !important;
   overflow: hidden !important;
   filter: none !important;
 }
 
-/* Keep native inline height (real HP%) intact, refine blood to rich velvet wine-crimson */
 html.mn-enabled .bottom-panel-of-bottom-positioner .hp-indicator .blood {
   background-image: linear-gradient(180deg, var(--mn-hp-top) 0%, var(--mn-hp-bot) 100%) !important;
   background-color: var(--mn-hp-bot) !important;
@@ -170,21 +166,21 @@ html.mn-enabled .bottom-panel-of-bottom-positioner .hp-indicator .blood-frame {
 
 html.mn-enabled .bottom-panel-of-bottom-positioner .glass,
 html.mn-enabled .bottom-panel .hp-indicator-wrapper > .glass {
-  background-image: radial-gradient(circle at 36% 26%, rgba(255, 255, 255, 0.16) 0%, rgba(255, 255, 255, 0.03) 38%, rgba(8, 5, 16, 0.36) 100%) !important;
+  background-image: radial-gradient(circle at 34% 24%, rgba(255, 240, 220, 0.22) 0%, rgba(255, 240, 220, 0.04) 36%, rgba(10, 5, 18, 0.34) 100%) !important;
   border-radius: 50% !important;
-  box-shadow: inset 0 1px 3px rgba(255, 255, 255, 0.18), inset 0 -4px 10px rgba(6, 3, 12, 0.6) !important;
+  box-shadow: inset 0 1px 4px rgba(255, 236, 200, 0.24), inset 0 -4px 10px rgba(8, 3, 14, 0.56) !important;
 }
 
 html.mn-enabled .bottom-panel-of-bottom-positioner .hp-indicator .hpp,
 html.mn-enabled .bottom-panel-of-bottom-positioner .hp-indicator .hpp .value {
   position: relative;
   z-index: 3;
-  color: #f4eefc !important;
+  color: #faf4ff !important;
   font-weight: 700 !important;
-  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.92) !important;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.90) !important;
 }
 
-/* EXP Bars & Battle Energy/Mana Bars */
+/* EXP, Energy & Mana Bars */
 html.mn-enabled .interface-layer .exp-bar-wrapper .exp-progress .overlay,
 html.mn-enabled .bottom-panel .exp-progress > .overlay,
 html.mn-enabled .battle-bars-wrapper .battle-bar .background,
@@ -210,7 +206,7 @@ html.mn-enabled .interface-layer .exp-bar-wrapper .exp-progress .progress .inner
 }
 
 html.mn-enabled .interface-layer .exp-bar-wrapper .exp-progress .progress.noexp .inner {
-  background-image: linear-gradient(90deg, #3c364d, #524b69) !important;
+  background-image: linear-gradient(90deg, #433a59, #5c5078) !important;
 }
 
 html.mn-enabled .battle-bars-wrapper .battle-bar.energy .bar-overflow .inner {
@@ -221,18 +217,17 @@ html.mn-enabled .battle-bars-wrapper .battle-bar.mana .bar-overflow .inner {
   background-image: linear-gradient(90deg, var(--mn-mana-start), var(--mn-mana-end)) !important;
 }
 
-/* EXP % & TTL Capsules */
 html.mn-enabled .bottom-panel-of-bottom-positioner .pointer-exp,
 html.mn-enabled .bottom-panel-of-bottom-positioner .pointer-ttl,
 html.mn-enabled .battle-bars-wrapper .battle-bar .values {
   background-color: var(--mn-bg-deep) !important;
-  border: 1px solid var(--mn-border-default) !important;
+  border: 1px solid var(--mn-border-gold) !important;
   border-radius: var(--mn-radius-xs) !important;
-  color: var(--mn-accent-text) !important;
+  color: var(--mn-gold-soft) !important;
   text-shadow: none !important;
 }
 
-/* Hotbar Slots 1-8 & Battle Skill Slots 0-7 */
+/* Hotbar Slots 1-8 & Battle Skill Slots */
 html.mn-enabled .bottom-panel-of-bottom-positioner .usable-slot,
 html.mn-enabled .bottom-panel-of-bottom-positioner .skill-usable-slot {
   background-color: var(--mn-bg-deep) !important;
@@ -246,17 +241,17 @@ html.mn-enabled .bottom-panel-of-bottom-positioner .skill-usable-slot {
 html.mn-enabled .bottom-panel-of-bottom-positioner .usable-slot:hover,
 html.mn-enabled .bottom-panel-of-bottom-positioner .skill-usable-slot:hover {
   background-color: var(--mn-bg-elevated) !important;
-  border-color: var(--mn-border-accent) !important;
+  border-color: var(--mn-border-gold-hi) !important;
 }
 
 html.mn-enabled .bottom-panel-of-bottom-positioner .usable-slot::before {
-  color: var(--mn-text-muted) !important;
+  color: var(--mn-gold-dim) !important;
   font-family: var(--mn-font-mono);
   text-shadow: 0 1px 2px #000 !important;
 }
 
 /* ==========================================================================
-   3. LEFT & RIGHT COLUMNS (Chat, Stats, EQ, Bags, Pure-CSS 33x33 Inventory Grid)
+   3. LEFT & RIGHT COLUMNS, EXTENDED STATS PANEL, EQ, BAGS & 33x33 GRID
    ========================================================================== */
 
 html.mn-enabled .layer.interface-layer .main-column,
@@ -265,19 +260,19 @@ html.mn-enabled .layer.interface-layer .main-column.right-column,
 html.mn-enabled .chat-size-1 .layer.interface-layer .main-column.left-column,
 html.mn-enabled .chat-size-2 .layer.interface-layer .main-column.left-column {
   background-color: var(--mn-bg-base) !important;
-  background-image: linear-gradient(180deg, #171324 0%, #120f1b 100%) !important;
+  background-image: linear-gradient(180deg, #1d162e 0%, #151022 100%) !important;
   border-image: none !important;
   color: var(--mn-text-primary);
 }
 
-/* Replace 10px default brown/metal vertical side-column divider rails */
+/* Clean Cozy Vertical Column Rails */
 html.mn-enabled .interface-layer .left-column.main-column > .border,
 html.mn-enabled .layer.interface-layer .main-column.left-column > .border {
   background-color: var(--mn-bg-elevated) !important;
   background-image: none !important;
   border-image: none !important;
-  border-right: 1px solid var(--mn-border-default) !important;
-  border-left: 1px solid var(--mn-border-subtle) !important;
+  border: none !important;
+  border-right: 1px solid var(--mn-border-gold) !important;
 }
 
 html.mn-enabled .interface-layer .right-column.main-column > .border,
@@ -285,34 +280,89 @@ html.mn-enabled .layer.interface-layer .main-column.right-column > .border {
   background-color: var(--mn-bg-elevated) !important;
   background-image: none !important;
   border-image: none !important;
-  border-left: 1px solid var(--mn-border-default) !important;
-  border-right: 1px solid var(--mn-border-subtle) !important;
+  border: none !important;
+  border-left: 1px solid var(--mn-border-gold) !important;
 }
 
-/* Right Column — Stats Panel ("STATYSTYKI") */
+/* Right Column — STATYSTYKI & Sleek Compact Rozwiń / Zwiń Button (No Double Border!) */
 html.mn-enabled .game-window-positioner .character_wrapper .stats-wrapper,
 html.mn-enabled .interface-layer .stats-wrapper,
 html.mn-enabled .game-window-positioner .character_wrapper .stats-light-mode {
   background-color: var(--mn-bg-elevated) !important;
-  background-image: none !important;
+  background-image: var(--mn-cozy-sheen) !important;
   border-image: none !important;
-  border: 1px solid var(--mn-border-subtle) !important;
+  border: 1px solid var(--mn-border-default) !important;
   border-radius: var(--mn-radius-sm) !important;
 }
 
+html.mn-enabled .interface-layer .stats-wrapper .header-title-wrapper,
 html.mn-enabled .interface-layer .stats-wrapper .header-title-wrapper .interface-element-active-card-background-stretch,
 html.mn-enabled .interface-layer .stats-wrapper .header-title {
   background-color: var(--mn-bg-surface) !important;
   background-image: none !important;
   border-image: none !important;
-  border-color: transparent !important;
-  color: var(--mn-accent-text) !important;
+  border: none !important;
+  border-bottom: 1px solid var(--mn-border-subtle) !important;
+  color: var(--mn-gold-soft) !important;
+  letter-spacing: 0.04em;
   text-shadow: none !important;
 }
 
 html.mn-enabled .interface-layer .stats-wrapper .stats-list li:not(.resists) .value,
 html.mn-enabled .interface-layer .stats-wrapper .stats-list li:not(.resists) .value .stat {
   color: var(--mn-text-primary) !important;
+}
+
+/* Fix bulky double-bordered Rozwiń / Zwiń button! */
+html.mn-enabled .character_wrapper .stats-wrapper .stats-button {
+  background: transparent !important;
+  background-image: none !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+html.mn-enabled .character_wrapper .stats-wrapper .stats-button .button,
+html.mn-enabled .character_wrapper .stats-wrapper .button {
+  background-image: linear-gradient(180deg, var(--mn-btn-top) 0%, var(--mn-btn-bot) 100%) !important;
+  border: 1px solid var(--mn-border-gold) !important;
+  border-radius: var(--mn-radius-xs) !important;
+  color: var(--mn-gold-soft) !important;
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  box-shadow: none !important;
+}
+
+html.mn-enabled .character_wrapper .stats-wrapper .button:hover {
+  background-image: linear-gradient(180deg, var(--mn-btn-hover-top) 0%, var(--mn-btn-hover-bot) 100%) !important;
+  border-color: var(--mn-border-gold-hi) !important;
+  color: #fff6e0 !important;
+}
+
+/* FIX: Expanded Extended-Stats Drawer (Solid Warm Velvet-Plum, No Metallic Left Rail!) */
+html.mn-enabled .extended-stats,
+html.mn-enabled .extended-stats .scroll-pane,
+html.mn-enabled .extended-stats .scroll-wrapper {
+  background-color: var(--mn-bg-glass) !important;
+  background-image: var(--mn-cozy-sheen) !important;
+  border-image: none !important;
+  border-left: 1px solid var(--mn-border-gold) !important;
+  box-shadow: -6px 0 24px rgba(5, 2, 12, 0.62) !important;
+  color: var(--mn-text-primary) !important;
+}
+
+html.mn-enabled .extended-stats .border,
+html.mn-enabled .extended-stats > .border {
+  background-color: var(--mn-bg-elevated) !important;
+  background-image: none !important;
+  border-image: none !important;
+  border-left: 1px solid var(--mn-border-gold) !important;
+}
+
+html.mn-enabled .extended-stats .stats-section .section-header,
+html.mn-enabled .extended-stats .stats-section h3,
+html.mn-enabled .extended-stats .stats-section .header {
+  color: var(--mn-gold-soft) !important;
+  border-bottom-color: var(--mn-border-subtle) !important;
 }
 
 html.mn-enabled .character_wrapper .pvp-btn {
@@ -327,7 +377,7 @@ html.mn-enabled .character_wrapper .pvp-btn.fight {
   border-color: var(--mn-danger-border) !important;
 }
 
-/* Right Column — Equipment Slots (8+1) & Outlines */
+/* Right Column — Equipment Slots (8+1) */
 html.mn-enabled .interface-layer .equipment-wrapper,
 html.mn-enabled .interface-element-equipment,
 html.mn-enabled .interface-element-equipment-with-additional-bag {
@@ -355,7 +405,7 @@ html.mn-enabled .interface-element-equipment .eq-slot {
   box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.5) !important;
 }
 
-/* Right Column — Bag Tabs & Pure-CSS 33x33px Inventory Grid (ZERO PNG!) */
+/* Right Column — Bag Tabs & Pure-CSS 33x33px Inventory Grid */
 html.mn-enabled .interface-layer .bags-navigation-bg,
 html.mn-enabled .game-window-positioner .inventory_wrapper .bags-navigation-bg {
   background-color: var(--mn-bg-elevated) !important;
@@ -373,17 +423,16 @@ html.mn-enabled .interface-layer .bags-navigation-bg .bag-slot-wrapper {
 }
 
 html.mn-enabled .interface-layer .bags-navigation .item.bag.active {
-  box-shadow: inset 0 0 0 1.5px var(--mn-accent-hover) !important;
+  box-shadow: inset 0 0 0 1.5px var(--mn-gold-soft) !important;
   border-radius: var(--mn-radius-xs);
 }
 
-/* Exact 33px x 33px Pure-CSS Inventory & Shop Grid (Replaces heavy slot PNGs!) */
 html.mn-enabled .game-window-positioner .inventory_wrapper .inventory-grid-bg,
 html.mn-enabled .interface-element-item-slot-grid-stretch {
   background-color: var(--mn-bg-deep) !important;
   background-image:
-    repeating-linear-gradient(0deg, rgba(158, 144, 206, 0.14) 0 1px, transparent 1px 33px),
-    repeating-linear-gradient(90deg, rgba(158, 144, 206, 0.14) 0 1px, transparent 1px 33px) !important;
+    repeating-linear-gradient(0deg, rgba(178, 154, 224, 0.14) 0 1px, transparent 1px 33px),
+    repeating-linear-gradient(90deg, rgba(178, 154, 224, 0.14) 0 1px, transparent 1px 33px) !important;
   background-size: 33px 33px !important;
   border-image: none !important;
   border: 1px solid var(--mn-border-default) !important;
@@ -409,7 +458,7 @@ html.mn-enabled .interface-element-grid-border-light {
   border: 1px solid var(--mn-border-subtle) !important;
 }
 
-/* Global Search Bar (.search-component has height:0 + border-width area!) */
+/* Search Bar (.search-component) */
 html.mn-enabled .search-component {
   background-color: var(--mn-bg-deep) !important;
   background-image: none !important;
@@ -423,7 +472,7 @@ html.mn-enabled .search-component {
 }
 
 html.mn-enabled .search-component:focus-within {
-  outline-color: var(--mn-accent-hover) !important;
+  outline-color: var(--mn-border-gold-hi) !important;
 }
 
 html.mn-enabled .search-component input {
@@ -463,7 +512,7 @@ html.mn-enabled .new-chat-window .chat-channel-card:hover {
 
 html.mn-enabled .new-chat-window .chat-channel-card.active {
   background-color: var(--mn-btn-pri-top) !important;
-  border-color: var(--mn-btn-pri-border) !important;
+  border-color: var(--mn-border-gold) !important;
 }
 
 html.mn-enabled .new-chat-window .chat-channel-not-read-counter {
@@ -495,7 +544,7 @@ html.mn-enabled .new-chat-window .magic-input-wrapper {
 }
 
 html.mn-enabled .new-chat-window .magic-input-wrapper:focus-within {
-  border-color: var(--mn-accent-hover) !important;
+  border-color: var(--mn-border-gold-hi) !important;
 }
 
 html.mn-enabled .new-chat-window .magic-input {
@@ -507,7 +556,7 @@ html.mn-enabled .new-chat-window .magic-input-placeholder {
 }
 
 /* ==========================================================================
-   5. WIDGET BUTTONS & SLIM DARK-VIOLET SCROLLBARS
+   5. WIDGET BUTTONS & SLIM COZY SCROLLBARS
    ========================================================================== */
 
 html.mn-enabled .widget-button,
@@ -517,7 +566,7 @@ html.mn-enabled .main-buttons-container .widget-button {
   border-image: none !important;
   border: 1px solid var(--mn-btn-border) !important;
   border-radius: var(--mn-radius-sm) !important;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 236, 200, 0.06) !important;
 }
 
 html.mn-enabled .widget-button::before,
@@ -529,7 +578,7 @@ html.mn-enabled .widget-button .background {
 
 html.mn-enabled .widget-button:hover {
   background-image: linear-gradient(180deg, var(--mn-btn-hover-top) 0%, var(--mn-btn-hover-bot) 100%) !important;
-  border-color: var(--mn-border-accent) !important;
+  border-color: var(--mn-border-gold) !important;
 }
 
 html.mn-enabled .widget-button.window-is-open,
@@ -537,7 +586,7 @@ html.mn-enabled .widget-button.active,
 html.mn-enabled .widget-button.violet,
 html.mn-enabled .widget-button.blink-violet {
   background-image: linear-gradient(180deg, var(--mn-btn-pri-top) 0%, var(--mn-btn-pri-bot) 100%) !important;
-  border-color: var(--mn-btn-pri-border) !important;
+  border-color: var(--mn-border-gold-hi) !important;
 }
 
 html.mn-enabled .widget-button.red {
@@ -553,23 +602,22 @@ html.mn-enabled .widget-button .amount {
   border-radius: var(--mn-radius-pill) !important;
 }
 
-/* Slim Scrollbars Everywhere */
 html.mn-enabled * {
   scrollbar-width: thin;
-  scrollbar-color: rgba(152, 136, 200, 0.32) transparent;
+  scrollbar-color: rgba(178, 154, 224, 0.32) transparent;
 }
 
 html.mn-enabled ::-webkit-scrollbar { width: 5px; height: 5px; }
 html.mn-enabled ::-webkit-scrollbar-track { background: transparent; }
 html.mn-enabled ::-webkit-scrollbar-thumb {
-  background: rgba(152, 136, 200, 0.30);
+  background: rgba(178, 154, 224, 0.30);
   border-radius: var(--mn-radius-pill);
 }
-html.mn-enabled ::-webkit-scrollbar-thumb:hover { background: rgba(152, 136, 200, 0.52); }
+html.mn-enabled ::-webkit-scrollbar-thumb:hover { background: rgba(223, 190, 127, 0.55); }
 
 html.mn-enabled .scroll-wrapper .scrollbar-wrapper,
 html.mn-enabled .scrollbar-wrapper {
-  background: rgba(12, 10, 18, 0.55) !important;
+  background: rgba(14, 10, 22, 0.52) !important;
   background-image: none !important;
   border: none !important;
   border-radius: var(--mn-radius-pill) !important;
@@ -577,26 +625,22 @@ html.mn-enabled .scrollbar-wrapper {
 
 html.mn-enabled .scrollbar-wrapper .background,
 html.mn-enabled .scrollbar-wrapper .arrow-up,
-html.mn-enabled .scrollbar-wrapper .arrow-down {
+html.mn-enabled .scrollbar-wrapper .arrow-down,
+html.mn-enabled .scrollbar-wrapper .track {
   background: transparent !important;
   background-image: none !important;
   border: none !important;
 }
 
-html.mn-enabled .scrollbar-wrapper .track,
 html.mn-enabled .scrollbar-wrapper .track .handle,
 html.mn-enabled .scrollbar-wrapper .handle {
+  background-color: rgba(178, 154, 224, 0.38) !important;
   background-image: none !important;
   border: none !important;
-}
-
-html.mn-enabled .scrollbar-wrapper .track .handle,
-html.mn-enabled .scrollbar-wrapper .handle {
-  background-color: rgba(152, 136, 200, 0.38) !important;
   border-radius: var(--mn-radius-pill) !important;
 }
 
 html.mn-enabled .scrollbar-wrapper .track .handle:hover,
 html.mn-enabled .scrollbar-wrapper .handle:hover {
-  background-color: var(--mn-accent-hover) !important;
+  background-color: var(--mn-gold-soft) !important;
 }
