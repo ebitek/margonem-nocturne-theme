@@ -1,4 +1,4 @@
-/*! Margonem Nocturne Theme v4.1.0 | Muted Dark Violet | MIT License */
+/*! Margonem Nocturne Theme v4.2.0 | Muted Dark Violet | MIT License */
 
 /* ==========================================================================
    MARGONEM NOCTURNE v4.0 "COZY TWILIGHT" — 00: DESIGN TOKENS & TYPOGRAPHY
@@ -218,7 +218,7 @@ html.mn-enabled .interface-layer > .top.positioner > .bg {
 html.mn-enabled .layer.interface-layer .positioner.top .hud-container,
 html.mn-enabled .interface-layer .hud-container {
   background-color: transparent !important;
-  background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22342%22%20height%3D%2265%22%20viewBox%3D%220%200%20342%2065%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22bg%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%232c2044%22%2F%3E%3Cstop%20offset%3D%2242%25%22%20stop-color%3D%22%231e1631%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23140e22%22%2F%3E%3C%2FlinearGradient%3E%3ClinearGradient%20id%3D%22hdr%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%233a2b59%22%20stop-opacity%3D%220.72%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23211836%22%20stop-opacity%3D%220.25%22%2F%3E%3C%2FlinearGradient%3E%3ClinearGradient%20id%3D%22rim%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%220%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23c9a568%22%20stop-opacity%3D%220.28%22%2F%3E%3Cstop%20offset%3D%2222%25%22%20stop-color%3D%22%23e5c687%22%20stop-opacity%3D%220.65%22%2F%3E%3Cstop%20offset%3D%2250%25%22%20stop-color%3D%22%23f2dab0%22%20stop-opacity%3D%220.82%22%2F%3E%3Cstop%20offset%3D%2278%25%22%20stop-color%3D%22%23e5c687%22%20stop-opacity%3D%220.65%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23c9a568%22%20stop-opacity%3D%220.28%22%2F%3E%3C%2FlinearGradient%3E%3CradialGradient%20id%3D%22glow%22%20cx%3D%2250%25%22%20cy%3D%220%25%22%20r%3D%2272%25%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23b98cf0%22%20stop-opacity%3D%220.22%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23b98cf0%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Cpath%20d%3D%22M%201%200%20L%20341%200%20L%20341%2018%20L%20327%2054%20Q%20323%2063%20311%2063.5%20L%2031%2063.5%20Q%2019%2063%2015%2054%20L%201%2018%20Z%22%20fill%3D%22url(%23bg)%22%2F%3E%3Cpath%20d%3D%22M%201%200%20L%20341%200%20L%20341%2018%20L%20327%2054%20Q%20323%2063%20311%2063.5%20L%2031%2063.5%20Q%2019%2063%2015%2054%20L%201%2018%20Z%22%20fill%3D%22url(%23glow)%22%2F%3E%3Cpath%20d%3D%22M%203%201%20L%20339%201%20L%20339%2017%20L%20334%2021%20L%208%2021%20L%203%2017%20Z%22%20fill%3D%22url(%23hdr)%22%2F%3E%3Cline%20x1%3D%2222%22%20y1%3D%2221.5%22%20x2%3D%22320%22%20y2%3D%2221.5%22%20stroke%3D%22url(%23rim)%22%20stroke-width%3D%221%22%20stroke-opacity%3D%220.55%22%2F%3E%3Crect%20x%3D%2274%22%20y%3D%2240%22%20width%3D%2294%22%20height%3D%2219%22%20rx%3D%225%22%20fill%3D%22%23100b1a%22%20fill-opacity%3D%220.72%22%20stroke%3D%22%23b69ae0%22%20stroke-opacity%3D%220.18%22%20stroke-width%3D%221%22%2F%3E%3Crect%20x%3D%22190%22%20y%3D%2240%22%20width%3D%2288%22%20height%3D%2219%22%20rx%3D%225%22%20fill%3D%22%23100b1a%22%20fill-opacity%3D%220.72%22%20stroke%3D%22%23b69ae0%22%20stroke-opacity%3D%220.18%22%20stroke-width%3D%221%22%2F%3E%3Cpath%20d%3D%22M%201%200%20L%201%2018%20L%2015%2054%20Q%2019%2063%2031%2063.5%20L%20311%2063.5%20Q%20323%2063%20327%2054%20L%20341%2018%20L%20341%200%22%20fill%3D%22none%22%20stroke%3D%22url(%23rim)%22%20stroke-width%3D%221.25%22%2F%3E%3Cpath%20d%3D%22M%204%202%20L%204%2017%20L%2017.5%2052%20Q%2021%2060%2032%2060.5%20L%20310%2060.5%20Q%20321%2060%20324.5%2052%20L%20338%2017%20L%20338%202%22%20fill%3D%22none%22%20stroke%3D%22%23c8b0f0%22%20stroke-opacity%3D%220.14%22%20stroke-width%3D%221%22%2F%3E%3Cpolygon%20points%3D%2218%2C11%2021%2C8%2024%2C11%2021%2C14%22%20fill%3D%22%23e5c687%22%20fill-opacity%3D%220.65%22%2F%3E%3Cpolygon%20points%3D%22318%2C11%20321%2C8%20324%2C11%20321%2C14%22%20fill%3D%22%23e5c687%22%20fill-opacity%3D%220.65%22%2F%3E%3Ccircle%20cx%3D%22171%22%20cy%3D%2263.5%22%20r%3D%222.2%22%20fill%3D%22%23f0d5a0%22%20fill-opacity%3D%220.85%22%2F%3E%3C%2Fsvg%3E") !important;
+  background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22342%22%20height%3D%2265%22%20viewBox%3D%220%200%20342%2065%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22bg%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%232e2147%22%2F%3E%3Cstop%20offset%3D%2244%25%22%20stop-color%3D%22%231e1632%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23130e21%22%2F%3E%3C%2FlinearGradient%3E%3ClinearGradient%20id%3D%22hdr%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23413066%22%20stop-opacity%3D%220.78%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%2323193a%22%20stop-opacity%3D%220.22%22%2F%3E%3C%2FlinearGradient%3E%3ClinearGradient%20id%3D%22rim%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%220%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23c9a568%22%20stop-opacity%3D%220.30%22%2F%3E%3Cstop%20offset%3D%2220%25%22%20stop-color%3D%22%23e5c687%22%20stop-opacity%3D%220.68%22%2F%3E%3Cstop%20offset%3D%2250%25%22%20stop-color%3D%22%23f7e2b8%22%20stop-opacity%3D%220.88%22%2F%3E%3Cstop%20offset%3D%2280%25%22%20stop-color%3D%22%23e5c687%22%20stop-opacity%3D%220.68%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23c9a568%22%20stop-opacity%3D%220.30%22%2F%3E%3C%2FlinearGradient%3E%3CradialGradient%20id%3D%22glow%22%20cx%3D%2250%25%22%20cy%3D%220%25%22%20r%3D%2272%25%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23c497f5%22%20stop-opacity%3D%220.24%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23c497f5%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%3CradialGradient%20id%3D%22coin%22%20cx%3D%2235%25%22%20cy%3D%2230%25%22%20r%3D%2270%25%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23fff0b8%22%2F%3E%3Cstop%20offset%3D%2252%25%22%20stop-color%3D%22%23e5b84b%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%239e6d1c%22%2F%3E%3C%2FradialGradient%3E%3ClinearGradient%20id%3D%22slGem%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23f0d6ff%22%2F%3E%3Cstop%20offset%3D%2245%25%22%20stop-color%3D%22%23b97df2%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%236936a8%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Cpath%20d%3D%22M%201%200%20L%20341%200%20L%20341%2018%20L%20327%2054%20Q%20323%2063%20311%2063.5%20L%2031%2063.5%20Q%2019%2063%2015%2054%20L%201%2018%20Z%22%20fill%3D%22url(%23bg)%22%2F%3E%3Cpath%20d%3D%22M%201%200%20L%20341%200%20L%20341%2018%20L%20327%2054%20Q%20323%2063%20311%2063.5%20L%2031%2063.5%20Q%2019%2063%2015%2054%20L%201%2018%20Z%22%20fill%3D%22url(%23glow)%22%2F%3E%3Cpath%20d%3D%22M%203%201%20L%20339%201%20L%20339%2017%20L%20334%2021%20L%208%2021%20L%203%2017%20Z%22%20fill%3D%22url(%23hdr)%22%2F%3E%3Cpath%20d%3D%22M%2026%2011%20Q%2038%207%2050%2011%20Q%2038%2015%2026%2011%20Z%22%20fill%3D%22none%22%20stroke%3D%22%23e5c687%22%20stroke-opacity%3D%220.34%22%20stroke-width%3D%220.9%22%2F%3E%3Cpath%20d%3D%22M%20316%2011%20Q%20304%207%20292%2011%20Q%20304%2015%20316%2011%20Z%22%20fill%3D%22none%22%20stroke%3D%22%23e5c687%22%20stroke-opacity%3D%220.34%22%20stroke-width%3D%220.9%22%2F%3E%3Cpolygon%20points%3D%2216%2C11%2019.5%2C7.5%2023%2C11%2019.5%2C14.5%22%20fill%3D%22%23e8ca8e%22%20fill-opacity%3D%220.72%22%2F%3E%3Cpolygon%20points%3D%22319%2C11%20322.5%2C7.5%20326%2C11%20322.5%2C14.5%22%20fill%3D%22%23e8ca8e%22%20fill-opacity%3D%220.72%22%2F%3E%3Cline%20x1%3D%2220%22%20y1%3D%2221.5%22%20x2%3D%22322%22%20y2%3D%2221.5%22%20stroke%3D%22url(%23rim)%22%20stroke-width%3D%221%22%20stroke-opacity%3D%220.60%22%2F%3E%3Crect%20x%3D%2272%22%20y%3D%2240%22%20width%3D%2298%22%20height%3D%2219%22%20rx%3D%225%22%20fill%3D%22%230f0a19%22%20fill-opacity%3D%220.78%22%20stroke%3D%22%23c2a6eb%22%20stroke-opacity%3D%220.20%22%20stroke-width%3D%221%22%2F%3E%3Cg%20transform%3D%22translate(97%2C%2043.2)%22%3E%3Ccircle%20cx%3D%226.2%22%20cy%3D%226.2%22%20r%3D%225.6%22%20fill%3D%22url(%23coin)%22%20stroke%3D%22%236e4a10%22%20stroke-width%3D%220.9%22%2F%3E%3Ccircle%20cx%3D%226.2%22%20cy%3D%226.2%22%20r%3D%223.6%22%20fill%3D%22none%22%20stroke%3D%22%23fff3c4%22%20stroke-opacity%3D%220.55%22%20stroke-width%3D%220.7%22%2F%3E%3Cpath%20d%3D%22M%204.5%204.2%20Q%206.2%203.0%207.8%204.2%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%220.65%22%20stroke-width%3D%220.8%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fg%3E%3Crect%20x%3D%22184%22%20y%3D%2240%22%20width%3D%22108%22%20height%3D%2219%22%20rx%3D%225%22%20fill%3D%22%230f0a19%22%20fill-opacity%3D%220.78%22%20stroke%3D%22%23c2a6eb%22%20stroke-opacity%3D%220.20%22%20stroke-width%3D%221%22%2F%3E%3Cg%20transform%3D%22translate(209%2C%2042.3)%22%3E%3Cpath%20d%3D%22M%205.5%200.6%20C%205.5%200.6%2010.2%205.4%2010.2%208.7%20C%2010.2%2011.4%208.1%2013.4%205.5%2013.4%20C%202.9%2013.4%200.8%2011.4%200.8%208.7%20C%200.8%205.4%205.5%200.6%205.5%200.6%20Z%22%20fill%3D%22url(%23slGem)%22%20stroke%3D%22%233e1b6e%22%20stroke-width%3D%220.9%22%2F%3E%3Cpath%20d%3D%22M%205.5%202.4%20L%207.8%208.4%20L%205.5%2011.4%20L%203.4%208.4%20Z%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.28%22%2F%3E%3Ccircle%20cx%3D%224.1%22%20cy%3D%227.2%22%20r%3D%221.1%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.65%22%2F%3E%3C%2Fg%3E%3Cpath%20d%3D%22M%201%200%20L%201%2018%20L%2015%2054%20Q%2019%2063%2031%2063.5%20L%20311%2063.5%20Q%20323%2063%20327%2054%20L%20341%2018%20L%20341%200%22%20fill%3D%22none%22%20stroke%3D%22url(%23rim)%22%20stroke-width%3D%221.3%22%2F%3E%3Cpath%20d%3D%22M%204%202%20L%204%2017%20L%2017.5%2052%20Q%2021%2060%2032%2060.5%20L%20310%2060.5%20Q%20321%2060%20324.5%2052%20L%20338%2017%20L%20338%202%22%20fill%3D%22none%22%20stroke%3D%22%23cdb5f5%22%20stroke-opacity%3D%220.16%22%20stroke-width%3D%221%22%2F%3E%3Cpolygon%20points%3D%22171%2C60.2%20174.2%2C63.2%20171%2C65%20167.8%2C63.2%22%20fill%3D%22%23f2d8a2%22%20fill-opacity%3D%220.90%22%2F%3E%3C%2Fsvg%3E") !important;
   background-position: 0 0 !important;
   background-repeat: no-repeat !important;
   background-size: 342px 65px !important;
@@ -287,7 +287,10 @@ html.mn-enabled .layer.interface-layer .positioner.top .matchmaking-timer {
 }
 
 /* ==========================================================================
-   2. BOTTOM BAR, COZY POTION HP ORB, EXP/ENERGY/MANA & HOTBAR 1-8
+   2. BOTTOM BAR — PRESERVES 100% NATIVE SCULPTED CONSOLE, HP ORB & BARS!
+   Only harmonizes the outer bottom bar strip (.bg) & softly tints the metal
+   wing graphic (.bottom-panel-graphic) so HP orb, EXP bars, 57.02%/0 min,
+   lagmeter & hotbar slots 1-8 keep their exact native look & alignment!
    ========================================================================== */
 
 html.mn-enabled .layer.interface-layer .positioner.bottom > .bg,
@@ -307,164 +310,11 @@ html.mn-enabled .layer.interface-layer .positioner.bottom .bg-additional-widget-
   border-top: 1px solid var(--mn-border-default) !important;
 }
 
+/* Gentle dark-plum metallic tint strictly on the decorative frame sprite ONLY
+   (zero impact on HP orb, EXP/Mana/Energy bars, lagmeter, or hotbar geometry!) */
 html.mn-enabled .bottom-panel-of-bottom-positioner .bottom-panel-graphic,
 html.mn-enabled .interface-layer .bottom-panel-graphic {
-  background-image: none !important;
-  background-color: transparent !important;
-  filter: none !important;
-  pointer-events: none !important;
-}
-
-html.mn-enabled .bottom-panel-of-bottom-positioner {
-  background-image: none !important;
-  filter: none !important;
-}
-
-/* Sculpted Winged Fantasy Console Silhouette (Inline SVG < 2 KB — Zero PNGs!) */
-html.mn-enabled .bottom-panel-of-bottom-positioner::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  height: 96px;
-  background-color: transparent;
-  background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22664%22%20height%3D%2296%22%20viewBox%3D%220%200%20664%2096%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22wing%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%232c2044%22%2F%3E%3Cstop%20offset%3D%2238%25%22%20stop-color%3D%22%231d1530%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23120d1f%22%2F%3E%3C%2FlinearGradient%3E%3ClinearGradient%20id%3D%22goldRim%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%220%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23c9a568%22%20stop-opacity%3D%220.22%22%2F%3E%3Cstop%20offset%3D%2218%25%22%20stop-color%3D%22%23e0be7c%22%20stop-opacity%3D%220.58%22%2F%3E%3Cstop%20offset%3D%2244%25%22%20stop-color%3D%22%23f2dab0%22%20stop-opacity%3D%220.86%22%2F%3E%3Cstop%20offset%3D%2250%25%22%20stop-color%3D%22%23fff0cf%22%20stop-opacity%3D%220.95%22%2F%3E%3Cstop%20offset%3D%2256%25%22%20stop-color%3D%22%23f2dab0%22%20stop-opacity%3D%220.86%22%2F%3E%3Cstop%20offset%3D%2282%25%22%20stop-color%3D%22%23e0be7c%22%20stop-opacity%3D%220.58%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23c9a568%22%20stop-opacity%3D%220.22%22%2F%3E%3C%2FlinearGradient%3E%3CradialGradient%20id%3D%22centerGlow%22%20cx%3D%2250%25%22%20cy%3D%2222%25%22%20r%3D%2248%25%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23c392f5%22%20stop-opacity%3D%220.18%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23c392f5%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Cpath%20d%3D%22M%2010%2096%20L%2026%2032%20Q%2030%2022%2042%2022%20L%20266%2022%20Q%20282%2022%20292%2010%20Q%20310%20-2%20332%20-2%20Q%20354%20-2%20372%2010%20Q%20382%2022%20398%2022%20L%20622%2022%20Q%20634%2022%20638%2032%20L%20654%2096%20Z%22%20fill%3D%22url(%23wing)%22%2F%3E%3Cpath%20d%3D%22M%2010%2096%20L%2026%2032%20Q%2030%2022%2042%2022%20L%20266%2022%20Q%20282%2022%20292%2010%20Q%20310%20-2%20332%20-2%20Q%20354%20-2%20372%2010%20Q%20382%2022%20398%2022%20L%20622%2022%20Q%20634%2022%20638%2032%20L%20654%2096%20Z%22%20fill%3D%22url(%23centerGlow)%22%2F%3E%3Crect%20x%3D%2248%22%20y%3D%2245%22%20width%3D%22194%22%20height%3D%2244%22%20rx%3D%227%22%20fill%3D%22%230f0a19%22%20fill-opacity%3D%220.56%22%20stroke%3D%22%23b69ae0%22%20stroke-opacity%3D%220.15%22%20stroke-width%3D%221%22%2F%3E%3Crect%20x%3D%22422%22%20y%3D%2245%22%20width%3D%22194%22%20height%3D%2244%22%20rx%3D%227%22%20fill%3D%22%230f0a19%22%20fill-opacity%3D%220.56%22%20stroke%3D%22%23b69ae0%22%20stroke-opacity%3D%220.15%22%20stroke-width%3D%221%22%2F%3E%3Cpath%20d%3D%22M%2028%2036%20Q%2032%2026%2044%2026%20L%20264%2026%20Q%20280%2026%20291%2014%20Q%20308%203%20332%203%20Q%20356%203%20373%2014%20Q%20384%2026%20400%2026%20L%20620%2026%20Q%20632%2026%20636%2036%22%20fill%3D%22none%22%20stroke%3D%22%23cdb6f2%22%20stroke-opacity%3D%220.16%22%20stroke-width%3D%221%22%2F%3E%3Cpath%20d%3D%22M%2010%2096%20L%2026%2032%20Q%2030%2022%2042%2022%20L%20266%2022%20Q%20282%2022%20292%2010%20Q%20310%200%20332%200%20Q%20354%200%20372%2010%20Q%20382%2022%20398%2022%20L%20622%2022%20Q%20634%2022%20638%2032%20L%20654%2096%22%20fill%3D%22none%22%20stroke%3D%22url(%23goldRim)%22%20stroke-width%3D%221.35%22%2F%3E%3Cpolygon%20points%3D%2234%2C36%2037.5%2C32.5%2041%2C36%2037.5%2C39.5%22%20fill%3D%22%23e5c687%22%20fill-opacity%3D%220.62%22%2F%3E%3Cpolygon%20points%3D%22623%2C36%20626.5%2C32.5%20630%2C36%20626.5%2C39.5%22%20fill%3D%22%23e5c687%22%20fill-opacity%3D%220.62%22%2F%3E%3Cpolygon%20points%3D%22274%2C22%20277%2C19%20280%2C22%20277%2C25%22%20fill%3D%22%23f0d5a0%22%20fill-opacity%3D%220.72%22%2F%3E%3Cpolygon%20points%3D%22384%2C22%20387%2C19%20390%2C22%20387%2C25%22%20fill%3D%22%23f0d5a0%22%20fill-opacity%3D%220.72%22%2F%3E%3C%2Fsvg%3E");
-  background-position: center bottom;
-  background-repeat: no-repeat;
-  background-size: 664px 96px;
-  border: none;
-  border-radius: 0;
-  box-shadow: none;
-  filter: drop-shadow(0 -4px 12px rgba(6, 3, 14, 0.58));
-  pointer-events: none;
-  z-index: 0;
-}
-
-/* HP Potion Orb — Smooth Seamless Velvet Ruby-Berry Sphere (NO pink bottom seam!) */
-html.mn-enabled .bottom-panel-of-bottom-positioner .hp-indicator-wrapper {
-  border-radius: 50% !important;
-  background: radial-gradient(circle at 50% 42%, #241634 0%, #0e0a18 100%) !important;
-  box-shadow:
-    0 0 0 2px #161024,
-    0 0 0 3.5px rgba(229, 198, 135, 0.68),
-    0 0 0 5px rgba(22, 16, 36, 0.85),
-    0 4px 18px rgba(184, 61, 91, 0.28) !important;
-  overflow: hidden !important;
-  filter: none !important;
-}
-
-/* Pin background-position & no-repeat so NI's sprite-frame animation NEVER creates a horizontal seam! */
-html.mn-enabled .bottom-panel-of-bottom-positioner .hp-indicator .blood {
-  background-image: radial-gradient(circle at 36% 28%, #d64f71 0%, #9e2a48 48%, #541326 100%) !important;
-  background-color: #6b1b32 !important;
-  background-position: 0 0 !important;
-  background-size: 100% 100% !important;
-  background-repeat: no-repeat !important;
-  filter: none !important;
-}
-
-html.mn-enabled .bottom-panel-of-bottom-positioner .hp-indicator .blood-frame {
-  display: none !important;
-}
-
-html.mn-enabled .bottom-panel-of-bottom-positioner .glass,
-html.mn-enabled .bottom-panel .hp-indicator-wrapper > .glass {
-  background-image: radial-gradient(circle at 32% 22%, rgba(255, 244, 224, 0.26) 0%, rgba(255, 240, 220, 0.05) 34%, rgba(10, 5, 18, 0.36) 100%) !important;
-  border-radius: 50% !important;
-  box-shadow: inset 0 2px 5px rgba(255, 240, 210, 0.26), inset 0 -5px 12px rgba(8, 3, 14, 0.62) !important;
-}
-
-html.mn-enabled .bottom-panel-of-bottom-positioner .hp-indicator .hpp,
-html.mn-enabled .bottom-panel-of-bottom-positioner .hp-indicator .hpp .value {
-  position: relative;
-  z-index: 3;
-  color: #faf4ff !important;
-  font-weight: 700 !important;
-  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.92) !important;
-}
-
-/* Cleanly Framed Lagmeter Capsule (No more raw sticking-out speedometer!) */
-html.mn-enabled .bottom-panel-of-bottom-positioner .lagmeter {
-  background-color: #120d1e !important;
-  border: 1px solid rgba(223, 190, 127, 0.28) !important;
-  border-radius: 5px !important;
-  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.72) !important;
-  overflow: hidden !important;
-}
-
-html.mn-enabled .bottom-panel-of-bottom-positioner .lagmeter .lag {
-  filter: saturate(0.76) brightness(0.92);
-}
-
-/* EXP, Energy & Mana Bars */
-html.mn-enabled .interface-layer .exp-bar-wrapper .exp-progress .overlay,
-html.mn-enabled .bottom-panel .exp-progress > .overlay,
-html.mn-enabled .battle-bars-wrapper .battle-bar .background,
-html.mn-enabled .battle-bars-wrapper .battle-bar .overlay,
-html.mn-enabled .bottom-panel-of-bottom-positioner .pointer-exp-graphic,
-html.mn-enabled .bottom-panel-of-bottom-positioner .pointer-ttl-graphic {
-  background-image: none !important;
-  background-color: transparent !important;
-}
-
-html.mn-enabled .interface-layer .exp-bar-wrapper .exp-progress .progress,
-html.mn-enabled .battle-bars-wrapper .battle-bar .bar-overflow {
-  background-color: var(--mn-bg-deep) !important;
-  border: 1px solid var(--mn-border-default) !important;
-  border-radius: var(--mn-radius-pill) !important;
-  overflow: hidden !important;
-  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.65) !important;
-}
-
-html.mn-enabled .interface-layer .exp-bar-wrapper .exp-progress .progress .inner {
-  background-image: linear-gradient(90deg, var(--mn-exp-start), var(--mn-exp-end)) !important;
-  border-radius: var(--mn-radius-pill);
-}
-
-html.mn-enabled .interface-layer .exp-bar-wrapper .exp-progress .progress.noexp .inner {
-  background-image: linear-gradient(90deg, #433a59, #5c5078) !important;
-}
-
-html.mn-enabled .battle-bars-wrapper .battle-bar.energy .bar-overflow .inner {
-  background-image: linear-gradient(90deg, var(--mn-energy-start), var(--mn-energy-end)) !important;
-}
-
-html.mn-enabled .battle-bars-wrapper .battle-bar.mana .bar-overflow .inner {
-  background-image: linear-gradient(90deg, var(--mn-mana-start), var(--mn-mana-end)) !important;
-}
-
-html.mn-enabled .bottom-panel-of-bottom-positioner .pointer-exp,
-html.mn-enabled .bottom-panel-of-bottom-positioner .pointer-ttl,
-html.mn-enabled .battle-bars-wrapper .battle-bar .values {
-  background-color: rgba(16, 11, 26, 0.84) !important;
-  border: 1px solid rgba(223, 190, 127, 0.26) !important;
-  border-radius: var(--mn-radius-pill) !important;
-  color: var(--mn-gold-soft) !important;
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.85) !important;
-}
-
-/* Sculpted Recessed Beveled Hotbar Slots 1-8 & Battle Skill Slots */
-html.mn-enabled .bottom-panel-of-bottom-positioner .usable-slot,
-html.mn-enabled .bottom-panel-of-bottom-positioner .skill-usable-slot {
-  background-color: #130e20 !important;
-  background-image: linear-gradient(180deg, #100b1a 0%, #1b142c 100%) !important;
-  border: 1px solid rgba(186, 162, 232, 0.24) !important;
-  border-radius: 6px !important;
-  box-shadow: inset 0 2px 5px rgba(5, 2, 12, 0.72), 0 1px 0 rgba(223, 190, 127, 0.14) !important;
-  transition: border-color var(--mn-ease), background-color var(--mn-ease);
-}
-
-html.mn-enabled .bottom-panel-of-bottom-positioner .usable-slot:hover,
-html.mn-enabled .bottom-panel-of-bottom-positioner .skill-usable-slot:hover {
-  background-image: linear-gradient(180deg, #1b142c 0%, #271d3f 100%) !important;
-  border-color: var(--mn-border-gold-hi) !important;
-}
-
-html.mn-enabled .bottom-panel-of-bottom-positioner .usable-slot::before {
-  color: var(--mn-gold-dim) !important;
-  font-family: var(--mn-font-mono);
-  text-shadow: 0 1px 2px #000 !important;
+  filter: sepia(0.18) hue-rotate(232deg) saturate(0.85) brightness(0.84) contrast(1.06);
 }
 
 /* ==========================================================================

@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Margonem Nocturne — Dark Violet Clean Theme
 // @namespace    https://github.com/ebitek/margonem-nocturne-theme
-// @version      4.1.0
+// @version      4.2.0
 // @description  Cozy Twilight Dark Violet do Margonem.pl — ciepły aksamitny fiolet ze złotymi detalami, 0 PNG, 0 blur, 100% belek i 40+ pop-upów NI + Lootlog, Yuuki Pack, NI Essentials, Maddonz, Gargonem, Nerthus.
 // @author       ebitek / Nocturne Theme
 // @match        https://*.margonem.pl/*
@@ -19,7 +19,7 @@
 (function () {
   'use strict';
 
-  const VERSION = '4.1.0';
+  const VERSION = '4.2.0';
   const STORAGE_KEY = 'mn_nocturne_cfg_v4';
   const RAW_CSS_URL =
     'https://raw.githubusercontent.com/ebitek/margonem-nocturne-theme/main/dist/nocturne.min.css';

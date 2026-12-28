@@ -106,7 +106,10 @@ html.mn-enabled .layer.interface-layer .positioner.top .matchmaking-timer {
 }
 
 /* ==========================================================================
-   2. BOTTOM BAR, COZY POTION HP ORB, EXP/ENERGY/MANA & HOTBAR 1-8
+   2. BOTTOM BAR — PRESERVES 100% NATIVE SCULPTED CONSOLE, HP ORB & BARS!
+   Only harmonizes the outer bottom bar strip (.bg) & softly tints the metal
+   wing graphic (.bottom-panel-graphic) so HP orb, EXP bars, 57.02%/0 min,
+   lagmeter & hotbar slots 1-8 keep their exact native look & alignment!
    ========================================================================== */
 
 html.mn-enabled .layer.interface-layer .positioner.bottom > .bg,
@@ -126,164 +129,11 @@ html.mn-enabled .layer.interface-layer .positioner.bottom .bg-additional-widget-
   border-top: 1px solid var(--mn-border-default) !important;
 }
 
+/* Gentle dark-plum metallic tint strictly on the decorative frame sprite ONLY
+   (zero impact on HP orb, EXP/Mana/Energy bars, lagmeter, or hotbar geometry!) */
 html.mn-enabled .bottom-panel-of-bottom-positioner .bottom-panel-graphic,
 html.mn-enabled .interface-layer .bottom-panel-graphic {
-  background-image: none !important;
-  background-color: transparent !important;
-  filter: none !important;
-  pointer-events: none !important;
-}
-
-html.mn-enabled .bottom-panel-of-bottom-positioner {
-  background-image: none !important;
-  filter: none !important;
-}
-
-/* Sculpted Winged Fantasy Console Silhouette (Inline SVG < 2 KB — Zero PNGs!) */
-html.mn-enabled .bottom-panel-of-bottom-positioner::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  height: 96px;
-  background-color: transparent;
-  background-image: {{SVG:hud-bottom}};
-  background-position: center bottom;
-  background-repeat: no-repeat;
-  background-size: 664px 96px;
-  border: none;
-  border-radius: 0;
-  box-shadow: none;
-  filter: drop-shadow(0 -4px 12px rgba(6, 3, 14, 0.58));
-  pointer-events: none;
-  z-index: 0;
-}
-
-/* HP Potion Orb — Smooth Seamless Velvet Ruby-Berry Sphere (NO pink bottom seam!) */
-html.mn-enabled .bottom-panel-of-bottom-positioner .hp-indicator-wrapper {
-  border-radius: 50% !important;
-  background: radial-gradient(circle at 50% 42%, #241634 0%, #0e0a18 100%) !important;
-  box-shadow:
-    0 0 0 2px #161024,
-    0 0 0 3.5px rgba(229, 198, 135, 0.68),
-    0 0 0 5px rgba(22, 16, 36, 0.85),
-    0 4px 18px rgba(184, 61, 91, 0.28) !important;
-  overflow: hidden !important;
-  filter: none !important;
-}
-
-/* Pin background-position & no-repeat so NI's sprite-frame animation NEVER creates a horizontal seam! */
-html.mn-enabled .bottom-panel-of-bottom-positioner .hp-indicator .blood {
-  background-image: radial-gradient(circle at 36% 28%, #d64f71 0%, #9e2a48 48%, #541326 100%) !important;
-  background-color: #6b1b32 !important;
-  background-position: 0 0 !important;
-  background-size: 100% 100% !important;
-  background-repeat: no-repeat !important;
-  filter: none !important;
-}
-
-html.mn-enabled .bottom-panel-of-bottom-positioner .hp-indicator .blood-frame {
-  display: none !important;
-}
-
-html.mn-enabled .bottom-panel-of-bottom-positioner .glass,
-html.mn-enabled .bottom-panel .hp-indicator-wrapper > .glass {
-  background-image: radial-gradient(circle at 32% 22%, rgba(255, 244, 224, 0.26) 0%, rgba(255, 240, 220, 0.05) 34%, rgba(10, 5, 18, 0.36) 100%) !important;
-  border-radius: 50% !important;
-  box-shadow: inset 0 2px 5px rgba(255, 240, 210, 0.26), inset 0 -5px 12px rgba(8, 3, 14, 0.62) !important;
-}
-
-html.mn-enabled .bottom-panel-of-bottom-positioner .hp-indicator .hpp,
-html.mn-enabled .bottom-panel-of-bottom-positioner .hp-indicator .hpp .value {
-  position: relative;
-  z-index: 3;
-  color: #faf4ff !important;
-  font-weight: 700 !important;
-  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.92) !important;
-}
-
-/* Cleanly Framed Lagmeter Capsule (No more raw sticking-out speedometer!) */
-html.mn-enabled .bottom-panel-of-bottom-positioner .lagmeter {
-  background-color: #120d1e !important;
-  border: 1px solid rgba(223, 190, 127, 0.28) !important;
-  border-radius: 5px !important;
-  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.72) !important;
-  overflow: hidden !important;
-}
-
-html.mn-enabled .bottom-panel-of-bottom-positioner .lagmeter .lag {
-  filter: saturate(0.76) brightness(0.92);
-}
-
-/* EXP, Energy & Mana Bars */
-html.mn-enabled .interface-layer .exp-bar-wrapper .exp-progress .overlay,
-html.mn-enabled .bottom-panel .exp-progress > .overlay,
-html.mn-enabled .battle-bars-wrapper .battle-bar .background,
-html.mn-enabled .battle-bars-wrapper .battle-bar .overlay,
-html.mn-enabled .bottom-panel-of-bottom-positioner .pointer-exp-graphic,
-html.mn-enabled .bottom-panel-of-bottom-positioner .pointer-ttl-graphic {
-  background-image: none !important;
-  background-color: transparent !important;
-}
-
-html.mn-enabled .interface-layer .exp-bar-wrapper .exp-progress .progress,
-html.mn-enabled .battle-bars-wrapper .battle-bar .bar-overflow {
-  background-color: var(--mn-bg-deep) !important;
-  border: 1px solid var(--mn-border-default) !important;
-  border-radius: var(--mn-radius-pill) !important;
-  overflow: hidden !important;
-  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.65) !important;
-}
-
-html.mn-enabled .interface-layer .exp-bar-wrapper .exp-progress .progress .inner {
-  background-image: linear-gradient(90deg, var(--mn-exp-start), var(--mn-exp-end)) !important;
-  border-radius: var(--mn-radius-pill);
-}
-
-html.mn-enabled .interface-layer .exp-bar-wrapper .exp-progress .progress.noexp .inner {
-  background-image: linear-gradient(90deg, #433a59, #5c5078) !important;
-}
-
-html.mn-enabled .battle-bars-wrapper .battle-bar.energy .bar-overflow .inner {
-  background-image: linear-gradient(90deg, var(--mn-energy-start), var(--mn-energy-end)) !important;
-}
-
-html.mn-enabled .battle-bars-wrapper .battle-bar.mana .bar-overflow .inner {
-  background-image: linear-gradient(90deg, var(--mn-mana-start), var(--mn-mana-end)) !important;
-}
-
-html.mn-enabled .bottom-panel-of-bottom-positioner .pointer-exp,
-html.mn-enabled .bottom-panel-of-bottom-positioner .pointer-ttl,
-html.mn-enabled .battle-bars-wrapper .battle-bar .values {
-  background-color: rgba(16, 11, 26, 0.84) !important;
-  border: 1px solid rgba(223, 190, 127, 0.26) !important;
-  border-radius: var(--mn-radius-pill) !important;
-  color: var(--mn-gold-soft) !important;
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.85) !important;
-}
-
-/* Sculpted Recessed Beveled Hotbar Slots 1-8 & Battle Skill Slots */
-html.mn-enabled .bottom-panel-of-bottom-positioner .usable-slot,
-html.mn-enabled .bottom-panel-of-bottom-positioner .skill-usable-slot {
-  background-color: #130e20 !important;
-  background-image: linear-gradient(180deg, #100b1a 0%, #1b142c 100%) !important;
-  border: 1px solid rgba(186, 162, 232, 0.24) !important;
-  border-radius: 6px !important;
-  box-shadow: inset 0 2px 5px rgba(5, 2, 12, 0.72), 0 1px 0 rgba(223, 190, 127, 0.14) !important;
-  transition: border-color var(--mn-ease), background-color var(--mn-ease);
-}
-
-html.mn-enabled .bottom-panel-of-bottom-positioner .usable-slot:hover,
-html.mn-enabled .bottom-panel-of-bottom-positioner .skill-usable-slot:hover {
-  background-image: linear-gradient(180deg, #1b142c 0%, #271d3f 100%) !important;
-  border-color: var(--mn-border-gold-hi) !important;
-}
-
-html.mn-enabled .bottom-panel-of-bottom-positioner .usable-slot::before {
-  color: var(--mn-gold-dim) !important;
-  font-family: var(--mn-font-mono);
-  text-shadow: 0 1px 2px #000 !important;
+  filter: sepia(0.18) hue-rotate(232deg) saturate(0.85) brightness(0.84) contrast(1.06);
 }
 
 /* ==========================================================================
